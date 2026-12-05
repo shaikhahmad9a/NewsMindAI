@@ -1,4 +1,3 @@
-
 # NewsMindAI
 
 ### AI-Powered News Research Assistant
@@ -47,7 +46,7 @@ NewsMindAI is a Python-based news research platform that combines live news coll
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/shaikhahmad9a/NewsMindAI.git
 cd NewsMindAI
 ```
 
@@ -60,13 +59,13 @@ python -m venv .venv
 Activate it on Windows:
 
 ```powershell
-.venv\Scripts\activate
+.venv\\Scripts\\activate
 ```
 
-Install Flask:
+Install the Python dependency:
 
 ```bash
-pip install flask
+pip install -r requirements.txt
 ```
 
 Install and start Ollama, then download the model:
