@@ -38,7 +38,7 @@ NewsMindAI is a Python-based news research platform that combines live news coll
 ### Requirements
 
 - Python
-- Ollama
+- [Ollama](https://ollama.com/)
 - Qwen 2.5 3B model
 
 ### Setup
@@ -50,19 +50,14 @@ git clone https://github.com/shaikhahmad9a/NewsMindAI.git
 cd NewsMindAI
 ```
 
-Create a virtual environment:
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows:
+Create and activate a virtual environment on Windows:
 
 ```powershell
+python -m venv .venv
 .venv\\Scripts\\activate
 ```
 
-Install the Python dependency:
+Install Python dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -74,15 +69,24 @@ Install and start Ollama, then download the model:
 ollama pull qwen2.5:3b
 ```
 
-Run the application:
+### Initialise the local news database
+
+The SQLite database is generated locally and is not included in the repository. With Ollama running, execute:
+
+```bash
+python news_collector.py
+python database.py
+```
+
+This collects RSS news into `news_data.json` and creates/populates `newsmind.db`. Initial categorisation may take some time because it uses the local AI model.
+
+### Run the application
 
 ```bash
 python app.py
 ```
 
-Open:
-
-http://127.0.0.1:5000
+Open http://127.0.0.1:5000 in your browser.
 
 ## Important Limitations
 
