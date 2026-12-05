@@ -1,0 +1,20 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database
+newsmind.db
+
+# Backup files
+app_backup.py
+news_collector_backup.py
+NewsMindAI_BACKUP/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
