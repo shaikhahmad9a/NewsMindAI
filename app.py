@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 import sys
 import os
 import json
+import re
 
 app = Flask(__name__)
 
@@ -31,7 +32,7 @@ def detect_category(title, description):
     }
 
     for category, keywords in category_keywords.items():
-        if any(word in text for word in keywords):
+        if any(re.search(rf"\b{re.escape(word.strip())}\b", text) for word in keywords):
             return category
 
     return "General"
