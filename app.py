@@ -393,7 +393,7 @@ footer {
         <a href="/research">AI Research</a>
     </nav>
 
-    <div class="status">● Local AI system</div>
+    <div class="status">● News intelligence platform</div>
 </header>
 
 <div class="container">
@@ -503,7 +503,7 @@ footer {
 </div>
 
 <footer>
-    NewsMind AI · Global Research Platform · Local Development Version
+    NewsMind AI · Global Research Platform · Public Web Version
 </footer>
 
 </body>
