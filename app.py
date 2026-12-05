@@ -6,10 +6,69 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 import sys
+import os
+import json
 
 app = Flask(__name__)
 
-DATABASE = "newsmind.db"
+# Vercel functions have a writable, temporary /tmp directory.
+# Locally, keep using the project's existing SQLite database.
+DATABASE = "/tmp/newsmind.db" if os.environ.get("VERCEL") else "newsmind.db"
+
+
+def initialize_serverless_database():
+    """Create a temporary SQLite database from the bundled news snapshot."""
+    if not os.environ.get("VERCEL") or os.path.exists(DATABASE):
+        return
+
+    connection = sqlite3.connect(DATABASE)
+    cursor = connection.cursor()
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS articles (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            publisher TEXT,
+            title TEXT NOT NULL,
+            description TEXT,
+            link TEXT NOT NULL UNIQUE,
+            published TEXT,
+            collected_at TEXT,
+            category TEXT
+        )
+    """)
+
+    snapshot_path = os.path.join(os.path.dirname(__file__), "news_data.json")
+    try:
+        with open(snapshot_path, "r", encoding="utf-8") as file:
+            snapshot = json.load(file)
+
+        for article in snapshot:
+            title = article.get("title", "").strip()
+            link = article.get("link", "").strip()
+            if not title or not link:
+                continue
+
+            cursor.execute("""
+                INSERT OR IGNORE INTO articles
+                (publisher, title, description, link, published, collected_at, category)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+            """, (
+                article.get("publisher", "Unknown publisher"),
+                title,
+                article.get("description", ""),
+                link,
+                article.get("published", ""),
+                "",
+                article.get("category") or "General"
+            ))
+    except (OSError, json.JSONDecodeError) as error:
+        print(f"Could not load bundled news snapshot: {error}")
+
+    connection.commit()
+    connection.close()
+
+
+initialize_serverless_database()
+
 
 def search_live_news(topic):
     search_url = (
@@ -391,9 +450,11 @@ footer {
     </section>
 
     
+    {% if show_refresh %}
     <form action="/refresh" method="POST">
         <button type="submit">Refresh Latest News</button>
     </form>
+    {% endif %}
     
     
     <div class="section-heading">
@@ -535,13 +596,21 @@ def home():
         results_count=len(articles),
         heading=heading,
         query=query,
-        category=category
+        category=category,
+        show_refresh=not bool(os.environ.get("VERCEL"))
     )
 
 
 
 @app.route("/refresh", methods=["POST"])
 def refresh_news():
+    if os.environ.get("VERCEL"):
+        return (
+            "Manual database refresh is disabled on the serverless deployment. "
+            "Use AI Research to search live Google News results.",
+            501
+        )
+
     try:
         subprocess.run(
             [sys.executable, "news_collector.py"],
@@ -698,6 +767,9 @@ def research():
                     articles.append(article)
                     existing_links.add(article["link"])
 
+        # Keep the prompt small enough for serverless execution and faster reports.
+        articles = articles[:15]
+
         print(f"Database articles found: {len(database_articles)}")
         print(f"Live articles found: {len(live_articles)}")
 
@@ -790,35 +862,82 @@ Write in clear, professional, neutral English.
 Be specific, balanced, and transparent about uncertainty.
 """
 
-                data = {
-                    "model": "qwen2.5:3b",
-                    "messages": [
-                        {
-                            "role": "user",
-                            "content": prompt
-                        }
-                    ],
-                    "stream": False
-                }
-
                 try:
-                    ai_request = urllib.request.Request(
-                        "http://localhost:11434/api/chat",
-                        data=json.dumps(data).encode("utf-8"),
-                        headers={
-                            "Content-Type": "application/json"
+                    gemini_api_key = os.environ.get("GEMINI_API_KEY")
+
+                    if gemini_api_key:
+                        gemini_data = {
+                            "contents": [
+                                {
+                                    "role": "user",
+                                    "parts": [{"text": prompt}]
+                                }
+                            ],
+                            "generationConfig": {
+                                "temperature": 0.2,
+                                "maxOutputTokens": 1800
+                            }
                         }
-                    )
 
-                    with urllib.request.urlopen(
-                        ai_request, timeout=300
-                    ) as response:
-
-                        result = json.loads(
-                            response.read().decode("utf-8")
+                        ai_request = urllib.request.Request(
+                            "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
+                            data=json.dumps(gemini_data).encode("utf-8"),
+                            headers={
+                                "Content-Type": "application/json",
+                                "x-goog-api-key": gemini_api_key
+                            }
                         )
 
-                    report = result["message"]["content"]
+                        with urllib.request.urlopen(
+                            ai_request, timeout=45
+                        ) as response:
+                            result = json.loads(
+                                response.read().decode("utf-8")
+                            )
+
+                        candidates = result.get("candidates", [])
+                        parts = (
+                            candidates[0].get("content", {}).get("parts", [])
+                            if candidates else []
+                        )
+                        report = "\n".join(
+                            part.get("text", "") for part in parts
+                        ).strip()
+
+                        if not report:
+                            error = "The online AI model returned an empty response. Please try again."
+                    elif os.environ.get("VERCEL"):
+                        error = (
+                            "Online AI research is not configured yet. "
+                            "The site owner must add GEMINI_API_KEY in Vercel Project Settings."
+                        )
+                    else:
+                        # Preserve the existing local Ollama workflow.
+                        local_data = {
+                            "model": "qwen2.5:3b",
+                            "messages": [
+                                {
+                                    "role": "user",
+                                    "content": prompt
+                                }
+                            ],
+                            "stream": False
+                        }
+
+                        ai_request = urllib.request.Request(
+                            "http://localhost:11434/api/chat",
+                            data=json.dumps(local_data).encode("utf-8"),
+                            headers={"Content-Type": "application/json"}
+                        )
+
+                        with urllib.request.urlopen(
+                            ai_request, timeout=300
+                        ) as response:
+                            result = json.loads(
+                                response.read().decode("utf-8")
+                            )
+
+                        report = result["message"]["content"]
 
                 except Exception as e:
                     error = f"AI connection error: {e}"
@@ -1089,4 +1208,8 @@ if __name__ == "__main__":
     print("NewsMind AI website is starting...")
     print("Open http://127.0.0.1:5000 in your browser")
 
-    app.run(debug=True, host="127.0.0.1", port=5000)
+    app.run(
+        debug=not bool(os.environ.get("VERCEL")),
+        host="127.0.0.1",
+        port=5000
+    )
