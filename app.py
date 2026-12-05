@@ -399,7 +399,7 @@ footer {
 <div class="container">
 
     <section class="hero">
-        <h1>Global News Intelligence.</h1>
+        <h1>Global News Intelligence — Powered by NewsMind AI.</h1>
         <p>
             Discover international developments, explore news
             sources and research global stories with AI.
