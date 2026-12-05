@@ -23,7 +23,7 @@ def detect_category(title, description):
     category_keywords = {
         "Sports": ["cricket", "football", "soccer", "tennis", "ipl", "olympics", "fifa", "judo", "esports"],
         "Technology & AI": ["artificial intelligence", " AI ", "technology", "software", "robot", "chip", "cyber"],
-        "Business": ["business", "stock market", "shares", "economy", "company", "trade", "finance"],
+        "Business": ["business", "stock market", "shares", "economy", "economic", "company", "companies", "trade", "finance", "financial", "startup", "startups", "investor", "investors", "investment", "investments", "funding", "bank", "banking", "revenue", "profit", "tax", "market", "ipo", "acquisition", "commerce"], "stock market", "shares", "economy", "economic", "company", "companies", "trade", "finance", "financial", "startup", "startups", "investor", "investors", "investment", "investments", "funding", "bank", "banking", "revenue", "profit", "tax", "market", "ipo", "acquisition", "commerce"], "stock market", "shares", "economy", "economic", "company", "companies", "trade", "finance", "financial", "startup", "startups", "investor", "investors", "investment", "investments", "funding", "bank", "banking", "revenue", "profit", "tax", "market", "ipo", "acquisition", "commerce"],
         "Science": ["science", "space", "nasa", "isro", "research", "scientist", "climate"],
         "Health": ["health", "medical", "hospital", "disease", "medicine", "doctor"],
         "Entertainment": ["movie", "film", "music", "actor", "actress", "celebrity", "hollywood"],
@@ -411,7 +411,112 @@ footer {
     color: #78aaff;
     background: #17264a;
 }
+/* HOMEPAGE MOBILE RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
 
+    header {
+        padding: 14px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navbar {
+        gap: 8px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .status {
+        display: none;
+    }
+
+    .container {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .hero {
+        padding: 22px 18px;
+    }
+
+    .hero h1 {
+        font-size: clamp(23px, 6vw, 30px);
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 18px 0;
+    }
+
+    .stat {
+        padding: 17px;
+    }
+
+    .search-area {
+        margin: 25px 0;
+    }
+
+    .search-area form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-area input,
+    .search-area select,
+    .search-area button {
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+    }
+
+    .article {
+        padding: 18px;
+    }
+
+    .article h3 {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar {
+        gap: 3px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 7px 6px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+}
 </style>
 </head>
 
@@ -616,10 +721,40 @@ LIMIT 30
 
 @app.route("/")
 def home():
-
     query = request.args.get("q", "").strip()
     category = request.args.get("category", "").strip()
+
     total, publishers, articles, heading = get_news(query, category)
+
+    # Search live Google News when a topic has been entered.
+    if query:
+        live_articles = search_live_news(query)
+
+        # Keep only articles matching the selected category.
+        if category:
+            live_articles = [
+                article for article in live_articles
+                if detect_category(
+                    article.get("title", ""),
+                    article.get("description", "")
+                ) == category
+            ]
+
+        # Combine saved and live results without duplicate links.
+        combined = [dict(article) for article in articles]
+        existing_links = {article["link"] for article in combined}
+
+        for article in live_articles:
+            if article["link"] not in existing_links:
+                combined.append(article)
+                existing_links.add(article["link"])
+
+        articles = combined[:30]
+
+        if category:
+            heading = f"{category} News Results"
+        else:
+            heading = "Search Results"
 
     return render_template_string(
         HTML,
@@ -632,10 +767,6 @@ def home():
         category=category,
         show_refresh=not bool(os.environ.get("VERCEL"))
     )
-
-
-
-@app.route("/refresh", methods=["POST"])
 def refresh_news():
     if os.environ.get("VERCEL"):
         return (
@@ -1096,7 +1227,104 @@ Be specific, balanced, and transparent about uncertainty.
     text-decoration: none;
     font-weight: 500;
 }
+/* AI RESEARCH MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        padding: 16px !important;
+        overflow-x: hidden;
+    }
 
+    header {
+        display: flex !important;
+        flex-direction: column;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        gap: 12px;
+        padding: 16px 5% !important;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        margin: 22px auto;
+    }
+
+    h1 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    form input,
+    input[name="topic"] {
+        width: 100%;
+        max-width: 100%;
+        min-height: 48px;
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        min-height: 46px;
+    }
+
+    .card {
+        padding: 16px;
+        margin-top: 16px;
+    }
+
+    .report-heading {
+        font-size: 20px;
+    }
+
+    .report {
+        overflow-wrap: anywhere;
+        line-height: 1.65;
+    }
+
+    .report-meta {
+        gap: 8px;
+    }
+
+    .meta-badge {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+    .source-item {
+        padding: 13px;
+    }
+
+    .source-title,
+    .source-link {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 380px) {
+    body {
+        padding: 12px !important;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .report-heading {
+        font-size: 18px;
+    }
+}
 .source-link:hover {
     text-decoration: underline;
 }
@@ -1130,7 +1358,120 @@ Be specific, balanced, and transparent about uncertainty.
 .navbar a.active {
     color: #78aaff;
 }
+/* MOBILE RESPONSIVE IMPROVEMENTS */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
 
+    header {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navbar {
+        gap: 8px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .status {
+        display: none;
+    }
+
+    .container {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .hero {
+        padding: 22px 18px;
+    }
+
+    .hero h1 {
+        font-size: clamp(23px, 6vw, 30px);
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 18px 0;
+    }
+
+    .stat {
+        padding: 17px;
+    }
+
+    .stat h2 {
+        font-size: 25px;
+    }
+
+    .search-area {
+        margin: 25px 0;
+    }
+
+    .search-area form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-area input,
+    .search-area select,
+    .search-area button {
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+    }
+
+    .article {
+        padding: 18px;
+    }
+
+    .article h3 {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .section-heading {
+        margin: 24px 0 15px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar {
+        gap: 3px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 7px 6px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+}
         </style>
     </head>
 
