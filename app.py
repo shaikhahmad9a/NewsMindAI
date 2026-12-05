@@ -37,7 +37,7 @@ def detect_category(title, description):
     return "General"
 def initialize_serverless_database():
     """Create a temporary SQLite database from the bundled news snapshot."""
-    if not os.environ.get("VERCEL") or os.path.exists(DATABASE):
+    if not os.environ.get("VERCEL"):
         return
 
     connection = sqlite3.connect(DATABASE)
@@ -79,6 +79,19 @@ def initialize_serverless_database():
                 "",
                 article.get("category") or detect_category(title, article.get("description", ""))
             ))
+            cursor.execute("""
+            SELECT id, title, description
+            FROM articles
+            WHERE category IS NULL OR category = '' OR category = 'General'
+        """)
+        uncategorised_articles = cursor.fetchall()
+
+        for article_id, title, description in uncategorised_articles:
+            new_category = detect_category(title or "", description or "")
+            cursor.execute(
+                "UPDATE articles SET category = ? WHERE id = ?",
+                (new_category, article_id)
+            )
     except (OSError, json.JSONDecodeError) as error:
         print(f"Could not load bundled news snapshot: {error}")
 
