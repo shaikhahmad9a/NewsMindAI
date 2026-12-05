@@ -16,6 +16,25 @@ app = Flask(__name__)
 DATABASE = "/tmp/newsmind.db" if os.environ.get("VERCEL") else "newsmind.db"
 
 
+def detect_category(title, description):
+    text = f"{title} {description}".lower()
+
+    category_keywords = {
+        "Sports": ["cricket", "football", "soccer", "tennis", "ipl", "olympics", "fifa", "judo", "esports"],
+        "Technology & AI": ["artificial intelligence", " AI ", "technology", "software", "robot", "chip", "cyber"],
+        "Business": ["business", "stock market", "shares", "economy", "company", "trade", "finance"],
+        "Science": ["science", "space", "nasa", "isro", "research", "scientist", "climate"],
+        "Health": ["health", "medical", "hospital", "disease", "medicine", "doctor"],
+        "Entertainment": ["movie", "film", "music", "actor", "actress", "celebrity", "hollywood"],
+        "Politics": ["election", "government", "minister", "parliament", "political", "president", "prime minister"],
+        "World Affairs": ["war", "diplomacy", "international relations", "foreign affairs", "sanctions"]
+    }
+
+    for category, keywords in category_keywords.items():
+        if any(word in text for word in keywords):
+            return category
+
+    return "General"
 def initialize_serverless_database():
     """Create a temporary SQLite database from the bundled news snapshot."""
     if not os.environ.get("VERCEL") or os.path.exists(DATABASE):
@@ -58,7 +77,7 @@ def initialize_serverless_database():
                 link,
                 article.get("published", ""),
                 "",
-                article.get("category") or "General"
+                article.get("category") or detect_category(title, article.get("description", ""))
             ))
     except (OSError, json.JSONDecodeError) as error:
         print(f"Could not load bundled news snapshot: {error}")
