@@ -19,6 +19,13 @@ NEWS_SOURCES = {
     "The Japan Times": "https://www.japantimes.co.jp/feed/",
     "Kyodo News": "https://english.kyodonews.net/rss/all.xml",
     "Japan Today": "https://japantoday.com/feed",
+        # UNITED STATES NEWS
+    "ABC News": "https://abcnews.go.com/abcnews/usheadlines",
+    "CBS News": "https://www.cbsnews.com/latest/rss/us",
+    "NBC News": "https://feeds.nbcnews.com/nbcnews/public/news",
+    "PBS NewsHour": "https://www.pbs.org/newshour/feeds/rss/headlines",
+    "Politico": "https://rss.politico.com/politics-news.xml",
+    "The Hill": "https://thehill.com/feed/",
 
     # BUSINESS AND ECONOMY
     "NPR Business": "https://feeds.npr.org/1006/rss.xml",
