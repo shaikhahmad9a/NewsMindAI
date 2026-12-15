@@ -567,18 +567,38 @@ def get_news(query="", category=""):
     parameters = []
 
     if query:
-        search = f"%{query.lower()}%"
+        country_aliases = {
+            "us": ["united states", "united states of america", "u.s.", "u.s.a.", "usa", "american"],
+            "usa": ["united states", "united states of america", "u.s.", "u.s.a.", "us", "american"],
+            "united states": ["united states of america", "u.s.", "u.s.a.", "usa", "american"]
+        }
 
-        conditions.append("""
-            (
-                LOWER(COALESCE(title, '')) LIKE ?
-                OR LOWER(COALESCE(description, '')) LIKE ?
-                OR LOWER(COALESCE(publisher, '')) LIKE ?
-            )
-        """)
+        aliases = country_aliases.get(query.lower(), [])
 
-        parameters.extend([search, search, search])
+        if aliases:
+            search_conditions = []
 
+            for alias in aliases:
+                search_conditions.append("""
+                    LOWER(COALESCE(title, '') || ' ' ||
+                    COALESCE(description, '')) LIKE ?
+                """)
+                parameters.append(f"%{alias}%")
+
+            conditions.append("(" + " OR ".join(search_conditions) + ")")
+
+        else:
+            search = f"%{query.lower()}%"
+
+            conditions.append("""
+                (
+                    LOWER(COALESCE(title, '')) LIKE ?
+                    OR LOWER(COALESCE(description, '')) LIKE ?
+                    OR LOWER(COALESCE(publisher, '')) LIKE ?
+                )
+            """)
+
+            parameters.extend([search, search, search])
     if category:
         conditions.append("""
             LOWER(TRIM(COALESCE(category, ''))) = LOWER(TRIM(?))
