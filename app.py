@@ -594,10 +594,28 @@ def get_news(query="", category=""):
     if conditions:
         sql += " WHERE " + " AND ".join(conditions)
 
-    sql += """
-        ORDER BY id DESC
-        LIMIT 50
-    """
+   sql += """
+    ORDER BY datetime(
+        substr(published, 13, 4) || '-' ||
+        CASE substr(published, 9, 3)
+            WHEN 'Jan' THEN '01'
+            WHEN 'Feb' THEN '02'
+            WHEN 'Mar' THEN '03'
+            WHEN 'Apr' THEN '04'
+            WHEN 'May' THEN '05'
+            WHEN 'Jun' THEN '06'
+            WHEN 'Jul' THEN '07'
+            WHEN 'Aug' THEN '08'
+            WHEN 'Sep' THEN '09'
+            WHEN 'Oct' THEN '10'
+            WHEN 'Nov' THEN '11'
+            WHEN 'Dec' THEN '12'
+        END || '-' ||
+        substr(published, 6, 2) || ' ' ||
+        substr(published, 18, 8)
+    ) DESC
+    LIMIT 50
+"""
 
     cursor.execute(sql, parameters)
 
