@@ -14,6 +14,11 @@ NEWS_SOURCES = {
     "France 24": "https://www.france24.com/en/rss",
     "New York Times World": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
     "CBC World": "https://www.cbc.ca/webfeed/rss/rss-world",
+    
+    # JAPAN NEWS
+    "The Japan Times": "https://www.japantimes.co.jp/feed/",
+    "Kyodo News": "https://english.kyodonews.net/rss/all.xml",
+    "Japan Today": "https://japantoday.com/feed",
 
     # BUSINESS AND ECONOMY
     "NPR Business": "https://feeds.npr.org/1006/rss.xml",
