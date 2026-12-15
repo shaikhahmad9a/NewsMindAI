@@ -544,6 +544,7 @@ footer {
 """
 
 
+
 def get_news(query="", category=""):
 
     connection = sqlite3.connect(DATABASE)
@@ -559,59 +560,62 @@ def get_news(query="", category=""):
     """)
     publishers = cursor.fetchone()[0]
 
+    query = query.strip()
+    category = category.strip()
+
+    conditions = []
+    parameters = []
+
     if query:
-        search = f"%{query}%"
+        search = f"%{query.lower()}%"
 
-        cursor.execute("""
-                SELECT *
-                FROM articles
-                WHERE (
-                    title LIKE ?
-                    OR description LIKE ?
-                    OR publisher LIKE ?
-                )
-                AND (? = '' OR category = ?)
-                ORDER BY id DESC
-                LIMIT 50
-            """, (search, search, search, category, category))
+        conditions.append("""
+            (
+                LOWER(COALESCE(title, '')) LIKE ?
+                OR LOWER(COALESCE(description, '')) LIKE ?
+                OR LOWER(COALESCE(publisher, '')) LIKE ?
+            )
+        """)
 
-        heading = "Search Results"
+        parameters.extend([search, search, search])
 
-    else:
-        cursor.execute("""
-           SELECT *
-FROM articles
-WHERE (? = '' OR category = ?)
-        ORDER BY
-    datetime(
-        substr(published, 13, 4) || '-' ||
-        CASE substr(published, 9, 3)
-            WHEN 'Jan' THEN '01'
-            WHEN 'Feb' THEN '02'
-            WHEN 'Mar' THEN '03'
-            WHEN 'Apr' THEN '04'
-            WHEN 'May' THEN '05'
-            WHEN 'Jun' THEN '06'
-            WHEN 'Jul' THEN '07'
-            WHEN 'Aug' THEN '08'
-            WHEN 'Sep' THEN '09'
-            WHEN 'Oct' THEN '10'
-            WHEN 'Nov' THEN '11'
-            WHEN 'Dec' THEN '12'
-        END || '-' ||
-        substr(published, 6, 2) || ' ' ||
-        substr(published, 18, 8)
-    ) DESC
-LIMIT 30
-        """, (category, category))
+    if category:
+        conditions.append("""
+            LOWER(TRIM(COALESCE(category, ''))) = LOWER(TRIM(?))
+        """)
 
-        heading = "Latest Collected News"
+        parameters.append(category)
+
+    sql = """
+        SELECT *
+        FROM articles
+    """
+
+    if conditions:
+        sql += " WHERE " + " AND ".join(conditions)
+
+    sql += """
+        ORDER BY id DESC
+        LIMIT 50
+    """
+
+    cursor.execute(sql, parameters)
 
     articles = cursor.fetchall()
 
     connection.close()
 
+    if query and category:
+        heading = "Filtered Search Results"
+    elif query:
+        heading = "Search Results"
+    elif category:
+        heading = category + " News"
+    else:
+        heading = "Latest Collected News"
+
     return total, publishers, articles, heading
+
 
 
 @app.route("/")
