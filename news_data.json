@@ -29,6 +29,13 @@
     },
     {
         "publisher": "BBC World",
+        "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+        "description": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+        "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 15 Dec 2026 07:34:59 GMT"
+    },
+    {
+        "publisher": "BBC World",
         "title": "Guterres laments deepening conflict and division in farewell to United Nations",
         "description": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
         "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
@@ -96,62 +103,6 @@
         "description": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
         "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
         "published": "Mon, 14 Dec 2026 18:07:22 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-        "description": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
-        "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 22:25:15 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Japanese choose 'storm' as nation's word of the year",
-        "description": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
-        "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 17:17:00 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "At least 13 killed in armed attack in Colombia, president says",
-        "description": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-        "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 18:16:02 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-        "description": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-        "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 22:17:46 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Trump to host new Israeli PM in Florida next week",
-        "description": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-        "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 05:17:58 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-        "description": "IndiGo said its systems had been restored and operations were returning to normal.",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 07:54:07 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-        "description": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-        "published": "Mon, 14 Dec 2026 19:37:42 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-        "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-        "published": "Sun, 13 Dec 2026 20:59:41 GMT"
     },
     {
         "publisher": "BBC World",
@@ -330,8 +281,8 @@
     },
     {
         "publisher": "The Guardian",
-        "title": "Tafe and Legal Aid in NSW latest victims of cyber-attacks as hacking crisis continues",
-        "description": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Legal Aid and Tafe in New South Wales are the latest government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. On Tuesday afternoon, a spokesperson for the NSW attorney general, Michael Daley, said the government was “responding to a cyber security incident that may have involved unauthorised access” to information from Legal Aid, which provides free legal services to people on low incomes. Continue reading...",
+        "title": "NSW police, Tafe and Legal Aid latest victims of cyber-attacks as hacking crisis continues",
+        "description": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NSW police, Legal Aid and Tafe are the latest high-profile government agencies to report cyber-attacks more than 10 days after Woolworths revealed an incident had exposed the data of millions of Australians. NSW police said its cybercrime squad was alerted on Sunday to a potential data breach of a third-party service provider accessible on the police website. Continue reading...",
         "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
         "published": "Tue, 15 Dec 2026 06:50:02 GMT"
     },
@@ -435,6 +386,13 @@
     },
     {
         "publisher": "The Guardian",
+        "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
+        "description": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey. It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait. Continue reading...",
+        "link": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
+        "published": "Tue, 15 Dec 2026 07:30:14 GMT"
+    },
+    {
+        "publisher": "The Guardian",
         "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
         "description": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forensically examined for the first time early next year by a public inquiry, intensifying accusations of cold-blooded killing by the elite British unit. About 10,000 photographs, taken from reviews conducted after night raids in Helmand province, have been obtained by the inquiry, some appearing to suggest that Afghans were shot in the head while in bed or sleeping. Continue reading...",
         "link": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
@@ -463,10 +421,17 @@
     },
     {
         "publisher": "The Guardian",
-        "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
-        "description": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction • Don’t get This is India delivered to your inbox? Sign up here In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through a divisive bill that will expand parliament and redraw electoral constituencies, he will alter the country’s electoral framework, with far-reaching consequences for its already depleted democracy. India’s parliament is going to get supersized, with the number of MPs potentially jumping from 547 to 850. Along with this change, the central government will appoint a commission comprised of a former supreme court judge, election commissioners, parliamentarians and state legislators to determine constituency boundaries. Continue reading...",
-        "link": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
-        "published": "Tue, 08 Dec 2026 07:30:53 GMT"
+        "title": "UK wage growth grinds to halt and unemployment rises",
+        "description": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to the latest official snapshot of the jobs market. Figures from the Office for National Statistics (ONS) show average growth in total earnings, including bonuses, fell to 3.3% in the three months to October, down from 3.6% in the three months to September. Continue reading...",
+        "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+        "published": "Tue, 15 Dec 2026 07:35:48 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "Burnham plans to embed AI across UK public services and economy",
+        "description": "NHS, schools and councils would use technology more widely under proposals that also seek to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils. But it will also set out guidelines for the use of AI in public services, including: • Allowing professionals to spend more time with the people they serve, such as police officers with victims and doctors with patients. • Making it clear when AI plays a material part in an important public-service decision. • Giving humans the power to correct and reveal mistakes made by AI. • Being accountable to the public and transparent when things go wrong. The UK prime minister’s insistence on making AI a significant feature of the entire 10-year plan will stand in stark contrast to some other reports, including Alan Milburn’s inquiry into youth unemployment, which was criticised for paying insufficient attention to the disruptive power of AI. But the proposed expansion of the use of AI in public services and across the British economy are likely to raise concerns about its impact of the drive on jobs, especially those of entry-level professionals. Burnham will use a speech at the G20 in Miami on Tuesday to push for global safety standards on AI – but he also said his 10-year plan would demonstrate the UK’s ambition to harness the technology to improve public services. “AI will shape our future, socially and economically. It is an immense moment, and with our plan for Britain, this country will be ready to seize it,” he said. Continue reading...",
+        "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+        "published": "Tue, 15 Dec 2026 07:33:37 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -488,20 +453,6 @@
         "description": "People with a lot of money in traditional deposit accounts can use bonds to pay less tax on their interest High inflation and the prospect of a new savings tax in the UK are creating a dilemma for people with a lot of cash in traditional deposit accounts: where can they look for the best returns? The recent turbulence of the stock market will be off-putting for some, so what is the alternative? Continue reading...",
         "link": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
         "published": "Tue, 15 Dec 2026 07:00:14 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Letting children taste alcohol linked to greater risk of unsupervised drinking later on",
-        "description": "Children given sip of alcohol before age of 13 more likely to drink without parental permission in adolescence, study finds Is it OK to offer the children a sip of sherry at Christmas or a drop of champagne on New Year’s Eve? It is a debate that resurfaces every festive season. Some parents feel it is harmless – even potentially beneficial – to allow the kids a small sip of alcohol in a safe context to satisfy their curiosity. The French have been doing it for centuries. Continue reading...",
-        "link": "https://www.theguardian.com/society/2026/dec/15/letting-children-taste-alcohol-greater-risk-unsupervised-drinking-later-study",
-        "published": "Tue, 15 Dec 2026 06:00:15 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-        "description": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said. Seventy-five cross-party MPs have written to the prime minister calling on him to hold a Covid-style briefing on the threat posed by the climate and nature crisis. Continue reading...",
-        "link": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-        "published": "Tue, 15 Dec 2026 06:00:14 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -607,6 +558,13 @@
         "description": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
         "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
         "published": "Sun, 13 Dec 2026 07:45:12 -0500"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Venezuelan political prisoners freed after mass pardon",
+        "description": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+        "published": "Tue, 15 Dec 2026 07:29:30 +0000"
     },
     {
         "publisher": "Al Jazeera",
@@ -777,13 +735,6 @@
         "published": "Tue, 15 Dec 2026 00:33:48 +0000"
     },
     {
-        "publisher": "Al Jazeera",
-        "title": "Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh",
-        "description": "Iran's armed forces say eight tankers hit naval mines in the Strait of Hormuz over past day.",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-        "published": "Tue, 15 Dec 2026 00:00:00 +0000"
-    },
-    {
         "publisher": "France 24",
         "title": "A technical incident disrupts FRANCE 24's broadcasts and digital platforms",
         "description": "A technical incident is currently affecting FRANCE 24's broadcasts and digital platforms. We apologise for any inconvenience caused and will resume our normal programming as soon as possible.",
@@ -883,6 +834,13 @@
     },
     {
         "publisher": "France 24",
+        "title": "Brazil mourns Amazon defender Chief Raoni ahead of village burial",
+        "description": "Brazil is in mourning for Raoni Metuktire, the Kayapo leader who spent five decades fighting to protect the Amazon and its Indigenous peoples. The 94-year-old, who died on Monday, will be laid to rest in his family's village along the Amazonian Xingu River in the north of the country, following tributes from Brazilian President Lula, French President Emmanuel Macron and Sting.",
+        "link": "https://www.france24.com/en/americas/20261214-brazil-mourns-amazon-defender-chief-raoni-ahead-of-village-burial",
+        "published": "Mon, 14 Dec 2026 19:17:28 GMT"
+    },
+    {
+        "publisher": "France 24",
         "title": "G20 Summit: Russian FM absent from family photo",
         "description": "US President Donald Trump hosted G20 leaders at his Miami golf club on Monday, with Russia's Foreign Minister Sergei Lavrov absent from the summit family photo amid tensions over Ukraine.",
         "link": "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
@@ -943,13 +901,6 @@
         "description": "The makers of a new film about female genital mutilation (FGM) in The Gambia say the practice remains a big part of the culture in the country. FGM has been illegal in The Gambia for over a decade, but the filmmakers say there is a strong movement of rejection of Western cultural influence. The Arté documentary \"Excision en Gambie : la lame et la loi\", or \"The blade and the law\", meets those fighting to stop the practice but also those fighting to keep it alive. We spoke to filmmakers Hélène Lam Trong and Solenn Marcoux in Perspective.",
         "link": "https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm",
         "published": "Mon, 14 Dec 2026 15:42:38 GMT"
-    },
-    {
-        "publisher": "France 24",
-        "title": "Russia confirms three holiday ceasefires in Ukraine",
-        "description": "Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine controlled territory had surged by 76 percent compared to the same period last year.",
-        "link": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
-        "published": "Mon, 14 Dec 2026 15:12:51 GMT"
     },
     {
         "publisher": "New York Times World",
@@ -1047,7 +998,7 @@
         "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
         "description": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
         "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-        "published": "Tue, 15 Dec 2026 05:00:04 +0000"
+        "published": "Tue, 15 Dec 2026 07:28:17 +0000"
     },
     {
         "publisher": "New York Times World",
@@ -1696,9 +1647,1619 @@
     {
         "publisher": "The Japan Times",
         "title": "Japan’s defense spending battle reveals who’s boss in Tokyo",
-        "description": "The Defense Ministry initially wanted upwards of ¥80 trillion, eventually compromising with the Finance Ministry to get the number to ¥66.3 trillion.",
+        "description": "The Defense Ministry initially wanted upward of ¥80 trillion, eventually compromising with the Finance Ministry to get the number to ¥66.3 trillion.",
         "link": "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-defense-spending-power/",
         "published": "Tue, 15 Dec 2026 10:55:00 +0900"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "ICE officers testify Bay Area detentions greenlit with heart emoji not arrest order",
+        "description": "U.S. Immigration and Customs Enforcement officers have testified in federal court that they made immigration arrests in the San Francisco Bay Area before receiving arrest orders",
+        "link": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504",
+        "published": "Mon, 14 Dec 2026 20:41:48 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Christa Pike's attorneys want an independent test of the execution drugs used on her",
+        "description": "Attorneys for Christa Pike want Tennessee to preserve and allow for independent testing of the execution drugs used in her failed execution",
+        "link": "https://abcnews.com/US/wireStory/christa-pikes-attorneys-independent-test-execution-drugs-138931510",
+        "published": "Tue, 15 Dec 2026 02:33:52 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Putin tells the G20 that Russia is open to peace with Ukraine",
+        "description": "Russia’s President Vladimir Putin has told the world’s top economies that Moscow is open to a peaceful settlement with Ukraine",
+        "link": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730",
+        "published": "Mon, 14 Dec 2026 16:06:29 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Storm system brings rain, wind and higher temperatures along the East Coast",
+        "description": "Heavy rains are pounding portions of the East Coast as part of a storm system that's expected to bring strong winds and warm temperatures as it races from Florida to New England",
+        "link": "https://abcnews.com/US/wireStory/storm-system-brings-rain-wind-higher-temperatures-east-138915634",
+        "published": "Tue, 15 Dec 2026 02:11:34 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Supreme Court to weigh Calif. governor's move to change hundreds of death sentences",
+        "description": "California’s Supreme Court has indicated that Gov. Gavin Newsom is one vote short in his clemency bid",
+        "link": "https://abcnews.com/US/wireStory/californias-supreme-court-weigh-governors-move-change-hundreds-138913807",
+        "published": "Mon, 14 Dec 2026 22:22:25 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Melania Trump, IAEA teach students worldwide about peaceful nuclear technology uses",
+        "description": "First lady Melania Trump is announcing a partnership with the International Atomic Energy Agency to teach students around the world about peaceful uses for nuclear technology",
+        "link": "https://abcnews.com/US/wireStory/melania-trump-iaea-unite-teach-students-worldwide-peaceful-138912938",
+        "published": "Mon, 14 Dec 2026 12:44:28 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Merriam-Webster declares 'agency' its word of the year",
+        "description": "Merriam-Webster has chosen “agency” as its 2026 word of the year",
+        "link": "https://abcnews.com/US/wireStory/merriam-webster-declares-agency-word-year-138898038",
+        "published": "Mon, 14 Dec 2026 06:22:27 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+        "description": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+        "link": "https://abcnews.com/US/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896584",
+        "published": "Mon, 14 Dec 2026 03:50:21 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+        "description": "Global leaders have opened the annual Group of 20 summit by displaying a world divided over the governance of artificial intelligence, trade and the war in Ukraine",
+        "link": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403",
+        "published": "Mon, 14 Dec 2026 23:58:14 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
+        "description": "Death toll rises to 61 in earthquake that struck China’s Gansu province",
+        "link": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296",
+        "published": "Mon, 14 Dec 2026 00:14:48 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "A 17-year-old faces arraignment on murder charges in Chinese immigrant’s NYC subway beating death",
+        "description": "A 17-year-old is being arraigned on murder charges in connection with the fatal beating of a Chinese immigrant in the New York City subway that has sparked global outrage",
+        "link": "https://abcnews.com/US/wireStory/17-year-faces-arraignment-murder-charges-chinese-immigrants-138897677",
+        "published": "Mon, 14 Dec 2026 06:14:20 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+        "description": "Police are searching for a suspect after a 19-year-old man was shot and killed inside a Foot Locker store at a mall in Bloomington, Indiana, prompting evacuations at the mall and a lockdown at nearby Indiana University",
+        "link": "https://abcnews.com/US/wireStory/man-killed-suspect-flees-after-shooting-indiana-shopping-138892631",
+        "published": "Mon, 14 Dec 2026 01:42:57 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+        "description": "Nithya Raman is the 44th mayor of Los Angeles",
+        "link": "https://abcnews.com/US/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889519",
+        "published": "Mon, 14 Dec 2026 06:22:24 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+        "description": "Outgoing House Speaker Mike Johnson says he's assessing whether he may have “a bigger influence” from outside Congress or within as he considers leaving Capitol Hill before serving his full two-year term under Democratic control",
+        "link": "https://abcnews.com/US/wireStory/johnson-assessing-bigger-influence-things-congress-138888287",
+        "published": "Sun, 13 Dec 2026 12:41:55 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+        "description": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months",
+        "link": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370",
+        "published": "Sun, 13 Dec 2026 00:35:02 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+        "description": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+        "link": "https://abcnews.com/US/wireStory/judge-blocks-trumps-dc-golf-redo-latest-setback-138881585",
+        "published": "Sun, 13 Dec 2026 00:04:56 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Family of skier killed in California avalanche files lawsuit against guides",
+        "description": "The family of one of nine backcountry skiers killed in an avalanche in California’s Sierra Nevada has filed a lawsuit alleging the guides failed to heed signs of unsafe conditions or concerns raised by members of the group",
+        "link": "https://abcnews.com/US/wireStory/family-backcountry-skier-killed-california-avalanche-files-lawsuit-138881305",
+        "published": "Sat, 12 Dec 2026 23:25:48 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "The farm animal veterinarian shortage is becoming so dire some vets feel they can’t retire",
+        "description": "Farm animal veterinarians play a crucial role in the nation's food system by keeping animals healthy and wholesome",
+        "link": "https://abcnews.com/US/wireStory/farm-animal-veterinarian-shortage-becoming-dire-vets-feel-138883182",
+        "published": "Sun, 13 Dec 2026 05:49:44 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
+        "description": "San Francisco police are investigating an event in which an off-duty Customs and Border Protection officer fatally shot a driver in the city Friday evening",
+        "link": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101",
+        "published": "Sat, 12 Dec 2026 15:05:43 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
+        "description": "In the wake of a Friday “targeted attack” by a gunman, leaders of a Milwaukee mosque opened their food bank and moved forward with daily prayers",
+        "link": "https://abcnews.com/US/wireStory/milwaukee-mosque-urges-members-give-fear-opens-doors-138875304",
+        "published": "Sat, 12 Dec 2026 14:48:30 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Nationwide rallies honor NYC chef killed in brutal subway attack",
+        "description": "Rallies, marches and vigils across the country are honoring a Chinese immigrant who was beaten to death by youths in the New York City subway, sparking global outrage",
+        "link": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663",
+        "published": "Sun, 13 Dec 2026 15:01:40 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
+        "description": "A federal judge has rejected Boston Marathon bomber Dzhokhar Tsarnaev’s bid to disqualify two jurors in his case, leaving his death sentence in place",
+        "link": "https://abcnews.com/US/wireStory/boston-bombers-death-sentence-stands-after-judge-finds-138872463",
+        "published": "Sat, 12 Dec 2026 11:58:40 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+        "description": "Federal prosecutors have likened the killing of UnitedHealthcare CEO Brian Thompson on a New York sidewalk two years ago by Luigi Mangione to an act of terrorism in a filing with the judge who will sentence him next week",
+        "link": "https://abcnews.com/US/wireStory/prosecutors-liken-killing-unitedhealthcare-ceo-brian-thompson-act-138867129",
+        "published": "Sat, 12 Dec 2026 06:42:33 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
+        "description": "New York City is on track to have its lowest yearly murder total since World War II",
+        "link": "https://abcnews.com/US/wireStory/nyc-pace-fewest-murders-1944-liang-jiecais-killing-138868701",
+        "published": "Sat, 12 Dec 2026 06:42:12 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Hip-hop infuses every class at one of New York City's newest public high schools",
+        "description": "The Bronx School of Hip Hop is a new public high school in New York City that incorporates elements of hip-hop into every class students take",
+        "link": "https://abcnews.com/US/wireStory/hip-hop-infuses-class-new-york-citys-newest-138866819",
+        "published": "Sat, 12 Dec 2026 00:39:12 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+        "description": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+        "link": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+        "published": "Mon, 14 Dec 2026 23:27:50 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Community bands together to rescue dog who went missing and fell off cliff",
+        "description": "Archie, a 9-year-old dog, went missing last month for two days and nights. Somehow, he had fallen off a cliff, and the community came together to rescue him. Now, he's serving as the grand marshal of the 2026 Christmas Parade. Tony Dokoupil has the story.",
+        "link": "https://www.cbsnews.com/video/community-bands-together-rescue-dog-who-went-missing-fell-off-cliff/",
+        "published": "Mon, 14 Dec 2026 19:44:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Wife of Killers guitarist jumps from window with baby in arms during robbery",
+        "description": "Wealthy homeowners in Los Angeles are worried amid a string of break-ins while police search for suspects. In one case, the wife of The Killers guitarist Dave Keuning said she had to jump from a second-story window with their baby to escape intruders. Carter Evans has more.",
+        "link": "https://www.cbsnews.com/video/wife-killers-guitarist-jumps-window-baby-in-arms-robbery/",
+        "published": "Mon, 14 Dec 2026 19:42:08 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Philadelphia firefighter shot and killed after mistaking neighbor's house for his own",
+        "description": "An off-duty firefighter was shot and killed on Sunday by a neighbor after mistaking the neighbor's house for his own. Tom Hanson reports.",
+        "link": "https://www.cbsnews.com/video/philadelphia-firefighter-shot-killed-after-mistaking-neighbors-house-own/",
+        "published": "Mon, 14 Dec 2026 19:38:23 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Oklahoma officer repeatedly tases, pepper-sprays 70-year-old woman",
+        "description": "In Oklahoma, an entire small-town police force has resigned after one of its officers pepper-sprayed and repeatedly tased a 70-year-old woman. Jason Allen reports.",
+        "link": "https://www.cbsnews.com/video/oklahoma-officer-repeatedly-tases-pepper-sprays-70-year-old-woman/",
+        "published": "Mon, 14 Dec 2026 19:36:25 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "New NYC subway video shows moments before Jacky Liang's beating death",
+        "description": "Warning: Disturbing video. A 17-year-old, one of the three suspects charged in the murder of Jacky Liang, will be tried as an adult. Shanelle Kaul has more details on Monday's court proceedings.",
+        "link": "https://www.cbsnews.com/video/new-nyc-subway-video-shows-moments-before-jacky-liangs-beating-death/",
+        "published": "Mon, 14 Dec 2026 19:34:31 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Ukraine dominates G20 discussions as Putin virtually joined in, Zelenskyy not invited",
+        "description": "President Trump hosted world leaders at his own golf resort outside of Miami for the G20 Summit. In addition to trade, war was a big topic of discussion on Monday. Ed O'Keefe has the details.",
+        "link": "https://www.cbsnews.com/video/ukraine-dominates-g20-discussions-putin-virtually-joined-zelenskyy-not-invited/",
+        "published": "Mon, 14 Dec 2026 19:31:39 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Massive storm causes Florida flooding, Midwestern snow and hundreds of canceled flights",
+        "description": "A large storm system affected tens of millions of people across the eastern half of the U.S. on Monday. It caused floods in Florida, while bringing snow to the Plains and Midwest. Skyler Henry reports on the damage and Rob Marciano has the forecast.",
+        "link": "https://www.cbsnews.com/video/massive-storm-causes-florida-flooding-midwestern-snow-hundreds-canceled-flights/",
+        "published": "Mon, 14 Dec 2026 19:30:47 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "12/14: CBS Evening News",
+        "description": "Heavy rain and tornado threats target Florida; President Trump hosts the G20 Summit.",
+        "link": "https://www.cbsnews.com/video/121426-cbs-evening-news/",
+        "published": "Mon, 14 Dec 2026 18:30:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Congress juggles major legislation on key issues in final days",
+        "description": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
+        "link": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
+        "published": "Mon, 14 Dec 2026 18:20:51 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "The NYC Subway Is Getting More Dangerous. Why?",
+        "description": "Jie Cai \"Jacky\" Liang, a 42-year-old chef and Chinese immigrant, was riding the subway home in Brooklyn when he was punched, kicked and stomped to death on the platform. Three teenagers, now ages 13, 15 and 17, have been charged in connection with the attack. His death has prompted vigils across the country and a loud argument about what's broken in New York's subway system. Today, Rafael Mangual of the Manhattan Institute explains why crime in New York City is falling above ground but rising underground, and takes on the question: How much safety are we entitled to?",
+        "link": "https://www.cbsnews.com/video/nyc-subway-getting-more-dangerous-why/",
+        "published": "Mon, 14 Dec 2026 17:52:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "12/14: The Takeout with Major Garrett",
+        "description": "Trump hosts world leaders for G20 summit; Israel's new government launches probe into October 7 security failures.",
+        "link": "https://www.cbsnews.com/video/121426-the-takeout-with-major-garrett/",
+        "published": "Mon, 14 Dec 2026 17:00:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Off-duty Philadelphia firefighter fatally shot trying to enter wrong home, sources say",
+        "description": "Richard Thomas III, a 12-year veteran, was trying to unlock the front door with his key when the homeowner shot him, investigators said.",
+        "link": "https://www.cbsnews.com/news/cheltenham-shooting-philadelphia-firefighter-dead/",
+        "published": "Mon, 14 Dec 2026 16:57:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
+        "description": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
+        "link": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
+        "published": "Mon, 14 Dec 2026 16:08:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Principal 401(k) users can access accounts again after disruption",
+        "description": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
+        "link": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/",
+        "published": "Mon, 14 Dec 2026 15:40:38 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Maps and charts show record number of measles cases in U.S. this year",
+        "description": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
+        "link": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
+        "published": "Mon, 14 Dec 2026 14:57:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "What the new hemp ban means for THC-infused products",
+        "description": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+        "link": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+        "published": "Mon, 14 Dec 2026 14:30:56 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Entire police force resigns after bodycam shows woman's arrest",
+        "description": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
+        "link": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
+        "published": "Mon, 14 Dec 2026 13:56:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
+        "description": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
+        "link": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/",
+        "published": "Mon, 14 Dec 2026 13:19:17 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Repaying student loans? You have until year-end for a rate cut.",
+        "description": "Savings will vary depending on the size of a borrower's loan, the repayment timeline and the original interest rate.",
+        "link": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/",
+        "published": "Mon, 14 Dec 2026 13:06:37 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Ohio confirms teen measles death, its 1st fatal case in decades",
+        "description": "A 17-year-old died in Ohio from health complications of measles, the state's health director said Monday.",
+        "link": "https://www.cbsnews.com/news/ohio-teen-dies-measles-complications-first-death-decades/",
+        "published": "Mon, 14 Dec 2026 11:43:39 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Supreme Court rejects cases over Ten Commandments in schools",
+        "description": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
+        "link": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+        "published": "Mon, 14 Dec 2026 11:12:45 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
+        "description": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+        "link": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
+        "published": "Mon, 14 Dec 2026 10:36:44 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Ford faces mounting litigation over carbon monoxide risk",
+        "description": "Plaintiffs allege that Ford concealed a defect that poses a potentially lethal risk to owners of some Escape and Bronco Sport vehicles.",
+        "link": "https://www.cbsnews.com/news/ford-class-action-lawsuits-carbon-monoxide-recall/",
+        "published": "Mon, 14 Dec 2026 10:31:48 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Wife of The Killers guitarist jumps out second-floor window with baby to escape home invasion",
+        "description": "A recent uptick in Los Angeles burglaries has locals on edge, including The Killers guitarist Dave Keuning, whose wife jumped out their second-floor window to escape a break-in. Carter Evans reports.",
+        "link": "https://www.cbsnews.com/video/wife-of-the-killers-guitarist-jumps-out-second-floor-window-with-baby-to-escape-home-invasion/",
+        "published": "Mon, 14 Dec 2026 10:09:15 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Trump-created panel says no active criminal probe of Lisa Cook",
+        "description": "The Trump-created panel is examining mortgage fraud allegations against Lisa Cook in a hearing Monday and is then expected to make a recommendation on whether there is cause to oust her from the Fed board.",
+        "link": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
+        "published": "Mon, 14 Dec 2026 09:45:44 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Family of skier killed in avalanche claims guides ignored warnings",
+        "description": "The avalanche near Donner Summit was the nation's deadliest in nearly half a century.",
+        "link": "https://www.cbsnews.com/news/skier-killed-california-avalanche-family-lawsuit/",
+        "published": "Mon, 14 Dec 2026 08:54:14 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+        "description": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
+        "link": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
+        "published": "Sun, 13 Dec 2026 21:20:57 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "This week on \"Sunday Morning\" (Dec. 13)",
+        "description": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+        "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
+        "published": "Sun, 13 Dec 2026 12:00:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "12/13: Face The Nation",
+        "description": "This week on \"Face the Nation with Margaret Brennan,\" President Trump prepares to host the G20 in Doral, Florida, amid the Nvidia scandal. Rep. Jim Himes, the top Democrat on the House Intelligence Committee, discusses the latest. Plus, Sen. Tammy Duckworth and Rep. Dan Crenshaw join.",
+        "link": "https://www.cbsnews.com/video/121326-face-the-nation/",
+        "published": "Sun, 13 Dec 2026 10:30:00 -0500"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "What happened to the ‘golden era’ lame-duck session promised by Republicans?",
+        "description": "Lawmakers face a packed agenda in the final week of the 119th Congress before handing over control to Democrats. NBC News’ Sahil Kapur analyzes their remaining priorities ahead of a major shift in power in January.",
+        "link": "https://www.nbcnews.com/meet-the-press/video/what-happened-to-the-golden-era-lame-duck-session-promised-by-republicans-275250757824",
+        "published": "Mon, 14 Dec 2026 21:30:49 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
+        "description": "A federal judge dismissed a Trump administration case against former FBI Director James Comey, whom officials had accused of transmitting national defense information more than 10 years ago. NBC News' Gary Grumbach reports.",
+        "link": "https://www.nbcnews.com/video/judge-dismisses-d-c-criminal-case-against-comey-alleging-he-helped-leak-classified-information-275255365682",
+        "published": "Mon, 14 Dec 2026 22:27:33 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "European leaders ‘obviously’ critical of Putin as he virtually addressed G20: Foreign policy expert",
+        "description": "President Trump hosts the G20 summit at his resort in Doral, Florida where European leaders blasted Russian President Putin and the ongoing war in Ukraine. NBC News’ Monica Alba and Dan De Luce report on the summit. Richard Haass, president emeritus at the Council on Foreign Relations discusses the ongoing war in Ukraine and Trump’s expected meeting with Chinese President Xi.",
+        "link": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640",
+        "published": "Mon, 14 Dec 2026 21:39:38 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
+        "description": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
+        "link": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613",
+        "published": "Mon, 14 Dec 2026 17:24:13 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+        "description": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
+        "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+        "published": "Mon, 14 Dec 2026 22:07:39 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "StubHub changes its terms to make it harder for customers to dispute policies",
+        "description": "StubHub has changed its terms of service to make it harder to dispute its policies amid mounting legal costs in the wake of a World Cup ticket scam debacle.",
+        "link": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+        "published": "Mon, 14 Dec 2026 23:20:58 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+        "description": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
+        "link": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
+        "published": "Sun, 13 Dec 2026 14:00:06 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "StubHub changes its terms to make it harder for customers to dispute policies",
+        "description": "StubHub has changed its terms of service to make it harder to dispute its policies amid mounting legal costs in the wake of a World Cup ticket scam debacle.",
+        "link": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+        "published": "Mon, 14 Dec 2026 23:20:58 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "The math of the new Congress: From the Politics Desk",
+        "description": "In today’s data-heavy edition, Sahil Kapur digs into the new dividing lines in the House and the Senate, while Scott Bland zooms in on the key numbers to know from the latest NBC News Decision Desk Poll.",
+        "link": "https://www.nbcnews.com/politics/politics-news/math-new-congress-politics-desk-rcna614617",
+        "published": "Mon, 14 Dec 2026 22:46:08 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+        "description": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
+        "link": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+        "published": "Mon, 14 Dec 2026 22:07:39 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+        "description": "The parties in a landmark lawsuit over federal workers who were forced out of their jobs by the Trump administration have reached a settlement agreement.",
+        "link": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+        "published": "Mon, 14 Dec 2026 21:20:51 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Judge tosses another Trump administration effort to charge James Comey",
+        "description": "A federal judge on Monday dismissed a Trump administration case against former FBI Director James Comey.",
+        "link": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601",
+        "published": "Mon, 14 Dec 2026 20:49:37 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
+        "description": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for his children before he was ripped away from his family.",
+        "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494",
+        "published": "Mon, 14 Dec 2026 20:25:07 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Deen Castronovo, drummer for Journey, dies at 62",
+        "description": "Deen Castronovo, the longtime drummer and sometime singer for Journey, died in an Arizona hospital just days after he announced he was leaving the classic rock group to “focus on myself and my family,” the band has confirmed.",
+        "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505",
+        "published": "Mon, 14 Dec 2026 17:33:51 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "The 29+ best holiday gifts for sober-curious people",
+        "description": "Shop gifts for sober-curious people, including nonalcoholic spirits, mocktail kits, cozy sleep upgrades and Swedish candy.",
+        "link": "https://www.nbcnews.com/select/shopping/gifts-for-sober-curious-people-rcna610883",
+        "published": "Mon, 23 Nov 2026 16:45:42 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Save up to 50% on gifts from Sony, JBL, Bose and more at Amazon",
+        "description": "Save up to 50% on tech gifts on Amazon like headphones, e-readers, speakers and more from Sony, JBL, Bose and more.",
+        "link": "https://www.nbcnews.com/select/shopping/amazon-giftable-tech-sale-of-the-week-2026-rcna614542",
+        "published": "Mon, 14 Dec 2026 18:41:44 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "How to wash fleece bedding and clothing the right way, according to an expert",
+        "description": "I spoke to laundry experts to learn how to properly clean fleece bedding and clothing without ruining them. Plus, I found the best products to help you do it.",
+        "link": "https://www.nbcnews.com/select/shopping/how-to-clean-fleece-bedding-clothing-rcna614503",
+        "published": "Mon, 14 Dec 2026 15:45:00 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "The best creams and treatments to soothe dry, cracked heels",
+        "description": "You can treat cracked heels by moisturizing and exfoliating regularly. Browse creams and treatments for dry heels from Cerave, Aveeno, Aquaphor and more.",
+        "link": "https://www.nbcnews.com/select/shopping/how-care-dry-cracked-heels-according-dermatologists-ncna1080001",
+        "published": "Thu, 14 Nov 2019 16:10:00 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+        "description": "The Supreme Court allowed laws requiring public schools to display the Ten Commandments in classrooms in Texas and Louisiana to stay in place. Groups of families had challenged them in court, arguing the measures violate the First Amendment. NBC News' Gary Grumbach reports on how the incoming Democratic governor in Texas may handle the new law.",
+        "link": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984",
+        "published": "Mon, 14 Dec 2026 19:44:00 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask",
+        "description": "Former Vice President Kamala Harris is either the early front-runner for the 2028 Democratic presidential nomination, or one of a handful of possible contenders polling neck and neck in a wide-open primary.",
+        "link": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
+        "published": "Sun, 13 Dec 2026 14:00:40 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+        "description": "The parties in a landmark lawsuit over federal workers who were forced out of their jobs by the Trump administration have reached a settlement agreement.",
+        "link": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+        "published": "Mon, 14 Dec 2026 21:20:51 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Sen. Blumenthal calls for AI toymakers to implement safeguards for children",
+        "description": "In an interview with Morning News NOW, Sen. Richard Blumenthal, D-Conn., discussed his concerns about toys that incorporate artificial intelligence and the safeguards he is calling on manufacturers to implement to protect children.",
+        "link": "https://www.nbcnews.com/now/video/sen-blumenthal-calls-for-ai-toymakers-to-implement-safeguards-for-children-275224133870",
+        "published": "Mon, 14 Dec 2026 13:53:52 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Family of slain UnitedHealthcare CEO asks judge to sentence Luigi Mangione to life",
+        "description": "In letters calling for a federal judge to sentence Luigi Mangione to life in prison, the widow and sons of the slain UnitedHealthcare CEO Brian Thompson described him as an affectionate and thoughtful father who would always show up for his children before he was ripped away from his family.",
+        "link": "https://www.nbcnews.com/news/us-news/brian-thompson-family-letters-widow-sons-unitedhealthcare-ceo-want-lif-rcna614494",
+        "published": "Mon, 14 Dec 2026 20:25:07 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Parents speak out on hero security guard in Milwaukee mosque shooting",
+        "description": "The volunteer security guard who confronted a shooter Friday afternoon at a mosque in Milwaukee is being hailed as a hero for his actions including by his parents. NBC News’ Shaquille Brewster reports.",
+        "link": "https://www.nbcnews.com/nightly-news/video/parents-speak-out-on-hero-security-guard-in-milwaukee-mosque-shooting-275263045624",
+        "published": "Tue, 15 Dec 2026 00:04:27 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Oklahoma police chief and all officers resign amid backlash over 70-year-old woman’s arrest",
+        "description": "A small Oklahoma town is without a police force after its police chief and all of its officers resigned amid backlash over body camera footage showing an officer pepper-spraying a 70-year-old woman and using a Taser on her three times.",
+        "link": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+        "published": "Sun, 13 Dec 2026 23:55:27 GMT"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+        "description": "President Trump welcomed world leaders to his Florida golf resort for the annual G20 summit. Trade disputes, rising energy costs and wars abroad loom over the two days of talks. Trump is also set to meet with Chinese President Xi Jinping for the fourth time this year. White House correspondent Liz Landers reports from Doral, Florida.",
+        "link": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
+        "published": "Mon, 14 Dec 2026 18:55:16 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+        "description": "In our news wrap Monday, the Supreme Court is allowing Texas and Louisiana to continue requiring public schools to display the Ten Commandments in classrooms, a judge ruled that the 17-year-old charged in the fatal beating of a Chinese immigrant on the New York subway will be tried in adult court and a federal judge dismissed a criminal case against former FBI Director James Comey.",
+        "link": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+        "published": "Mon, 14 Dec 2026 18:50:57 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+        "description": "The new Israeli government created a state commission of inquiry into the 2023 Oct. 7 terror attacks. It is the first step in a series of changes that Prime Minister Gadi Eisenkot and his team are promising and beginning to lay out publicly. Nick Schifrin reports.",
+        "link": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance",
+        "published": "Mon, 14 Dec 2026 18:45:28 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
+        "description": "The deadly shooting at the Islamic Da'wa Center in Milwaukee is raising questions about the white supremacist ideology that may have motivated the gunman, the role of anti-Muslim rhetoric in fueling extremism and the growing threats facing Muslim Americans. Geoff Bennett spoke with Cynthia Miller-Idriss of American University's Polarization and Extremism Research and Innovation Lab.",
+        "link": "https://www.pbs.org/newshour/show/milwaukee-attack-highlights-dangers-of-anti-muslim-rhetoric-and-extremism",
+        "published": "Mon, 14 Dec 2026 18:40:30 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Namibia's century-long fight for justice after Germany's genocide",
+        "description": "What does a nation owe the descendants of those it persecuted and killed more than a century ago? It's a question at the heart of negotiations between Germany and Namibia, where German forces carried out a genocide. The countries are nearing a deal on an apology and $1.2 billion in development aid. Special correspondent Fred de Sam Lazaro reports. A warning: This story contains disturbing images.",
+        "link": "https://www.pbs.org/newshour/show/namibias-long-fight-for-justice-over-germanys-genocide",
+        "published": "Mon, 14 Dec 2026 18:35:45 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "How FEMA's outdated flood maps leave homeowners exposed to hidden risks",
+        "description": "After powerful storms fueled in part by a strong El Niño, many homeowners may be wondering just how vulnerable their homes are to flooding. FEMA's flood maps are designed to help assess that risk. But as the climate changes and communities grow, experts say those maps may not reflect the full extent of the threat. Stephanie Sy reports from Houston as part of our series, Tipping Point.",
+        "link": "https://www.pbs.org/newshour/show/how-femas-outdated-flood-maps-leave-homeowners-exposed-to-hidden-risks",
+        "published": "Mon, 14 Dec 2026 18:30:22 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Tamara Keith and Amy Walter on what the Republican-led Congress accomplished",
+        "description": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join Geoff Bennett to discuss the latest political news, including Republicans winning two House runoffs in Louisiana, what the GOP-led Congress accomplished over two years, the White House \"committee of inquiry\" into Federal Reserve governor Lisa Cook and Democrats pushing for a new Jeffrey Epstein investigation.",
+        "link": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-what-the-republican-led-congress-accomplished",
+        "published": "Mon, 14 Dec 2026 18:25:36 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+        "description": "The investigation is expected to take years and will look at decisions taken by former Prime Minister Benjamin Netanyahu and other top officials going back more than a decade.",
+        "link": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack",
+        "published": "Mon, 14 Dec 2026 18:24:03 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+        "description": "U.S. and Indian officials signed a trade deal on the sidelines of the G20 summit Monday afternoon after weeks of signaling that a breakthrough was close.",
+        "link": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
+        "published": "Mon, 14 Dec 2026 18:03:41 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy",
+        "description": "Measles cases in Kosovo surpassed 500 on Monday, a record high as health officials blame misinformation and low vaccination rates for an epidemic in the small Balkan nation.",
+        "link": "https://www.pbs.org/newshour/world/measles-cases-in-kosovo-hit-record-high-as-officials-blame-misinformation-for-vaccine-hesitancy",
+        "published": "Mon, 14 Dec 2026 17:54:29 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules",
+        "description": "Traditional Christmas treats like cookies, candy canes and eggnog are getting a surprising label: kosher certified. It is a measure of how mainstream the ancient Jewish dietary laws have become on U.S. store shelves.",
+        "link": "https://www.pbs.org/newshour/health/candy-canes-and-eggnog-get-kosher-certified-as-consumers-put-faith-in-jewish-dietary-rules",
+        "published": "Mon, 14 Dec 2026 17:30:28 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Ohio reports first measles death in decades in Wayne County",
+        "description": "Ohio is reporting its first measles-associated death in decades, involving an unvaccinated 17-year-old from Wayne County.",
+        "link": "https://www.pbs.org/newshour/health/ohio-reports-first-measles-death-in-decades-in-wayne-county",
+        "published": "Mon, 14 Dec 2026 17:06:17 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
+        "description": "Russian President Vladimir Putin told the world's top economies Monday that Moscow is open to a peaceful settlement with Ukraine, but he faced harsh criticism from European leaders who charged that he is the sole person responsible for the conflict.",
+        "link": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
+        "published": "Mon, 14 Dec 2026 16:41:43 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods",
+        "description": "Vietnamese authorities also approved plans for a $920 million Trump Tower in Hanoi on Friday, just before Vietnamese President To Lam left to attend the G20 gathering at Trump's Doral golf resort near Miami.",
+        "link": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+        "published": "Mon, 14 Dec 2026 16:38:58 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Judge dismisses classified leak case against former FBI director James Comey",
+        "description": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist, saying the Justice Department had missed a 10-year legal time limit for bringing an indictment.",
+        "link": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+        "published": "Mon, 14 Dec 2026 16:12:34 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
+        "description": "Authorities say the suspects are members of the FARC-EMC, a rebel group that profits from the drug trade and was designated a terrorist organization by the U.S. State Department in 2021.",
+        "link": "https://www.pbs.org/newshour/world/colombia-seeks-to-extradite-suspects-to-u-s-over-alleged-plot-to-kill-president",
+        "published": "Mon, 14 Dec 2026 16:09:09 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+        "description": "The chief spent his final days among his people in the region of Peixoto de Azevedo, in Brazil's Mato Grosso state, 1,500 kilometers (930 miles) north of the capital, Brasilia.",
+        "link": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94",
+        "published": "Mon, 14 Dec 2026 15:42:08 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
+        "description": "The U.S. Department of Education's announcement that it is dropping federal recognition of the American Bar Association's accrediting arm angered Democratic lawmakers, although law schools said students are likely to see few immediate changes.",
+        "link": "https://www.pbs.org/newshour/politics/despite-trumps-move-law-schools-predict-american-bar-association-will-keep-accrediting",
+        "published": "Mon, 14 Dec 2026 15:30:40 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Residents venture into homes near Serbia factory blast site",
+        "description": "Residents faced the devastation of their small town ravaged by a series of blasts on weekend at an explosives factory outside Serbia's capital Belgrade.",
+        "link": "https://www.pbs.org/newshour/world/residents-venture-into-homes-near-serbia-factory-blast-site",
+        "published": "Mon, 14 Dec 2026 14:50:17 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate",
+        "description": "Russia's military will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New Year's holidays, Russia's Defense Ministry announced on Monday.",
+        "link": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
+        "published": "Mon, 14 Dec 2026 14:24:59 -0500"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer.",
+        "description": "Several Democrats are making plays for Rep. Alexandria Ocasio-Cortez’s base now that she’s blown open the left lane of the 2028 presidential primary.",
+        "link": "https://www.politico.com/news/2026/12/14/progressive-democrats-2028-presidential-primary-01208305",
+        "published": "Mon, 14 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Trump takes the G20 stage",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
+        "published": "Mon, 14 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "DNC picks Philadelphia for 2028 convention",
+        "description": "Democrats selected a critical general-election battleground for their presidential convention.",
+        "link": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
+        "published": "Sun, 13 Dec 2026 17:38:31 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Inside Democrats’ race to go viral in 2028",
+        "description": "Democratic presidential hopefuls are beefing up their digital operations and courting talent, introducing a new front in the shadow presidential primary.",
+        "link": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
+        "published": "Sun, 13 Dec 2026 07:00:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "The nation’s cartoonists on the week in politics",
+        "description": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage readers of all political stripes. Here's an offering of the best of this week's crop, picked fresh off the Toonosphere. Edited by Matt Wuerker.",
+        "link": "https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157",
+        "published": "Fri, 11 Dec 2026 08:19:47 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Vance and Rubio’s Cold War?",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+        "published": "Fri, 11 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251",
+        "published": "Fri, 11 Dec 2026 00:00:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat",
+        "description": "He’s told several people he plans to launch his campaign in January.",
+        "link": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164",
+        "published": "Thu, 10 Dec 2026 16:30:09 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
+        "description": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
+        "link": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
+        "published": "Thu, 10 Dec 2026 05:55:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Dems descend on Downing Street",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167",
+        "published": "Thu, 10 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Republicans say ‘no amnesty.’ We asked them what that means.",
+        "description": "We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy.",
+        "link": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+        "published": "Thu, 10 Dec 2026 05:00:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Vance praises Joe Gruters amid RNC chair fight",
+        "description": "The comments at a private party for RNC members are the latest example of the Trump White House supporting Gruters ahead of the leadership election next month.",
+        "link": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
+        "published": "Wed, 09 Dec 2026 19:15:12 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Marco Rubio leaves door open for White House bid",
+        "description": "The secretary of State said he loves his job but did not explicitly commit to staying at the State Department through the end of President Donald Trump’s term.",
+        "link": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+        "published": "Wed, 09 Dec 2026 14:47:04 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
+        "published": "Wed, 09 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "AOC’s Senate bid has the progressive left scrambling",
+        "description": "Her absence has kicked off a search to find another big progressive name. It's also reshaping how other potential White House candidates are approaching their bids.",
+        "link": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440",
+        "published": "Tue, 08 Dec 2026 16:26:50 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
+        "description": "More than a dozen New York lawmakers, senior aides and operatives told POLITICO they don’t expect her to face a serious challenge.",
+        "link": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479",
+        "published": "Tue, 08 Dec 2026 11:19:18 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "AOC announces run for the Senate",
+        "description": "She rockets herself to front-runner status for New York’s open Senate seat in two years.",
+        "link": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823",
+        "published": "Tue, 08 Dec 2026 08:18:38 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Nancy Pelosi’s farewell",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/08/nancy-pelosis-farewell-2250206",
+        "published": "Tue, 08 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Progressives are waiting on AOC",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/07/progressives-are-waiting-on-aoc-2249070",
+        "published": "Mon, 07 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+        "description": "Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO.",
+        "link": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+        "published": "Sun, 06 Dec 2026 10:38:12 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Poll: Democrats are ending the year with no clear leader",
+        "description": "And, is this the end of the Trump era?",
+        "link": "https://www.politico.com/news/2026/12/05/poll-democrat-republican-party-leader-00963946",
+        "published": "Sat, 05 Dec 2026 11:30:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "State GOP chairs facing calls for removal nationwide",
+        "description": "Following a bloody midterm cycle, state Republican party chairs face calls for their ouster, a microcosm of the fight about the future of the party happening nationwide.",
+        "link": "https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212",
+        "published": "Sat, 05 Dec 2026 10:00:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026",
+        "description": "Democrats floated as potential future presidential candidates are building up their war chests, starting leadership PACs and giving to state parties in early primary states.",
+        "link": "https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796",
+        "published": "Fri, 04 Dec 2026 13:41:18 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Inside the leadership turmoil at a top LGBTQ+ political group",
+        "description": "More than 20 staffers — including half a dozen in leadership — have left the LGBTQ+ Victory Fund and Institute since Evan Low became CEO.",
+        "link": "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892",
+        "published": "Fri, 04 Dec 2026 05:55:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Huang’s shadow falls on Vance",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/04/huangs-shadow-falls-on-vance-2247134",
+        "published": "Fri, 04 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "The nation’s cartoonists on the week in politics",
+        "description": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage readers of all political stripes. Here's an offering of the best of this week's crop, picked fresh off the Toonosphere. Edited by Matt Wuerker.",
+        "link": "https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390",
+        "published": "Fri, 04 Dec 2026 05:00:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560",
+        "published": "Fri, 04 Dec 2026 00:00:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+        "description": "Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route.",
+        "link": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+        "published": "Thu, 03 Dec 2026 20:06:55 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Huang takes the hot seat",
+        "description": "",
+        "link": "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408",
+        "published": "Thu, 03 Dec 2026 05:45:00 EST"
+    },
+    {
+        "publisher": "Politico",
+        "title": "Jack Smith to publish memoir about Trump investigations",
+        "description": "The former special counsel said he believes “principles that underlie the rule of law in our country” are under siege.",
+        "link": "https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693",
+        "published": "Wed, 02 Dec 2026 13:14:46 EST"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’",
+        "description": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she believed President Trump’s refusal to sign the second iteration of the Epstein Files Transparency Act (EFTA) was because he was “all over the Epstein files.” “Why do you think [Trump won’t sign]? This guy’s all over the Epstein files,” she told reporters while walking around Capitol Hill. “We’ve seen…",
+        "link": "https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/",
+        "published": "Tue, 15 Dec 2026 03:48:58 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Lutnick won’t share private conversations with Trump during Nvidia hearing: Report",
+        "description": "Commerce Secretary Howard Lutnick reportedly will not share his private conversations with President Trump during his upcoming Senate Banking Committee hearing next week, according to a new report. Lutnick is scheduled to testify Thursday after multiple reports alleged he took a softer line on Nvidia and delayed adding Singaporean-based data center and cloud firm Megaspeed…",
+        "link": "https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/",
+        "published": "Tue, 15 Dec 2026 02:57:13 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
+        "description": "President Trump on Monday night is scheduled to host world leaders for a dinner at Mar-a-Lago during the Group of 20 (G20) summit, which is taking place at Trump National Doral Miami. The day started with the traditional “family photo,” which notably included Chinese President Xi Jinping, Russian Foreign Minister Sergey Lavrov and some leaders…",
+        "link": "https://thehill.com/homenews/administration/6280443-watch-live-trump-hosts-g20-banquet-dinner-at-mar-a-lago/",
+        "published": "Tue, 15 Dec 2026 01:06:37 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "US and India announce trade deal at G20",
+        "description": "Leaders from the United States and India announced they struck a trade deal during this year’s Group of 20 (G20) summit in Doral, Fla. “We’ve had a great relationship from the beginning,” President Trump stated before signing the deal, referring to Indian Prime Minister Narendra Modi. Modi posted to social media that he “had a…",
+        "link": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
+        "published": "Tue, 15 Dec 2026 00:17:12 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "House passes healthcare package, sending it to Senate",
+        "description": "The House overwhelmingly passed a bipartisan healthcare package Monday, sending it to the Senate for consideration. The lower chamber passed the package by a vote of 358-6. The package, dubbed the Health Care Extenders and Improvement Act, was brought to the floor under a fast-track process known as suspension of the rules, which requires two-thirds…",
+        "link": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/",
+        "published": "Tue, 15 Dec 2026 00:14:49 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Congress weighing public land sales commission",
+        "description": "{beacon} Energy & Environment Energy & Environment The Big Story Congress weighing public land sales commission Proposals to sell and swap federal lands are gaining momentum both under the Trump administration and in Washington more broadly as lawmakers consider creating a commission tasked with identifying policies to speed up such sales. © ASSOCIATED PRESS…",
+        "link": "https://thehill.com/newsletters/energy-environment/6280341-congress-weighing-public-land-sales/",
+        "published": "Mon, 14 Dec 2026 23:58:02 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Putin beams into G20 summit: 5 takeaways from Day 1 of Trump’s global gathering",
+        "description": "Russian President Vladimir Putin beamed into the Group of 20 (G20) summit Monday, delivering a video message defending Russia’s war in Ukraine without having to face pushback in person from Kyiv’s allies attending the forum at President Trump’s golf resort in Doral, Fla. Putin signaled no easing from his war in Ukraine and accused Europe…",
+        "link": "https://thehill.com/homenews/administration/6280287-g20-summit-trump-putin-ukraine-takeaways/",
+        "published": "Mon, 14 Dec 2026 23:45:43 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Judge rules Trump can’t put immigration conditions on counterterrorism, emergency preparedness funds",
+        "description": "The Trump administration cannot put immigration-related conditions on counterterrorism or emergency preparedness grants, a federal judge ruled Monday. Judge Mary McElroy, a Trump appointee, said the administration cannot impose such conditions on recipients of certain grants through the Federal Emergency Management Agency (FEMA). Several states sued the administration to prevent the conditions on funding through the…",
+        "link": "https://thehill.com/policy/energy-environment/6280296-trump-immigration-fema-grants/",
+        "published": "Mon, 14 Dec 2026 23:44:17 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA",
+        "description": "President Trump welcomed world leaders to his Trump National Doral Miami resort for the annual Group of 20 (G20) summit, which kicks off Monday. The leaders will head this evening to Mar-a-Lago, about an hour away in Palm Beach, Fla., for dinner at Trump’s estate. The day started with the traditional “family photo,” which notably…",
+        "link": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
+        "published": "Mon, 14 Dec 2026 23:43:59 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Senate advances farm bill that delays SNAP cuts",
+        "description": "The Senate voted overwhelmingly Monday to advance a five-year reauthorization of farm programs that would delay cuts to the federal Supplemental Nutrition Assistance Program (SNAP) for two years in a major concession to Democrats. The Senate voted 83-6 on a procedural motion to advance the legislation, which Senate Majority Leader John Thune (R-S.D.) plans to…",
+        "link": "https://thehill.com/homenews/senate/6279522-senate-farm-bill-snap-cuts-e15-gasoline-ethanol/",
+        "published": "Mon, 14 Dec 2026 23:38:09 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Real-life ‘Up’ house flies for 8 hours before landing",
+        "description": "The project was intended to fly for 24 hours and break the current record for helium balloon flight.",
+        "link": "https://thehill.com/blogs/in-the-know/6280270-real-life-up-house-helium-flight-california/",
+        "published": "Mon, 14 Dec 2026 23:27:36 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "More than 80 government agencies targeted by hackers exploiting Microsoft flaw: Report",
+        "description": "More than 80 federal, state and local government agencies were targeted by hackers using a serious Microsoft system flaw, according to a new report. Politico reported that two cyber intelligence firms, SOCRadar and Infrawatch, published separate findings asserting that hackers used a vulnerability discovered in Microsoft’s .NET software framework to attack government networks. Infrawatch’s findings,…",
+        "link": "https://thehill.com/policy/technology/6280248-hackers-target-government-microsoft-flaw/",
+        "published": "Mon, 14 Dec 2026 23:22:25 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump says Turkey agreed to remove S-400s in exchange for F-35 jets",
+        "description": "President Trump said Monday that Turkey has agreed to offload a Russian air defense system, the S-400, in order to purchase American-made F-35 fighter jets. Trump made the remarks on the sidelines of the Group of 20 summit being held at his golf resort in Doral, Fla., and shortly after he met with Turkish President…",
+        "link": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/",
+        "published": "Mon, 14 Dec 2026 22:46:14 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "House Rules Committee advances NDAA, sets up rule for final passage",
+        "description": "The House Rules Committee advanced the massive $1.15 trillion defense policy legislation in a party-line vote Monday, setting up the vote for the procedural rule Tuesday. If the rule passes, it tees up debates and the final vote on the National Defense Authorization Act (NDAA), which has passed in bipartisan fashion for 65 years. The…",
+        "link": "https://thehill.com/homenews/house/6280130-trump-threatens-veto-iran/",
+        "published": "Mon, 14 Dec 2026 22:37:21 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Johnson, outgoing Budget chair, regrets GOP failed to cut deficits",
+        "description": "GOP Sen. Ron Johnson (Wis.) expressed “regret” Monday over the One Big Beautiful Bill Act and argued Republicans did not do enough to rein in federal spending during President Trump’s first two years back in office. “We needed to return to reasonable pre-pandemic spending,” Johnson, who chairs the Senate Budget Committee, told reporters Monday on…",
+        "link": "https://thehill.com/homenews/senate/6279964-ron-johnson-one-big-beautiful-bill/",
+        "published": "Mon, 14 Dec 2026 22:23:56 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "House Rules Committee tees up second try on FISA 702",
+        "description": "The House Rules Committee on Monday made changes to a measure renewing the nation’s warrantless spy powers, seeking to appease the right wing of the GOP by shortening authorization for Section 702 of the Foreign Intelligence Surveillance Act from three years to less than a year. Section 702 allows the government to spy on foreigners…",
+        "link": "https://thehill.com/national-security/6280068-house-rules-shortens-section-702/",
+        "published": "Mon, 14 Dec 2026 22:21:06 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "DeSantis shuts down 2030 Senate speculation",
+        "description": "Outgoing Florida Gov. Ron DeSantis (R) responded to speculation concerning a potential Senate bid in 2030 for Sen. Rick Scott’s (R-Fla.) seat, shutting down the possibility. “If nominated I will not run. If elected I will not serve,” he wrote on social media, reacting to a poll commissioned by Stop the Spending Coalition. The poll,…",
+        "link": "https://thehill.com/homenews/campaign/6279980-ron-desantis-rejects-senate-run/",
+        "published": "Mon, 14 Dec 2026 22:14:39 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump open to waiving executive privilege for Lutnick to testify on chip exports to China",
+        "description": "President Trump said Monday he was open to waiving executive privilege for Commerce Secretary Howard Lutnick before he’s set to testify before the Senate Banking Committee on chip exports to China amid the scandal involving AI tech company Nvidia. Trump told reporters during the Group of 20 (G20) summit in Doral, Fla., that he thinks…",
+        "link": "https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/",
+        "published": "Mon, 14 Dec 2026 22:09:55 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Incoming DCCC chair says group needs to be ‘careful,’ ‘strategic’ about wading into Democratic primaries",
+        "description": "Rep. Greg Stanton (D-Ariz.), the incoming chair of House Democrats’ campaign arm, said Monday the organization should be “careful” and “strategic” about wading into House Democratic primaries moving forward. “The DCCC [Democratic Congressional Campaign Committee] exists to grow our majority, to get as many Democratic seats in the United States House of Representatives as possible,…",
+        "link": "https://thehill.com/homenews/campaign/6279996-stanton-dccc-house-primary-strategy/",
+        "published": "Mon, 14 Dec 2026 22:07:13 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Bipartisan senators press Lutnick to crack down on Nvidia chip exports",
+        "description": "A bipartisan group of lawmakers on the Senate Banking Committee is pressing Commerce Secretary Howard Lutnick to take several new steps to prevent the diversion of American AI chips ahead of the Cabinet member’s testimony later this week. Sen. Elizabeth Warren (D-Mass.), the Senate Banking Committee’s ranking member, along with Sens. Jim Banks (R-Ind.), John…",
+        "link": "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
+        "published": "Mon, 14 Dec 2026 22:06:40 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump says he has not spoken with Biden recently",
+        "description": "President Trump said Monday he has not spoken with former President Biden recently after the former president told The New York Times they had spoken within the past year. “Look, I don’t want to get into it, but I haven’t spoken with him in a long time,” Trump told reporters at the Group of 20…",
+        "link": "https://thehill.com/homenews/administration/6280009-biden-trump-phone-call/",
+        "published": "Mon, 14 Dec 2026 22:04:38 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "House to consider new votes on amended college sports bill that would cap coach buyouts",
+        "description": "The House Rules Committee on Monday agreed to a hold a procedural vote this week on an amended version of the Protect College Sports Act (PCSA), a controversial bill seeking to regulate the business of college sports, which failed to secure a full floor vote in the chamber last week. The committee voted 8-4 to…",
+        "link": "https://thehill.com/policy/sports-gaming/6279934-house-rules-amended-pcsa-vote/",
+        "published": "Mon, 14 Dec 2026 21:58:37 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "G20 members fire back at Putin, Lavrov: ‘You are not fighting Nazis’",
+        "description": "World leaders attending the Group of 20 (G20) summit Monday fired back at Russian President Vladimir Putin, condemning him and Russia’s war with Ukraine, and directly lambasted his foreign minister Sergey Lavrov. “You are not fighting Nazis in Ukraine, nor are we Nazis,” German Chancellor Friedrich Merz told Lavrov during the Doral, Fla.-based summit’s public…",
+        "link": "https://thehill.com/policy/international/6279745-g20-leaders-condemn-putin-war/",
+        "published": "Mon, 14 Dec 2026 21:32:18 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Oversight Democrats demand full investigation into Epstein network after new report",
+        "description": "Democrats on the House Oversight and Government Reform Committee are pressing for a full investigation into convicted sex offender Jeffrey Epstein’s network. “Epstein’s network must be fully investigated. The DOJ has failed to protect Epstein’s survivors for decades, and the White House cover-up continues,” the House Oversight Democrats’ account posted Sunday afternoon on the social…",
+        "link": "https://thehill.com/homenews/house/6279782-house-oversight-epstein-network-probe/",
+        "published": "Mon, 14 Dec 2026 21:15:41 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump seeks oil deal with China",
+        "description": "President Trump is hoping to make an oil-related deal with China, he said Monday during his opening remarks at the Group of 20 (G20) summit. Speaking in Doral, Fla., Trump said he hopes the U.S. will send more oil to China, where it would be refined. “Right now, we have more oil than any other…",
+        "link": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
+        "published": "Mon, 14 Dec 2026 21:15:23 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Federal judge halts prosecution of Comey on leak charges, citing statute of limitations",
+        "description": "A federal judge on Monday halted the Trump administration’s third attempt to prosecute former FBI Director James Comey, this time over allegations that he leaked sensitive national defense information to the media a decade ago. U.S. District Judge Trevor McFadden ruled that the Justice Department waited too long to try to bring charges against Comey, tossing a…",
+        "link": "https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/",
+        "published": "Mon, 14 Dec 2026 21:15:23 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Democratic rep asks why FBI wasn’t on Huang’s case",
+        "description": "Rep. Sam Liccardo (D-Calif.) questioned why federal authorities, mainly the FBI, weren’t doing more to investigate Nvidia CEO Jensen Huang’s ties to an accused Chinese intelligence asset. “Well, there’s bipartisan agreement that there needs to be much more course correction, to be sure,” Liccardo, a former San Jose mayor, stated during an appearance on NewsNation’s…",
+        "link": "https://thehill.com/homenews/house/6279805-democrats-accuse-fbi-huang-security-failure/",
+        "published": "Mon, 14 Dec 2026 21:08:50 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Ohio reports first measles death in more than 4 decades",
+        "description": "An unvaccinated 17-year-old in Ohio died of measles, state officials said Monday, marking the state’s first measles-associated death in decades and expanding the national number of fatalities to at least 18. Ohio Gov. Mike DeWine (R) during a news conference urged parents to vaccinate their children and said there hasn’t been a recorded measles death…",
+        "link": "https://thehill.com/homenews/state-watch/6279717-ohio-first-measles-death-decades/",
+        "published": "Mon, 14 Dec 2026 20:33:27 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Oklahoma police force resigns after 70-year-old woman tased",
+        "description": "The police force in a small Oklahoma town resigned after residents criticized a local officer for shocking a 70-year-old woman with a Taser during a traffic stop. “Public trust is fundamental to effective law enforcement and responsible municipal government,” a Howe, Okla., town official told community members at a Friday meeting. “Following the incident, the…",
+        "link": "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
+        "published": "Mon, 14 Dec 2026 20:25:08 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump administration settles after federal workers challenged mass layoffs",
+        "description": "Federal employee unions signed a sweeping deal with the Trump administration to bring to a formal close the White House’s plans to lay off thousands of federal workers. Spurred by the Department of Government Efficiency (DOGE), which was led at one point by billionaire Elon Musk, departments across government had been ordered to engage in…",
+        "link": "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/",
+        "published": "Mon, 14 Dec 2026 20:18:01 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+        "description": "Sen. Josh Hawley (R-Mo.) is introducing legislation Monday blocking China’s access to U.S. AI technology as bipartisan concerns mount over allegations of advanced computer chip smuggling into China. It comes amid an extramarital affair scandal involving Nvidia CEO Jensen Huang and Alice Huang, a former executive at the Singapore-based company Megaspeed accused of being a…",
+        "link": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+        "published": "Mon, 14 Dec 2026 20:03:56 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Watch: Jeffries speaks as lawmakers face year-end NDAA crunch",
+        "description": "House Minority Leader Hakeem Jeffries (D-N.Y.) will speak with reporters Monday afternoon as lawmakers face a year-end standoff over the annual Defense policy bill and other priorities. Jeffries has warned that Democrats will not support the National Defense Authorization Act (NDAA) without new restrictions on President Trump’s military operations against Iran, calling the conflict a…",
+        "link": "https://thehill.com/homenews/house/6279451-watch-live-hakeem-jeffries-democrats-year-end-priorities-iran-war-ndaa-fisa-college-sports-presser/",
+        "published": "Mon, 14 Dec 2026 20:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Blumenthal follows up with Trump ballroom donors",
+        "description": "Sen. Richard Blumenthal (D-Conn.) on Monday followed up with CEOs of companies that donated to President Trump’s White House ballroom project. In letters to 26 corporate leaders, Blumenthal wrote the Senate Permanent Subcommittee on Investigations “has additional questions about the timing, circumstances, and purpose” of the donations. “The American people are entitled to know whether…",
+        "link": "https://thehill.com/homenews/senate/6279590-blumenthal-probes-trump-ballroom-donations/",
+        "published": "Mon, 14 Dec 2026 19:45:08 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Tonya Harding returns to the ice for ‘Tonya and Friends’ show",
+        "description": "Harding became a household name in 1994 after her ex-husband was involved in the attack on fellow US figure skater Nancy Kerrigan.",
+        "link": "https://thehill.com/blogs/in-the-know/6279332-tonya-harding-returns-new-show/",
+        "published": "Mon, 14 Dec 2026 19:38:11 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Natural food dyes linked to higher blood pressure risk, study finds",
+        "description": "The study found that adults who consumed the most synthetic or natural food coloring had a 39% greater chance of developing high blood pressure.",
+        "link": "https://thehill.com/policy/healthcare/6279487-natural-food-dyes-high-blood-pressure-study/",
+        "published": "Mon, 14 Dec 2026 19:32:21 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "New Democratic governors start to pull National Guard troops from DC",
+        "description": "Incoming Democratic governors who ousted Republicans in November have begun pulling their National Guard troops from the streets of Washington, D.C. Following devastating midterm election losses for the Republican Party that saw six governors’ seats flipped from red to blue, officials from Alaska, Georgia, Iowa, Nevada and Pennsylvania — which reelected incumbent Gov. Josh Shapiro…",
+        "link": "https://thehill.com/policy/defense/6279542-democratic-governors-recall-national-guard/",
+        "published": "Mon, 14 Dec 2026 19:27:39 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "NJ governor would be ‘furious’ if Democratic presidential candidates are ‘all straight white men’",
+        "description": "New Jersey Gov. Mikie Sherrill (D) said she would be “furious” if the Democratic presidential candidates for the 2028 election are “all straight white men.” “If I see a slate on a debate stage of all straight white men, I’m going to be furious. I love straight white men. I married one,” Sherrill told host…",
+        "link": "https://thehill.com/homenews/campaign/6279486-sherrill-democratic-candidates-diversity/",
+        "published": "Mon, 14 Dec 2026 19:16:04 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Saudi crown prince calls for securing freedom of navigation in Strait of Hormuz",
+        "description": "Saudi Crown Prince Mohammed bin Salman called on world leaders Monday to secure the freedom of navigation for commercial vessels in the Strait of Hormuz amid the backdrop of the Iran war. Known colloquially as MBS, the de facto leader of Saudi Arabia skipped attending the Group of 20 (G20) summit in Miami in person…",
+        "link": "https://thehill.com/policy/international/6279336-saudi-mohammad-bin-salman-strait-of-hormuz-iran-war-freedom/",
+        "published": "Mon, 14 Dec 2026 19:09:49 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Mamdani: Mosque shooting ‘natural conclusion’ of GOP anti-Muslim rhetoric",
+        "description": "Politicians have every right to debate immigration, national security, terrorism and religious extremism. But there is a fundamental difference between confronting extremism and portraying an entire religious population as dangerous, disloyal or incapable of belonging in this country.",
+        "link": "https://thehill.com/opinion/lindseys-lens/6279502-mamdani-mosque-shooting-natural-conclusion-of-gop-anti-muslim-rhetoric/",
+        "published": "Mon, 14 Dec 2026 19:05:48 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Clueless Mamdani reacts to subway killing: $150 million on mental health!",
+        "description": "Maybe before throwing away another $150 million on yet another feel-good liberal welfare program that won’t accomplish very much, maybe we can consider practical solutions to the problems of violent crime on the streets and subway — beginning with more enforcement.",
+        "link": "https://thehill.com/opinion/robbys-radar/6279470-mamdani-subway-murder-response/",
+        "published": "Mon, 14 Dec 2026 18:54:03 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump meets with Erdoğan, Lâm, Modi on sidelines of G20",
+        "description": "President Trump will hold a series of bilateral meetings with world leaders Monday afternoon on the sidelines of the Group of 20 (G20) summit in Miami. He is scheduled to meet with Turkish President Recep Tayyip Erdoğan, participate in a bilateral signing ceremony with Vietnamese President Tô Lâm and sit down with Indian Prime Minister…",
+        "link": "https://thehill.com/homenews/administration/6279418-watch-live-donald-trump-g-20-bilateral-meetings-erdogan-lam-modi/",
+        "published": "Mon, 14 Dec 2026 18:51:21 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+        "description": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced a bill Monday that would strengthen the Commerce Department’s oversight of new AI models, including by giving the agency the power to temporarily halt the testing or rollout of certain models. The measure, called the Frontier Model Visibility Act, would require large frontier AI developers to…",
+        "link": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+        "published": "Mon, 14 Dec 2026 18:45:53 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Putin defends invasion of Ukraine in video message to G20",
+        "description": "Russian President Vladimir Putin defended his invasion of Ukraine in a video message to the Group of 20 (G20) summit on Monday, addressing more than a dozen of the world’s leading economies, which have imposed economic pressure on Moscow over the course of the nearly five-year war. Putin said European economic sanctions and ending energy…",
+        "link": "https://thehill.com/policy/international/6279292-putin-defends-ukraine-invasion-g20/",
+        "published": "Mon, 14 Dec 2026 18:13:10 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Ocasio-Cortez: National Guard members feel ‘uncomfortable’ while deployed in DC",
+        "description": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) on Saturday said National Guard members deployed in Washington, D.C., feel “uncomfortable” operating among the public, after President Trump offered to deploy members into New York City following the death of a Chinese immigrant chef. The New York lawmaker told Fox News that despite Trump’s claim that deploying the National Guard…",
+        "link": "https://thehill.com/homenews/state-watch/6279187-ocasia-cortez-opposes-national-guard-nyc/",
+        "published": "Mon, 14 Dec 2026 18:12:56 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Vietnam dropping tariffs on US industrial goods",
+        "description": "Vietnam will drop tariffs on American industrial goods via a deal President Trump will sign on Monday, the top U.S. trade negotiator said. “We’ll sign a trade deal with Vietnam, where Vietnam is going to reduce all of its tariffs on American industrial goods to zero for everything,” U.S. Trade Representative Jamieson Greer told Shannon…",
+        "link": "https://thehill.com/homenews/administration/6279212-vietnam-tariffs-us-industrial-goods-trump/",
+        "published": "Mon, 14 Dec 2026 18:10:41 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "The midterms are over. The conservative comeback begins.",
+        "description": "Following the largest Republican defeat in over 50 years, Allison Weisenberger of the Freedom Caucus Fund argues that the GOP must recruit a new generation of conservative leaders and maintain legislative resolve to reclaim a majority in 2028.",
+        "link": "https://thehill.com/opinion/campaign/6278077-republican-defeat-lessons-learned/",
+        "published": "Mon, 14 Dec 2026 18:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Golden Trump statue greets world leaders at G20",
+        "description": "A golden statue of President Trump is greeting leaders at the Group of 20 (G20) summit this week. The statue at the Trump National Doral Miami in Florida can be seen in a photo posted to Instagram by Reuters on Monday, with the summit taking place at the resort. In May, the president posted a…",
+        "link": "https://thehill.com/policy/international/6279260-trump-gold-statue-g20-summit/",
+        "published": "Mon, 14 Dec 2026 17:44:54 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "We need a Democratic Royal Rumble for 2028",
+        "description": "Reflecting on the crowded Republican primary of 2016 and the perceived failures of recent Democratic cycles, Joslin Joseph argues that the Democratic Party needs a robust, competitive field of diverse candidates to prepare for the 2028 election.",
+        "link": "https://thehill.com/opinion/campaign/6277614-democratic-party-needs-royal-rumble/",
+        "published": "Mon, 14 Dec 2026 17:30:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Duckworth: I don’t take Rubio seriously at all",
+        "description": "Sen. Tammy Duckworth (D-Ill.) brushed off Secretary of State Marco Rubio’s opposition to congressional restrictions on President Trump’s conflict with Iran, as lawmakers race to pass the annual Defense policy bill. “I don’t take him seriously at all because he often says one thing and then he does something completely different,” Duckworth said in an…",
+        "link": "https://thehill.com/homenews/senate/6279039-tammy-duckworth-marco-rubio-iran-war-restrictions/",
+        "published": "Mon, 14 Dec 2026 17:08:58 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Tillis: 2028 GOP candidates shouldn’t try to recreate Trump ‘magic’",
+        "description": "Outgoing Sen. Thom Tillis (R-N.C.) on Sunday said Republican candidates seeking the party’s presidential nomination should not try to recreate President Trump’s “magic” when he clinched the nomination in 2016. Tillis told NBC News’s Kristen Welker on “Meet the Press” that the Republican Party should return to being the party of former President Reagan: “free…",
+        "link": "https://thehill.com/homenews/campaign/6278873-tillis-urges-gop-return-reagan/",
+        "published": "Mon, 14 Dec 2026 17:06:46 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Milestone markers on the Senate Judiciary Committee",
+        "description": "Sen. Chuck Grassley reflected on his 46-year career on the Senate Judiciary Committee, highlighting his role in confirming numerous federal judges and overseeing key areas such as immigration reform and antitrust enforcement.",
+        "link": "https://thehill.com/opinion/judiciary/6278046-grassley-judiciary-committee-legacy/",
+        "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "It’s the worst of times for Howard Lutnick",
+        "description": "Lutnick, facing subpoena, is scheduled to testify to Congress on Thursday.",
+        "link": "https://thehill.com/opinion/congress-blog/the-administration/6277364-lutnick-ai-chip-export-scandal/",
+        "published": "Mon, 14 Dec 2026 16:30:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Khanna: Vance has become ‘irrelevant’",
+        "description": "Rep. Ro Khanna (D-Calif.) on Sunday called Vice President Vance “irrelevant,” saying that he would be “shocked if the Republicans actually make him” their 2028 presidential nominee. Vance came up during an interview Khanna had with left-wing political commentator Jack Cocchiarella on his show “On Sunday.” Khanna was asked by Cocchiarella whether he had been…",
+        "link": "https://thehill.com/homenews/house/6278882-khanna-calls-vance-irrelevant/",
+        "published": "Mon, 14 Dec 2026 16:26:59 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Watch: Melania Trump brings ‘Fostering the Future’ to G20 summit",
+        "description": "First lady Melania Trump is bringing her “Fostering the Future Together” initiative to the Group of 20 (G20) summit Monday, convening spouses of world leaders to discuss children’s education and access to technology. Melania Trump launched the global coalition at the United Nations in 2025. It has since grown to nearly 60 participating nations, with…",
+        "link": "https://thehill.com/homenews/administration/6278618-watch-live-melania-trump-fostering-the-future-initiative-g20-summit-miami/",
+        "published": "Mon, 14 Dec 2026 16:25:04 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Buttigieg, Rubio lead 2028 presidential fields in new poll",
+        "description": "Former Transportation Secretary Pete Buttigieg (D) and Secretary of State Marco Rubio (R) are narrowly leading their parties’ respective 2028 presidential primaries in new polling. The latest Yale Youth Poll showed Buttigieg, the Biden administration’s Transportation secretary, with 16 percent support at the top of the Democratic field, followed by former Vice President Kamala Harris…",
+        "link": "https://thehill.com/homenews/campaign/6278862-yale-poll-democratic-republican-primary-race/",
+        "published": "Mon, 14 Dec 2026 16:20:33 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Pelosi: Democrats ‘should not be beholden’ to DSA members",
+        "description": "Outgoing Rep. Nancy Pelosi (D-Calif.) on Sunday said Democrats should not be obligated to members of the caucus who are part of the Democratic Socialists of America (DSA) in the new Congress. “When you have 260 Democrats, 15 DSA are important,” Pelosi told CNN’s Dana Bash on “State of the Union.” “You’re respectful of that,…",
+        "link": "https://thehill.com/homenews/campaign/6278554-democrats-dsa-member-influence/",
+        "published": "Mon, 14 Dec 2026 16:15:38 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "The US is divided, but not in the ways you think",
+        "description": "Americans hold a complex mix of values and beliefs that defy conventional stereotypes and do not fit easily into either party’s agenda.",
+        "link": "https://thehill.com/opinion/congress-blog/politics/6275890-pew-research-political-typology-lessons/",
+        "published": "Mon, 14 Dec 2026 16:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Raskin doesn’t rule out 2028 presidential run",
+        "description": "Rep. Jamie Raskin (D-Md.) is leaving the door open for a possible White House bid in 2028, adding another name to the growing list of Democrats eyeing what will likely be a crowded presidential field. In an interview with ABC’s “This Week,” Raskin was asked about a Politico report saying former Speaker Nancy Pelosi (D-Calif.),…",
+        "link": "https://thehill.com/homenews/campaign/6278649-raskin-leaves-door-open-presidency-run/",
+        "published": "Mon, 14 Dec 2026 15:39:05 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Vietnam announces Trump Tower Hanoi approval",
+        "description": "Vietnam announced that a Trump Tower to be built in Hanoi reached approval ahead of Vietnamese President Tô Lâm’s visit to the U.S. for the Group of 20 (G20) summit at President Trump’s Miami-area resort. Officials on Friday approved the $920 million building following a fast review, according to documents reviewed by The Associated Press.…",
+        "link": "https://thehill.com/policy/international/6278303-vietnam-announces-trump-tower-hanoi-approval/",
+        "published": "Mon, 14 Dec 2026 15:37:32 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump drops Dimon from debanking lawsuit",
+        "description": "Attorneys for President Trump last week removed JPMorgan Chase CEO Jamie Dimon from a lawsuit the president filed against the bank earlier this year over alleged debanking. Trump’s amended complaint, which his lawyers filed Wednesday in U.S. District Court for the Southern District of New York, solely lists JPMorgan Chase as the defendant. The initial…",
+        "link": "https://thehill.com/business/6278687-trump-removes-dimon-jpmorgan-lawsuit/",
+        "published": "Mon, 14 Dec 2026 15:33:53 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Meta apps, Microsoft experience overnight outage",
+        "description": "Microsoft and Meta’s platforms were back online Monday following a brief overnight outage impacting the popular social media sites Instagram and Facebook and Microsoft’s Azure platform. According to Downdetector.com, more than 34,000 users reported problems with Instagram shortly before midnight on Sunday evening, while more than 7,000 users reported issues with Facebook. Thousands of users…",
+        "link": "https://thehill.com/policy/technology/6278382-meta-apps-microsoft-experience-overnight-outage/",
+        "published": "Mon, 14 Dec 2026 15:30:46 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "JD Vance is trying to rebrand himself. It’s not working.",
+        "description": "Vance’s cramped vision of who qualifies as a neighbor worthy of policies that recognize their humanity falls short of most American voters.",
+        "link": "https://thehill.com/opinion/congress-blog/the-administration/6275695-vance-2028-presidential-bid/",
+        "published": "Mon, 14 Dec 2026 15:30:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Supreme Court declines to take up Ten Commandments case, allowing classroom mandates to stand",
+        "description": "The Supreme Court on Monday declined to take up a challenge to laws on Ten Commandment displays in public school classrooms, letting the rules stand in multiple states. A group of families appealed to the Supreme Court to stop the displays ordered by law in Texas, though the high court’s refusal to hear the case…",
+        "link": "https://thehill.com/homenews/education/6278670-supreme-court-ten-commandments-classrooms-texas/",
+        "published": "Mon, 14 Dec 2026 15:28:41 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Tucker Carlson on potential Rubio White House bid: ‘Are you kidding?’",
+        "description": "Conservative commentator Tucker Carlson is scoffing at speculation that Secretary of State Marco Rubio could run for president in 2028. “You’re the secretary of State and the national security adviser, and you’re leaving with two hot wars in progress?” Carlson told Politico’s Playbook over the weekend. “Both of them are worse than when you got there. And…",
+        "link": "https://thehill.com/homenews/media/6278429-tucker-carlson-marco-rubio-2028-white-house-bid/",
+        "published": "Mon, 14 Dec 2026 15:10:13 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "90 years after FDR’s failure, Democrats are flirting with court-packing again",
+        "description": "In 1937, Democrats who supported much of Roosevelt’s agenda still refused to let him remake the court. Their restraint is a large part of why we still have nine justices, and why a Supreme Court ruling still carries institutional legitimacy.",
+        "link": "https://thehill.com/opinion/judiciary/6275392-supreme-court-expansion-norms/",
+        "published": "Mon, 14 Dec 2026 15:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Iran claims attack on Kuwait base used by US forces",
+        "description": "Iran on Monday claimed a drone attack on a Kuwait air base used by U.S. forces, the latest such attack on American military assets in the Persian Gulf region. The drone strike targeted a “radio command-and-control center for American drones supporting oil smuggling” at the Ali Al Salem Air Base, according to Tehran’s state-run IRNA…",
+        "link": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
+        "published": "Mon, 14 Dec 2026 14:57:12 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "GOP senator: Rubio, Bessent may be asked for Nvidia testimony",
+        "description": "Sen. John Kennedy (R-La.), a member of the Senate Banking Committee, says that Secretary of Treasury Scott Bessent and Secretary of State Marco Rubio may be asked to testify before Congress about the diversion of advanced Nvidia chips to China. “We — at some point — we’ll ask the secretary of Treasury to come in…",
+        "link": "https://thehill.com/homenews/senate/6278472-john-kennedy-bessent-rubio-nvidia-testimon/",
+        "published": "Mon, 14 Dec 2026 14:48:24 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump convenes G20 session with global leaders",
+        "description": "President Trump on Monday will convene a plenary session of the Group of 20 (G20) leaders at his Doral resort in Miami. The two-day gathering of leaders is expected to focus on trade, economic growth and international relations, with discussions also taking place against the backdrop of tensions over Russia’s war in Ukraine and Trump’s…",
+        "link": "https://thehill.com/homenews/administration/6278319-watch-live-donald-trump-g20-plenary-session-miami/",
+        "published": "Mon, 14 Dec 2026 14:40:05 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Rosie O’Donnell returns to US after GOP midterm losses: ‘I’m back and I’m staying’",
+        "description": "Rosie O’Donnell says she’s back in New York “and staying” for good, after the longtime critic of President Trump had moved to Ireland amid what she described as the “heartbreaking” political situation in the United States. “Well everybody, made it back to New York City. Can you believe that?” O’Donnell said in a video posted…",
+        "link": "https://thehill.com/blogs/in-the-know/6278390-rosie-odonnell-returns-to-us-ireland-trump-midterms/",
+        "published": "Mon, 14 Dec 2026 14:36:45 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "The rising crisis of well-being inequality",
+        "description": "A report by the State of the Nation Project indicates that Americans are profoundly unhappy due to economic inequality, social isolation, and political division as the country prepares for the 2027 civic challenge during Donald Trump's second term.",
+        "link": "https://thehill.com/opinion/campaign/6277153-americans-unhappy-state-nation/",
+        "published": "Mon, 14 Dec 2026 14:30:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Zelensky warns G20 leaders against welcoming Putin back to international stage",
+        "description": "Ukrainian President Volodymyr Zelensky warned world leaders Sunday against restoring diplomatic ties with Russia, as Moscow continues to bombard Ukraine’s energy infrastructure. “We have responded positively to every constructive diplomatic proposal, but Russia has always delayed decisions and prevented a peaceful process from succeeding,” Zelensky said in a post on Telegram. His warning came a…",
+        "link": "https://thehill.com/policy/international/6278297-zelensky-g20-leaders-warning-putin-trump-2026/",
+        "published": "Mon, 14 Dec 2026 14:19:18 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Democratic socialist Nithya Raman sworn in as Los Angeles’s 44th mayor",
+        "description": "Democratic socialist Nithya Raman was sworn in Sunday as Los Angeles’s 44th mayor, more than a month after her surprise victory over incumbent Mayor Karen Bass (D). Raman, 45, who took the oath of office outside City Hall in downtown Los Angeles while appearing with her 11-year-old twin daughters Karna and Kaveri Chandra-Raman, pledged to…",
+        "link": "https://thehill.com/homenews/state-watch/6278212-democratic-socialist-nithya-raman-sworn-in-los-angeles-mayor/",
+        "published": "Mon, 14 Dec 2026 14:07:51 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "The 2026 midterm mandate: Go big and abolish the filibuster",
+        "description": "when the new Congress takes office in January, Democrats should consign the filibuster to the dustbin of history.",
+        "link": "https://thehill.com/opinion/campaign/6275675-democrats-must-abolish-filibuster/",
+        "published": "Mon, 14 Dec 2026 14:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Alexandria Ocasio-Cortez read the polls right",
+        "description": "She made the right choice — polling points to a stronger opportunity in New York and a much less certain path to the White House.",
+        "link": "https://thehill.com/opinion/campaign/6275802-ocasio-cortez-schumer-senate-run/",
+        "published": "Mon, 14 Dec 2026 13:30:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Merriam-Webster declares ‘agency’ word of the year",
+        "description": "It was a year of AI doomsday scenarios, prompting some people to stockpile food, water and generators. Merriam-Webster chose a word of the year aligned with those fears.",
+        "link": "https://thehill.com/blogs/in-the-know/6278147-merriam-webster-agency-word-of-year-2026/",
+        "published": "Mon, 14 Dec 2026 13:23:33 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump says he may veto any defense bill with Iran restrictions",
+        "description": "President Trump signaled Sunday that he may veto the annual defense authorization bill if Congress moves to restrict U.S. military operations against Iran after the House passed its fourth war powers resolution. Trump, speaking alongside Saudi Defense Minister Khalid bin Salman ahead of the Group of 20 summit in Doral, Fla., said he would “have…",
+        "link": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
+        "published": "Mon, 14 Dec 2026 13:14:29 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "A worthy legacy for Sen. Chuck Schumer",
+        "description": "Putting America on a path to environmental responsibility would be a legacy worthy of an American who has dedicated his life to honorable public service and who has earned one of the nation’s highest offices.",
+        "link": "https://thehill.com/opinion/energy-environment/6275705-schumer-retirement-legacy/",
+        "published": "Mon, 14 Dec 2026 13:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "A seismic shift in politics, or a mere tremor?",
+        "description": "We may have just begun a decades-long realignment.",
+        "link": "https://thehill.com/opinion/6273821-democrats-control-house-foreshadows-shift/",
+        "published": "Mon, 14 Dec 2026 12:30:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "The BBC still desperately wants to believe in Cambridge’s biggest hoax",
+        "description": "A meager amount of scrutiny from media and academia could have halted Arday’s meteoric rise before he tragically lied his own way in too deep. Yet the BBC is still at it.",
+        "link": "https://thehill.com/opinion/education/6273711-cambridge-prof-fraud-beacon-media/",
+        "published": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "McMahon says Democratic Congress can help with ‘hard reset’ on education",
+        "description": "Education Secretary Linda McMahon is defending the Trump administration’s “hard reset” at the Education Department but says she won’t ask for Congress to make permanent the interagency agreements outsourcing many of its responsibilities “until I’ve proven that it works.” In a wide-ranging interview with The Hill, McMahon delved into lessons she learned as her recent…",
+        "link": "https://thehill.com/homenews/education/6275433-mcmahon-education-department-democratic-majorities-school-choice/",
+        "published": "Mon, 14 Dec 2026 11:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "GOP looks to salvage pieces of Trump agenda before losing Congress",
+        "description": "Republican lawmakers are looking to salvage pieces of President Trump’s agenda before losing control of Congress in a few weeks, but time is running out and key Trump priorities are nearly certain to be left on the cutting-room floor before January. It’s not that Congress has done nothing over the lame-duck session. Lawmakers averted a…",
+        "link": "https://thehill.com/homenews/senate/6276240-congressional-defense-spending-stalls/",
+        "published": "Mon, 14 Dec 2026 11:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Ivanka Trump ‘not considering’ UN ambassador role after president’s suggestion",
+        "description": "Ivanka Trump, the second child of President Trump, turned down the role of U.S. ambassador to the United Nations on Sunday night after the president said he was considering her for the position. “I’m deeply touched by the President’s kind words and grateful for the confidence he has always placed in me,” she wrote on…",
+        "link": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+        "published": "Mon, 14 Dec 2026 04:02:23 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
+        "description": "President Trump said Sunday he would be meeting with the Saudi defense minister that night amid continued turmoil in the Middle East. When asked Sunday evening by a reporter about whether he was set to have a meeting with Khalid bin Salman, the Saudi defense chief, after landing in Miami, he said he was going…",
+        "link": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
+        "published": "Mon, 14 Dec 2026 03:59:11 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
+        "description": "House Speaker Mike Johnson (R-La.) on Sunday said he was debating whether he could increase his “influence on things” if he left Congress. In an interview on “Fox News Sunday,” host Shannon Bream asked Johnson if he would finish his upcoming House term. “We haven’t made any big decisions about the future. I mean, I’m…",
+        "link": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
+        "published": "Mon, 14 Dec 2026 02:26:54 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Senior US officials believe there is ‘good chance’ of trade deal with India",
+        "description": "Senior U.S. officials believe there is a “good chance” for a U.S.-India trade deal after the two countries came to an interim agreement earlier this year, according to The Hill’s broadcasting partner NewsNation. New Delhi and Washington in February unveiled a framework for a temporary trade deal, with both nations saying the agreement reaffirmed their…",
+        "link": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
+        "published": "Mon, 14 Dec 2026 01:21:17 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Philadelphia chosen to host 2028 Democratic National Convention",
+        "description": "The 2028 Democratic National Convention is set to take place in Philadelphia, the Democratic National Committee (DNC) said Sunday. In a Sunday press release, the committee said that the convention will take place Aug. 7-10, 2028, at Xfinity Mobile Arena in Philadelphia. According to the DNC, the city’s bid for the convention “exceeded many of…",
+        "link": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/",
+        "published": "Sun, 13 Dec 2026 23:11:41 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+        "description": "Former Commerce Secretary Gina Raimondo on Sunday accused her successor, Howard Lutnick, of undermining America’s advantage over China in the artificial intelligence race by loosening export controls and allowing powerful chips to get to Beijing. “China’s laughing at us,” Raimondo told host Jonathan Karl on ABC News’s “This Week.” “[Chinese] President Xi [Jinping] and China,…",
+        "link": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
+        "published": "Sun, 13 Dec 2026 22:51:40 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Mamdani says he wants 2028 presidential candidate to acknowledge ‘the working class’ is the ‘only’ majority in the US",
+        "description": "New York City Mayor Zohran Mamdani (D) on Sunday said he wants to see a presidential candidate in 2028 acknowledge that working class Americans make up the “only” majority in the U.S. electorate. Mamdani suggested this after NBC News’s Kristen Welker asked him during his appearance on “Meet the Press” if the mayor wants to…",
+        "link": "https://thehill.com/homenews/campaign/6277335-mamdani-wants-2028-working-class-focus/",
+        "published": "Sun, 13 Dec 2026 22:13:48 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump stokes drama with G20 invite list: 5 things to know",
+        "description": "President Trump will host the heads of dozens of countries at Trump National Doral Miami this week for the Group of 20 (G20) summit. The summit, which opens Monday, has been painted as a “back to basics” for the group, but the conflicts in Iran and Ukraine, trade tensions and artificial intelligence are likely to…",
+        "link": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
+        "published": "Sun, 13 Dec 2026 22:00:00 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Greer waves off concern about China retaliation with export controls",
+        "description": "U.S. Trade Representative Jamieson Greer on Sunday waved off concern about China retaliating against the U.S. for tightening export controls in the wake of the Nvidia scandal. “China always likes to retaliate whenever any country does anything that they don’t like. This is pretty common for them. We know this is the case. They’re a…",
+        "link": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
+        "published": "Sun, 13 Dec 2026 21:47:17 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Emanuel on the filibuster: ‘The status quo is unacceptable’",
+        "description": "Rahm Emanuel, former U.S. ambassador to Japan, said Sunday that lawmakers should rethink the Senate filibuster, adding that the “status quo” of keeping the rule in place in the upper chamber “is unacceptable.” During his “Meet the Press” appearance Sunday, NBC News’s Kristen Welker asked Emanuel about his thoughts on the rule after former President…",
+        "link": "https://thehill.com/homenews/senate/6277351-rahm-emanuel-senate-filibuster/",
+        "published": "Sun, 13 Dec 2026 21:35:23 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Greene suggests Trump is withholding signature on Epstein bill to protect ‘friends’",
+        "description": "Former Rep. Marjorie Taylor Greene (R-Ga.) suggested President Trump is dragging his feet on signing a second bill concerning the files related to deceased convicted sex offender Jeffrey Epstein because the president fears that further disclosures could potentially harm his “friends.” Greene weighed in on Sunday after Rep. Thomas Massie (R-Ky.), one of the bill’s…",
+        "link": "https://thehill.com/homenews/house/6277703-greene-claims-trump-protecting-friends/",
+        "published": "Sun, 13 Dec 2026 21:13:07 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms",
+        "description": "Outgoing Rep. Dan Crenshaw (R-Texas) announced Sunday he doesn’t care what Vice President Vance says concerning the U.S. military campaign against Iran and its effect on November’s midterm elections, with Crenshaw backing President Trump’s defense of the war. “I like this administration’s foreign policy. Because I think the president is thinking long term, right? He…",
+        "link": "https://thehill.com/homenews/house/6277633-crenshaw-backs-trump-iran-policy/",
+        "published": "Sun, 13 Dec 2026 20:30:44 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump to meet with Eisenkot next week",
+        "description": "President Trump and new Israeli Prime Minister Gadi Eisenkot are set to meet next week, according to a White House official. The official also told NewsNation, The Hill’s broadcasting partner, that the meeting between the two will happen at Trump’s Mar-a-Lago resort. Last week, the Knesset approved a government led by Eisenkot, ending Israeli Prime…",
+        "link": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
+        "published": "Sun, 13 Dec 2026 20:19:23 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Kaine: US ‘will live to regret’ focus on Iran instead of China",
+        "description": "Sen. Tim Kaine (D-Va.) on Sunday said the U.S. will “live to regret” its focus on Iran rather than China amid the artificial intelligence race and the scandal surrounding Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy who is accused of smuggling Nvidia chips to China. “Look, priorities is a question,” Kaine told…",
+        "link": "https://thehill.com/homenews/senate/6277518-kaine-china-ai-race/",
+        "published": "Sun, 13 Dec 2026 19:29:47 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Duckworth thinks US military suicide numbers are inaccurate, may be higher",
+        "description": "Sen. Tammy Duckworth (D-Ill.) stated Sunday that she believes suicide numbers provided to her by acting Navy Secretary Hung Cao were inaccurate and the actual figure is higher amid her efforts to curb U.S. military action against Iran. “I don’t think they’re accurate. I think the numbers may be even higher than that. I…",
+        "link": "https://thehill.com/homenews/senate/6277559-duckworth-challenges-navy-suicide-data/",
+        "published": "Sun, 13 Dec 2026 19:25:36 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Ernst praises Rubio, Sarah Huckabee Sanders, Vance amid 2028 speculation",
+        "description": "Sen. Joni Ernst (R-Iowa) on Sunday singled out three potential contenders for the 2028 Republican presidential nomination as speculation mounts over who will seek to succeed President Trump. In an interview with NewsNation’s “The Hill Sunday,” Ernst spoke favorably of Secretary of State Marco Rubio, Arkansas Gov. Sarah Huckabee Sanders (R) and Vice President Vance…",
+        "link": "https://thehill.com/homenews/campaign/6277543-ernst-names-2028-gop-contenders/",
+        "published": "Sun, 13 Dec 2026 19:11:29 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Mamdani says Milwaukee mosque shooting has prompted ‘silence’ among Republicans",
+        "description": "New York City Mayor Zohran Mamdani (D) on Sunday said prominent Republicans were silent in response to a shooting Friday at a mosque in Milwaukee by a man wearing a swastika. Mamdani, the Big Apple’s first Muslim mayor, told “Meet the Press” host Kristen Welker that there has been a “normalization of bigotry in general…",
+        "link": "https://thehill.com/homenews/state-watch/6277334-mamdani-condemns-gop-silence/",
+        "published": "Sun, 13 Dec 2026 18:51:30 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Mamdani says ‘no evidence’ deadly subway attack on Chinese immigrant was hate crime",
+        "description": "New York City Mayor Zohran Mamdani (D) on Sunday said there has been “no evidence” proving that the death of a Chinese immigrant chef in an attack on a New York City subway was a hate crime. “At this time, there hasn’t been evidence of specific hate animus in the attack itself,” Mamdani told host…",
+        "link": "https://thehill.com/homenews/state-watch/6277333-mamdani-subway-attack-hate-crime/",
+        "published": "Sun, 13 Dec 2026 18:14:54 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "No Surprises Act needs better enforcement",
+        "description": "Dr. Michael Burgess, a former congressman, argues that the No Surprises Act needs stronger enforcement to ensure insurers honor binding arbitration decisions and protect both providers and patients.",
+        "link": "https://thehill.com/opinion/healthcare/6276412-no-surprises-act-enforcement/",
+        "published": "Sun, 13 Dec 2026 18:00:00 +0000"
     },
     {
         "publisher": "NPR Business",
@@ -2199,13 +3760,6 @@
     },
     {
         "publisher": "Wired",
-        "title": "Valvoline Coupons and Promo Codes for December 2026",
-        "description": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-        "link": "https://www.wired.com/story/valvoline-coupons/",
-        "published": "Tue, 15 Dec 2026 06:00:00 +0000"
-    },
-    {
-        "publisher": "Wired",
         "title": "Google Workspace Promo Codes: 14% Off for December 2026",
         "description": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
         "link": "https://www.wired.com/story/google-workspace-promo-code/",
@@ -2216,13 +3770,6 @@
         "title": "TurboTax Full Service Coupons This December 2026",
         "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
         "link": "https://www.wired.com/story/turbotax-coupon/",
-        "published": "Tue, 15 Dec 2026 06:00:00 +0000"
-    },
-    {
-        "publisher": "Wired",
-        "title": "30% Off Canon Promo Codes | December 2026",
-        "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-        "link": "https://www.wired.com/story/canon-promo-code/",
         "published": "Tue, 15 Dec 2026 06:00:00 +0000"
     },
     {
@@ -2255,6 +3802,20 @@
     },
     {
         "publisher": "Wired",
+        "title": "Valvoline Coupons and Promo Codes for December 2026",
+        "description": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
+        "link": "https://www.wired.com/story/valvoline-coupons/",
+        "published": "Tue, 15 Dec 2026 06:00:00 +0000"
+    },
+    {
+        "publisher": "Wired",
+        "title": "30% Off Canon Promo Codes | December 2026",
+        "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+        "link": "https://www.wired.com/story/canon-promo-code/",
+        "published": "Tue, 15 Dec 2026 06:00:00 +0000"
+    },
+    {
+        "publisher": "Wired",
         "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
         "description": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
         "link": "https://www.wired.com/story/hr-block-coupon/",
@@ -2262,9 +3823,9 @@
     },
     {
         "publisher": "Wired",
-        "title": "Litter-Robot Promo Codes: Up to $150 Off",
-        "description": "Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.",
-        "link": "https://www.wired.com/story/litter-robot-promo-code/",
+        "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+        "description": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
+        "link": "https://www.wired.com/story/legalzoom-promo-code/",
         "published": "Tue, 15 Dec 2026 06:00:00 +0000"
     },
     {
@@ -2276,9 +3837,9 @@
     },
     {
         "publisher": "Wired",
-        "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-        "description": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
-        "link": "https://www.wired.com/story/legalzoom-promo-code/",
+        "title": "Litter-Robot Promo Codes: Up to $150 Off",
+        "description": "Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.",
+        "link": "https://www.wired.com/story/litter-robot-promo-code/",
         "published": "Tue, 15 Dec 2026 06:00:00 +0000"
     },
     {
@@ -2458,13 +4019,6 @@
     },
     {
         "publisher": "Wired",
-        "title": "Uber Eats Promo Codes: $15 Off│December 2026",
-        "description": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
-        "link": "https://www.wired.com/story/uber-eats-promo-code/",
-        "published": "Sat, 12 Dec 2026 06:00:00 +0000"
-    },
-    {
-        "publisher": "Wired",
         "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
         "description": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
         "link": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
@@ -2500,9 +4054,9 @@
     },
     {
         "publisher": "Wired",
-        "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
-        "description": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
-        "link": "https://www.wired.com/story/adorama-promo-code/",
+        "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+        "description": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+        "link": "https://www.wired.com/story/uber-eats-promo-code/",
         "published": "Sat, 12 Dec 2026 06:00:00 +0000"
     },
     {
@@ -2510,6 +4064,13 @@
         "title": "Anker Solix Discount Code: 5% Off",
         "description": "Maximizing your savings on Anker Solix power stations, solar panels, and expansion batteries with validated promo codes, bundle offers, and seasonal sales.",
         "link": "https://www.wired.com/story/anker-solix-discount-code/",
+        "published": "Sat, 12 Dec 2026 06:00:00 +0000"
+    },
+    {
+        "publisher": "Wired",
+        "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+        "description": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
+        "link": "https://www.wired.com/story/adorama-promo-code/",
         "published": "Sat, 12 Dec 2026 06:00:00 +0000"
     },
     {
@@ -2535,16 +4096,16 @@
     },
     {
         "publisher": "Wired",
-        "title": "Castlery Promo Codes: $600 Off for December 2026",
-        "description": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
-        "link": "https://www.wired.com/story/castlery-promo-code/",
+        "title": "Ancestry Coupons│50% Off│December 2026",
+        "description": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
+        "link": "https://www.wired.com/story/ancestry-coupon-codes/",
         "published": "Sat, 12 Dec 2026 06:00:00 +0000"
     },
     {
         "publisher": "Wired",
-        "title": "Home Chef Promo Codes for December 2026",
-        "description": "Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.",
-        "link": "https://www.wired.com/story/home-chef-promo-code/",
+        "title": "Herman Miller Promo Codes: 40% Off December 2026",
+        "description": "Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.",
+        "link": "https://www.wired.com/story/herman-miller-promo-code/",
         "published": "Sat, 12 Dec 2026 06:00:00 +0000"
     },
     {
