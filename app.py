@@ -594,7 +594,7 @@ def get_news(query="", category=""):
     if conditions:
         sql += " WHERE " + " AND ".join(conditions)
 
-   sql += """
+    sql += """
     ORDER BY datetime(
         substr(published, 13, 4) || '-' ||
         CASE substr(published, 9, 3)
