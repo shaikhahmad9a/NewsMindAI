@@ -50,7 +50,7 @@
     },
     {
         "publisher": "BBC World",
-        "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
         "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
         "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
         "published": "Sat, 19 Dec 2026 20:38:17 GMT"
@@ -127,6 +127,20 @@
     },
     {
         "publisher": "BBC World",
+        "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+        "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 20 Dec 2026 01:15:27 GMT"
+    },
+    {
+        "publisher": "BBC World",
+        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+        "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+        "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 20 Dec 2026 00:49:44 GMT"
+    },
+    {
+        "publisher": "BBC World",
         "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
         "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
         "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -138,20 +152,6 @@
         "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
         "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
         "published": "Fri, 18 Dec 2026 23:01:59 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-        "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-        "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-        "published": "Sat, 19 Dec 2026 00:28:59 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "A little boy's thank you letter takes this Indian film to Oscars",
-        "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-        "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-        "published": "Sat, 19 Dec 2026 00:01:55 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -260,10 +260,31 @@
     },
     {
         "publisher": "The Guardian",
-        "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-        "description": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+        "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+        "description": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
+        "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+        "published": "Sun, 20 Dec 2026 02:27:23 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+        "description": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+        "published": "Sun, 20 Dec 2026 00:29:45 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+        "description": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
         "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-        "published": "Sat, 19 Dec 2026 19:00:45 GMT"
+        "published": "Sat, 19 Dec 2026 23:43:01 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+        "description": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the prestigious environmental award founded by Prince William. The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership. Continue reading...",
+        "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+        "published": "Sat, 19 Dec 2026 23:39:51 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -271,27 +292,6 @@
         "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether. Continue reading...",
         "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
         "published": "Sat, 19 Dec 2026 15:00:40 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-        "description": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country. Continue reading...",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-        "published": "Sat, 19 Dec 2026 14:00:38 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-        "description": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue reading...",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-        "published": "Sat, 19 Dec 2026 00:16:00 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-        "description": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email , free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at private cost, after the nation’s pharmaceutical expert body rejected an amended push to subsidise the medications. The Pharmaceutical Benefits Advisory Committee (PBAC) published on Friday the outcomes from its November meeting, where it decided not to recommend Novo Nordisk’s revised proposal to list Wegovy for established cardiovascular disease with obesity. Continue reading...",
-        "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-        "published": "Fri, 18 Dec 2026 14:00:08 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -330,8 +330,8 @@
     },
     {
         "publisher": "The Guardian",
-        "title": "Six police injured during Tel Aviv protests against new Israeli government",
-        "description": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
+        "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+        "description": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
         "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
         "published": "Sat, 19 Dec 2026 22:46:48 GMT"
     },
@@ -540,6 +540,90 @@
     },
     {
         "publisher": "Al Jazeera",
+        "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+        "description": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+        "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 02:47:23 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Thousands join Israel’s biggest protest yet against new government",
+        "description": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 02:13:56 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "13 year old Iranian girl invades pitch to hug favourite player",
+        "description": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 01:41:09 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Why are US servicemen leaving the military?",
+        "description": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 01:12:41 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Iraqi militias protest government disarmament order",
+        "description": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 01:00:05 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Jordan to execute three men for deadly church attack, state media say",
+        "description": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 00:54:42 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+        "description": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 00:05:33 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Anti-govt protests erupt in Israel",
+        "description": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 00:04:24 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+        "description": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+        "published": "Sun, 20 Dec 2026 00:00:26 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Why has Nigeria’s national power grid crashed again?",
+        "description": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+        "published": "Sat, 19 Dec 2026 23:48:26 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+        "description": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+        "published": "Sat, 19 Dec 2026 23:46:30 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Iran claims the US is arming dissidents. Is it true?",
+        "description": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+        "published": "Sat, 19 Dec 2026 23:44:32 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
         "title": "UN set for caretaker leader: Here’s what we know",
         "description": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
         "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
@@ -630,88 +714,18 @@
         "published": "Sat, 19 Dec 2026 19:33:09 +0000"
     },
     {
-        "publisher": "Al Jazeera",
-        "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-        "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 19:28:57 +0000"
+        "publisher": "France 24",
+        "title": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+        "description": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the University of McGill in Canada called \"Falling down to stay ahead\" tries to understand the predictors behind \"apparent injuries\", \"Ostensible Occurences of Pain\", or OOPs for short.",
+        "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
+        "published": "Sat, 19 Dec 2026 22:59:05 GMT"
     },
     {
-        "publisher": "Al Jazeera",
-        "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-        "description": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 18:04:30 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-        "description": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 17:52:54 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Gas station explosion injures several and destroys cars in Nigeria",
-        "description": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 17:22:24 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-        "description": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 17:20:20 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-        "description": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 17:19:35 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-        "description": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 16:46:55 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-        "description": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 15:45:05 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-        "description": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 15:11:58 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-        "description": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 15:11:18 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
-        "description": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
-        "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 14:30:00 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-        "description": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-        "published": "Sat, 19 Dec 2026 14:28:08 +0000"
+        "publisher": "France 24",
+        "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+        "description": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and Assiya Hamza went to explore Ukraine's underground music scene, with the beat pulsing as war rages. Watch the full documentary here: https://f24.my/CLqT",
+        "link": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+        "published": "Sat, 19 Dec 2026 22:56:56 GMT"
     },
     {
         "publisher": "France 24",
@@ -868,20 +882,6 @@
         "published": "Sat, 19 Dec 2026 10:54:23 GMT"
     },
     {
-        "publisher": "France 24",
-        "title": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson",
-        "description": "Our correspondent Pamela Falk is live from New York City.",
-        "link": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson",
-        "published": "Sat, 19 Dec 2026 10:48:27 GMT"
-    },
-    {
-        "publisher": "France 24",
-        "title": "Thousands gather as Christmas tree lights up in Byblos Lebanon",
-        "description": "Thousands of people gathered around a Christmas tree in the coastal Lebanese city of Byblos for a one-of-a-kind tree-lighting ceremony.",
-        "link": "https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon",
-        "published": "Sat, 19 Dec 2026 10:40:42 GMT"
-    },
-    {
         "publisher": "New York Times World",
         "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
         "description": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
@@ -971,6 +971,27 @@
         "description": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
         "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
         "published": "Fri, 18 Dec 2026 18:51:46 +0000"
+    },
+    {
+        "publisher": "New York Times World",
+        "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+        "description": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+        "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+        "published": "Sun, 20 Dec 2026 01:07:41 +0000"
+    },
+    {
+        "publisher": "New York Times World",
+        "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+        "description": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+        "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+        "published": "Sat, 19 Dec 2026 23:59:51 +0000"
+    },
+    {
+        "publisher": "New York Times World",
+        "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+        "description": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+        "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+        "published": "Sun, 20 Dec 2026 00:59:35 +0000"
     },
     {
         "publisher": "New York Times World",
@@ -1253,27 +1274,6 @@
         "published": "Wed, 16 Dec 2026 19:45:25 +0000"
     },
     {
-        "publisher": "New York Times World",
-        "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-        "description": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-        "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-        "published": "Wed, 16 Dec 2026 20:51:08 +0000"
-    },
-    {
-        "publisher": "New York Times World",
-        "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-        "description": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
-        "link": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-        "published": "Wed, 16 Dec 2026 19:04:18 +0000"
-    },
-    {
-        "publisher": "New York Times World",
-        "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-        "description": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-        "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-        "published": "Wed, 16 Dec 2026 21:15:51 +0000"
-    },
-    {
         "publisher": "CBC World",
         "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
         "description": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like Mazatlán.",
@@ -1415,6 +1415,69 @@
     },
     {
         "publisher": "The Japan Times",
+        "title": "Video of assault on GSDF member who died found on smartphone",
+        "description": "The footage was recovered from a smartphone seized by the police departments of Nagano and Aomori prefectures.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/assault-video-on-gsdf-member-found/",
+        "published": "Sun, 20 Dec 2026 10:36:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "U.S. adds three Japanese companies to export control list",
+        "description": "The move effectively bans exports of U.S. goods and technology to the entities.",
+        "link": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+        "published": "Sun, 20 Dec 2026 10:25:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Japan to give Ukraine $3.5 billion in budget aid, Zelenskyy says",
+        "description": "Ukraine needs around €17 billion ($18.1 billion) to cover its financial needs for 2027, Prime Minister Sergii Koretskyi said in November.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/japan-ukraine-budget-aid/",
+        "published": "Sun, 20 Dec 2026 10:13:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "China protests Japan’s new security documents",
+        "description": "China \"has lodged serious protests with the Japanese side,\" a ministry spokesperson said.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+        "published": "Sun, 20 Dec 2026 10:04:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Japan’s new security documents well-received in U.S.",
+        "description": "Still, some pointed to gaps between the views of Japan and the United States over the level of Tokyo's defense outlays.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
+        "published": "Sun, 20 Dec 2026 09:54:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Why your Japanese friends never invite you over",
+        "description": "The boundary between public and private life can be surprisingly important in Japanese culture.",
+        "link": "https://www.japantimes.co.jp/life/2026/12/20/language/japanese-guest-home-visit/",
+        "published": "Sun, 20 Dec 2026 09:40:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis",
+        "description": "Wawrinka is hanging up his racket at 41, bringing down the curtain on a 24-year career that saw him break through and beat the very best in a golden era of the sport.",
+        "link": "https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/",
+        "published": "Sun, 20 Dec 2026 09:31:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "MLB teams no longer allowed to wear special Pride Night uniforms",
+        "description": "The Los Angeles Dodgers and San Francisco Giants had been permitted to do so since 2023.",
+        "link": "https://www.japantimes.co.jp/sports/2026/12/20/baseball/mlb/mlb-pride-night-uniforms/",
+        "published": "Sun, 20 Dec 2026 08:47:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Amarone finds new home through ARK",
+        "description": "A dapper fellow, Amarone came from the streets and has been given a new lease on life after being adopted by Tokyo resident Hana Afiff.",
+        "link": "https://www.japantimes.co.jp/community/2026/12/20/amarone-new-home-ark/",
+        "published": "Sun, 20 Dec 2026 08:31:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
         "title": "Japanese craft beer is in a ‘golden age’",
         "description": "Growing to 1,000 breweries from just 300 eight years ago, Japan's craft beer scene is now more vibrant than ever. We look at how the industry has changed.",
         "link": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/japan-craft-beer-industry-progress/",
@@ -1429,10 +1492,52 @@
     },
     {
         "publisher": "The Japan Times",
+        "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right.",
+        "description": "There is strong evidence of a global hiring slowdown for junior white-collar jobs in places like India, France, South Korea and the U.S.",
+        "link": "https://www.japantimes.co.jp/business/2026/12/20/tech/young-ai-jobs/",
+        "published": "Sun, 20 Dec 2026 08:07:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Zelenskyy rival quits with eye on Ukrainian presidential run",
+        "description": "The popular former top general quit abruptly on Friday, stirring speculation he wants to rebuild his public profile after a two-year absence.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/ukrainian-presidential-run-valerii-zaluzhnyi/",
+        "published": "Sun, 20 Dec 2026 08:07:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
+        "description": "The senator said every family he spoke to brought up the rising costs of gas and groceries, which they blamed on the war.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
+        "published": "Sun, 20 Dec 2026 08:06:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "China pulls ‘Dune’ screenings in reported Dalai Lama furor",
+        "description": "Beijing views the exiled Tibetan spiritual leader and Buddhist monk as a separatist, condemning any interactions by foreign governments with him.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/",
+        "published": "Sun, 20 Dec 2026 08:06:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
         "title": "How the adzuki bean saved Christmas",
         "description": "Pining for a properly dense Christmas cake instead of an airy Japanese shortcake? Make one with the help of the humble red bean.",
         "link": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
         "published": "Sun, 20 Dec 2026 08:00:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "At least 29 police injured at protests against new Israeli government",
+        "description": "At least 29 Israeli police officers were wounded on Saturday, the force said, as supporters of former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement Gadi Eisenkot.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/",
+        "published": "Sun, 20 Dec 2026 07:57:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Trump administration moves to send Israel nearly $7 billion in arms",
+        "description": "A State Department spokesperson said that the 13 arms sales cases also included the United Arab Emirates, El Salvador and Georgia.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
+        "published": "Sun, 20 Dec 2026 07:57:00 +0900"
     },
     {
         "publisher": "The Japan Times",
@@ -1519,118 +1624,6 @@
         "published": "Sat, 19 Dec 2026 09:58:00 +0900"
     },
     {
-        "publisher": "The Japan Times",
-        "title": "Japan considering four income threshold options for elderly medical costs",
-        "description": "By lowering the threshold, the ministry plans to increase the number of people paying 30% of medical costs on their own.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/",
-        "published": "Sat, 19 Dec 2026 09:22:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed",
-        "description": "Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.",
-        "link": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
-        "published": "Sat, 19 Dec 2026 09:21:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "BOJ faces tough road ahead navigating hawkish Fed and weak yen",
-        "description": "Central bank Gov. Kazuo Ueda must now figure out when to slow the current cadence of boosting borrowing costs every three months.",
-        "link": "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/",
-        "published": "Sat, 19 Dec 2026 09:21:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings",
-        "description": "While the cutesy character dominated this year, other trends pointed to anxiety over rising prices.",
-        "link": "https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/",
-        "published": "Sat, 19 Dec 2026 08:00:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "‘Prostitute politics’: When Japanese rumors return as foreign news",
-        "description": "A growing cycle of social media posts and unverified overseas reporting is distorting public debate in Japan.",
-        "link": "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
-        "published": "Fri, 18 Dec 2026 17:37:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Japan approves sweeping overhaul of its security policy",
-        "description": "The policy revisions cited a \"strong sense of crisis\" over Japan's ability to safeguard its interests in a rapidly changing world.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-        "published": "Fri, 18 Dec 2026 17:36:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Rules for disposing of lithium-ion batteries to be tightened",
-        "description": "Municipalities and business operators must collect and transport products containing such batteries and the batteries separately from general waste.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/",
-        "published": "Fri, 18 Dec 2026 17:08:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff",
-        "description": "Texas Tech quarterback Thomas Castellanos received a temporary restraining order from a Lubbock, Texas, district judge on Thursday to play in the Red Raiders' College Football Playoff opener on the road against Miami on Saturday.",
-        "link": "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
-        "published": "Fri, 18 Dec 2026 16:42:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Koizumi fends off questions on death of GSDF officer following unofficial training",
-        "description": "The defense minister reiterated that he had \"no intention of evading responsibility\" when asked if he planned to step down.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/",
-        "published": "Fri, 18 Dec 2026 16:37:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Japan aims to give evacuees access to bathing facilities within 48 hours of disaster",
-        "description": "The National Disaster Management Agency hopes to reduce disaster-related deaths by improving living conditions at evacuation shelters.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/",
-        "published": "Fri, 18 Dec 2026 16:20:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Japan’s senryu contests find poetry in life’s little indignities",
-        "description": "Haiku conjures up images of cherry blossoms and gardens. But thousands of Japanese people turn to the senryu form to express their feelings instead.",
-        "link": "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/",
-        "published": "Fri, 18 Dec 2026 15:15:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Age check rules for online games proposed by government panel",
-        "description": "The Japanese government plans to submit a bill next year to revise the law on safe internet use by young people.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/",
-        "published": "Fri, 18 Dec 2026 15:12:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Surprising Browns and Giants prepare for clash of playoff contenders",
-        "description": "Browns currently hold an AFC playoff position, while the Giants also are thriving and lead the NFC East with four games to go.",
-        "link": "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
-        "published": "Fri, 18 Dec 2026 14:57:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "U.S. says China inaccurately quoted Trump on Taiwan",
-        "description": "The U.S. State Department added that Washington's policy toward Taiwan had not changed.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
-        "published": "Fri, 18 Dec 2026 14:43:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "High school pitcher Shoki Oda says he will play for Giants in Japan",
-        "description": "The 18-year-old right-hander announced his intention to play under Giants manager Hideki Matsui on Friday after meeting him earlier this week.",
-        "link": "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/",
-        "published": "Fri, 18 Dec 2026 14:12:00 +0900"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
-        "description": "President Donald Trump’s administration has designated an extremist group called the Maniac Murder Cult as a foreign terrorist organization",
-        "link": "https://abcnews.com/US/wireStory/us-hits-online-extremist-group-maniac-murder-cult-139045565",
-        "published": "Fri, 18 Dec 2026 15:30:36 -0500"
-    },
-    {
         "publisher": "ABC News",
         "title": "UN extends peacekeeping mission in Congo for a year",
         "description": "The Security Council has voted unanimously to extend the United Nations peacekeeping mission in Congo for a year",
@@ -1643,41 +1636,6 @@
         "description": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas",
         "link": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
         "published": "Sat, 19 Dec 2026 14:38:28 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "Civil rights attorney joins case of woman killed by off-duty federal officer",
-        "description": "The family of a woman fatally shot by an off-duty federal officer in San Francisco has hired a civil rights attorney known for his work exposing police brutality",
-        "link": "https://abcnews.com/US/wireStory/civil-rights-attorney-joins-case-woman-killed-off-139042410",
-        "published": "Fri, 18 Dec 2026 13:49:24 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of new Congress",
-        "description": "House Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-        "link": "https://abcnews.com/US/wireStory/house-democratic-leader-jeffries-unveils-agenda-100-hours-139046269",
-        "published": "Fri, 18 Dec 2026 15:30:14 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "California governor says he will commute 166 death sentences while awaiting court decision on others",
-        "description": "California Gov. Gavin Newsom says he still plans to commute 166 death sentences to life in prison without parole even as he battles with the state Supreme Court over his ability to commute hundreds of others",
-        "link": "https://abcnews.com/US/wireStory/california-governor-commute-166-death-sentences-awaiting-court-139023662",
-        "published": "Fri, 18 Dec 2026 02:24:05 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
-        "description": "The United Nations Security Council is voting on a resolution that would allow the U.N. peacekeeping force in Lebanon to continue some of its work along the volatile Lebanese-Israeli border while it wraps up a nearly 50-year mission",
-        "link": "https://abcnews.com/US/wireStory/vote-drawdown-50-year-peacekeeping-force-lebanon-139029136",
-        "published": "Fri, 18 Dec 2026 02:33:11 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
-        "description": "A federal judge has ruled that the Trump administration cannot use the U.S. Navy base at Guantanamo Bay to detain people with removal orders",
-        "link": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658",
-        "published": "Fri, 18 Dec 2026 16:49:37 -0500"
     },
     {
         "publisher": "ABC News",
@@ -1695,48 +1653,6 @@
     },
     {
         "publisher": "ABC News",
-        "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-        "description": "The U.S. military says it killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration’s ongoing campaign against alleged drug traffickers in Latin America",
-        "link": "https://abcnews.com/US/wireStory/latest-us-military-strike-boat-accused-smuggling-drugs-139027286",
-        "published": "Fri, 18 Dec 2026 02:20:24 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
-        "description": "Tribal nations appeared united in opposition to the prediction markets industry, which they say violates federal and tribal gambling law and threatens their casino revenue",
-        "link": "https://abcnews.com/US/wireStory/tribes-fight-prediction-markets-court-handful-business-opportunity-139036160",
-        "published": "Fri, 18 Dec 2026 09:33:00 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-        "description": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-        "link": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-        "published": "Fri, 18 Dec 2026 02:24:18 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-        "description": "The House Ethics Committee has referred Republican congressman Cory Mills of Florida to the Justice Department over what it says are potential crimes related to $450,000 in cash he's received from an unknown source during his time in Congress",
-        "link": "https://abcnews.com/US/wireStory/house-ethics-committee-refers-cory-mills-criminal-probe-139037745",
-        "published": "Fri, 18 Dec 2026 11:42:26 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "Customer data in 2 state health exchanges 'exposed' after cyberattack hit tech vendor",
-        "description": "Customer data was “exposed” in Illinois and Nevada in cyberattacks that hit state health exchange marketplaces, a vendor says",
-        "link": "https://abcnews.com/US/wireStory/customer-data-2-state-health-exchanges-exposed-after-139046846",
-        "published": "Fri, 18 Dec 2026 16:49:16 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "2 LaGuardia controllers were suspended, not fired, for leaving early before crash",
-        "description": "Two air traffic controllers were suspended and not fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night of a fatal jet crash",
-        "link": "https://abcnews.com/US/wireStory/2-laguardia-controllers-suspended-fired-leaving-early-crash-139024886",
-        "published": "Thu, 17 Dec 2026 21:21:37 -0500"
-    },
-    {
-        "publisher": "ABC News",
         "title": "Rubio determines Somali refugees without permanent residence can be deported",
         "description": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported",
         "link": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
@@ -1744,24 +1660,17 @@
     },
     {
         "publisher": "ABC News",
-        "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
-        "description": "Authorities in Michigan say two sheriff's deputies were shot and critically wounded while making a welfare check at a home",
-        "link": "https://abcnews.com/US/wireStory/2-michigan-deputies-shot-critically-wounded-making-welfare-139050473",
-        "published": "Fri, 18 Dec 2026 20:04:04 -0500"
-    },
-    {
-        "publisher": "ABC News",
-        "title": "Senate passes 5-year farm bill to shore up food and agriculture support",
-        "description": "The Senate has overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation’s nutrition assistance program",
-        "link": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505",
-        "published": "Fri, 18 Dec 2026 11:34:20 -0500"
-    },
-    {
-        "publisher": "ABC News",
         "title": "Why NeeDoh squishies have made 'every month like Christmas' for small toy stores",
         "description": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row",
         "link": "https://abcnews.com/US/wireStory/needoh-squishies-made-month-christmas-small-toy-stores-139056285",
         "published": "Sat, 19 Dec 2026 01:36:50 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+        "description": "President Donald Trump’s administration has designated an extremist group called the Maniac Murder Cult as a foreign terrorist organization",
+        "link": "https://abcnews.com/US/wireStory/us-hits-online-extremist-group-maniac-murder-cult-139045565",
+        "published": "Fri, 18 Dec 2026 15:30:36 -0500"
     },
     {
         "publisher": "ABC News",
@@ -1779,24 +1688,129 @@
     },
     {
         "publisher": "ABC News",
-        "title": "The House Republican majority comes to a close. Turmoil was its trademark",
-        "description": "The Republican-led House is ending its run much the way it began, namely stalled by GOP infighting and obstruction",
-        "link": "https://abcnews.com/US/wireStory/house-republican-majority-close-turmoil-trademark-138985529",
-        "published": "Thu, 17 Dec 2026 02:51:48 -0500"
+        "title": "Civil rights attorney joins case of woman killed by off-duty federal officer",
+        "description": "The family of a woman fatally shot by an off-duty federal officer in San Francisco has hired a civil rights attorney known for his work exposing police brutality",
+        "link": "https://abcnews.com/US/wireStory/civil-rights-attorney-joins-case-woman-killed-off-139042410",
+        "published": "Fri, 18 Dec 2026 13:49:24 -0500"
     },
     {
         "publisher": "ABC News",
-        "title": "Federal prosecutors use anti-terror law to combat transit violence",
-        "description": "U.S. prosecutors have used an anti-terrorism law passed after the 9/11 attacks to bring charges this week against two people accused of violent acts on New York City’s subway system",
-        "link": "https://abcnews.com/US/wireStory/after-subway-killing-federal-prosecutors-anti-terror-law-138989113",
-        "published": "Wed, 16 Dec 2026 18:34:37 -0500"
+        "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of new Congress",
+        "description": "House Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+        "link": "https://abcnews.com/US/wireStory/house-democratic-leader-jeffries-unveils-agenda-100-hours-139046269",
+        "published": "Fri, 18 Dec 2026 15:30:14 -0500"
     },
     {
         "publisher": "ABC News",
-        "title": "Alleged MS-13 members sentenced to life in prison over killings nearly 10 years ago",
-        "description": "Three men who prosecutors say were members of the violent MS-13 gang were sentenced to life in prison this week after a jury convicted them in a series of murders",
-        "link": "https://abcnews.com/US/wireStory/alleged-ms-13-members-sentenced-life-prison-killings-138985258",
-        "published": "Thu, 17 Dec 2026 02:51:54 -0500"
+        "title": "Trump's border wall threatens cacti of spiritual importance for Native American tribe",
+        "description": "Federal officials plan to dig up hundreds of saguaro cacti to make way for President Donald Trump’s border wall",
+        "link": "https://abcnews.com/US/wireStory/trumps-border-wall-threatens-cacti-spiritual-importance-native-139058017",
+        "published": "Sat, 19 Dec 2026 09:02:33 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "House approves short-term extension of divisive national security surveillance measure",
+        "description": "The Republican-controlled House has approved a short-term reauthorization of a divisive national security surveillance tool that the United States has relied on to prevent terrorism and catch spies",
+        "link": "https://abcnews.com/US/wireStory/house-approves-short-term-extension-divisive-national-security-138994398",
+        "published": "Thu, 17 Dec 2026 03:02:16 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "School districts and school boards sue to block rules for federal school choice tax credit",
+        "description": "The National School Boards Association and school districts in New Hampshire and Kansas have filed a lawsuit to block temporary rules for the first national school choice scholarship program",
+        "link": "https://abcnews.com/US/wireStory/school-districts-school-boards-sue-block-rules-federal-139019054",
+        "published": "Thu, 17 Dec 2026 15:49:38 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+        "description": "The United Nations Security Council is voting on a resolution that would allow the U.N. peacekeeping force in Lebanon to continue some of its work along the volatile Lebanese-Israeli border while it wraps up a nearly 50-year mission",
+        "link": "https://abcnews.com/US/wireStory/vote-drawdown-50-year-peacekeeping-force-lebanon-139029136",
+        "published": "Fri, 18 Dec 2026 02:33:11 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "California governor says he will commute 166 death sentences while awaiting court decision on others",
+        "description": "California Gov. Gavin Newsom says he still plans to commute 166 death sentences to life in prison without parole even as he battles with the state Supreme Court over his ability to commute hundreds of others",
+        "link": "https://abcnews.com/US/wireStory/california-governor-commute-166-death-sentences-awaiting-court-139023662",
+        "published": "Fri, 18 Dec 2026 02:24:05 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
+        "description": "An Oklahoma man who reached the brink of execution three times over a 1997 motel killing is set to learn whether he’ll return to prison or walk out of court a fully free man",
+        "link": "https://abcnews.com/US/wireStory/oklahoma-man-meals-death-row-back-court-hopes-138996272",
+        "published": "Thu, 17 Dec 2026 06:14:22 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+        "description": "A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that led to the death of Chinese cook Liang Jiecai",
+        "link": "https://abcnews.com/US/wireStory/judge-releases-15-year-girl-arrested-after-nyc-139020314",
+        "published": "Fri, 18 Dec 2026 02:26:45 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Texas judge clears the way for Texas Tech QB Thomas Castellanos to play in College Football Playoff game",
+        "description": "Texas judge clears the way for Texas Tech QB Thomas Castellanos to play in College Football Playoff game",
+        "link": "https://abcnews.com/US/wireStory/texas-judge-clears-texas-tech-qb-thomas-castellanos-139017761",
+        "published": "Fri, 18 Dec 2026 02:28:22 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Trump weighs turning Red Cross building in DC into a presidential library museum bearing his name",
+        "description": "President Donald Trump says he is considering adding the historic American Red Cross headquarters near the White House to his projects in Washington",
+        "link": "https://abcnews.com/US/wireStory/trump-weighs-turning-red-cross-building-dc-presidential-139014933",
+        "published": "Fri, 18 Dec 2026 02:28:44 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+        "description": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands",
+        "link": "https://abcnews.com/US/wireStory/congress-approves-18-billion-repairs-backlog-national-parks-139016965",
+        "published": "Thu, 17 Dec 2026 17:18:24 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Deciphering what might be in a new round of Epstein files is no easy task",
+        "description": "The latest Jeffrey Epstein transparency law could result in the release of additional records related to the deceased sex abuser after it was enacted over a veto by President Donald Trump",
+        "link": "https://abcnews.com/US/wireStory/deciphering-new-round-epstein-files-easy-task-139022217",
+        "published": "Fri, 18 Dec 2026 02:25:01 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
+        "description": "A federal judge has ruled that the Trump administration cannot use the U.S. Navy base at Guantanamo Bay to detain people with removal orders",
+        "link": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658",
+        "published": "Fri, 18 Dec 2026 16:49:37 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "US applications for jobless benefits fall to 181,000, matching a 2026 low",
+        "description": "The number of Americans filing for unemployment benefits tumbled to a 2026 low last week as layoffs remain rare",
+        "link": "https://abcnews.com/US/wireStory/us-applications-jobless-benefits-fall-181000-matching-2026-139002252",
+        "published": "Thu, 17 Dec 2026 09:34:35 -0500"
+    },
+    {
+        "publisher": "ABC News",
+        "title": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital",
+        "description": "The Moonbeams for Sweet Dreams tradition is back lighting up the night sky outside a suburban Detroit hospital",
+        "link": "https://abcnews.com/US/wireStory/hundreds-put-nightly-holiday-flashlight-shows-pediatric-patients-139028674",
+        "published": "Fri, 18 Dec 2026 02:18:58 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "This week on \"Sunday Morning\" (Dec. 20)",
+        "description": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+        "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+        "published": "Sat, 19 Dec 2026 20:29:57 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+        "description": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+        "link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+        "published": "Sat, 19 Dec 2026 18:56:26 -0500"
     },
     {
         "publisher": "CBS News",
@@ -1933,13 +1947,6 @@
     },
     {
         "publisher": "CBS News",
-        "title": "This week on \"Sunday Morning\" (Dec. 20)",
-        "description": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-        "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-        "published": "Fri, 18 Dec 2026 18:51:05 -0500"
-    },
-    {
-        "publisher": "CBS News",
         "title": "12/18: CBS Evening News",
         "description": "Mangione sentenced to 35 years in prison; 3 arrests made in camping trip fatal shooting.",
         "link": "https://www.cbsnews.com/video/121826-cbs-evening-news/",
@@ -1989,13 +1996,6 @@
     },
     {
         "publisher": "CBS News",
-        "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
-        "description": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
-        "link": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
-        "published": "Fri, 18 Dec 2026 14:51:37 -0500"
-    },
-    {
-        "publisher": "CBS News",
         "title": "U.S. designates neo-Nazi \"Maniac Murder Cult\" a terrorist group",
         "description": "The decentralized group espouses violence against most nonwhite groups, including Jews, African Americans and LGBTQ+ individuals.",
         "link": "https://www.cbsnews.com/news/us-designates-maniac-murder-cult-terrorist-group/",
@@ -2010,10 +2010,10 @@
     },
     {
         "publisher": "NBC News",
-        "title": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
-        "description": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
-        "link": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
-        "published": "Sat, 19 Dec 2026 21:24:53 GMT"
+        "title": "Vance heckled in speech before conservative activists",
+        "description": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday, a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president. NBC News’ Kelly O’Donnell reports.",
+        "link": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+        "published": "Sat, 19 Dec 2026 23:47:25 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2024,17 +2024,31 @@
     },
     {
         "publisher": "NBC News",
+        "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+        "description": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
+        "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+        "published": "Sat, 19 Dec 2026 18:37:54 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+        "description": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
+        "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+        "published": "Sat, 19 Dec 2026 23:39:29 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Powerful storm system threatens holiday travel rush",
+        "description": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
+        "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
+        "published": "Sun, 20 Dec 2026 00:13:08 GMT"
+    },
+    {
+        "publisher": "NBC News",
         "title": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
         "description": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
         "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
         "published": "Sat, 19 Dec 2026 10:15:00 GMT"
-    },
-    {
-        "publisher": "NBC News",
-        "title": "DATELINE WEEKEND MYSTERY PREVIEW: The Ultimate Betrayal",
-        "description": "Andrea Canning reports Saturday, December 19 at 9/8c on NBC.",
-        "link": "https://www.nbcnews.com/dateline/video/dateline-weekend-mystery-preview-the-ultimate-betrayal-275130949965",
-        "published": "Fri, 11 Dec 2026 20:46:00 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2108,10 +2122,17 @@
     },
     {
         "publisher": "NBC News",
-        "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-        "description": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
-        "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
-        "published": "Sat, 19 Dec 2026 18:37:54 GMT"
+        "title": "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
+        "description": "A New Jersey grandfather was indicted Thursday in the deaths of two of his grandchildren in a July boat crash.",
+        "link": "https://www.nbcnews.com/news/us-news/nj-grandfather-indicted-deaths-two-grandchildren-deadly-boat-crash-rcna615472",
+        "published": "Sat, 19 Dec 2026 16:19:57 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "‘New Age Moses’ charged with defrauding his followers out of millions",
+        "description": "A beachfront home in the California resort city of Laguna Beach.",
+        "link": "https://www.nbcnews.com/news/us-news/new-age-moses-charged-defrauding-followers-millions-rcna615363",
+        "published": "Fri, 18 Dec 2026 21:57:14 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2122,24 +2143,10 @@
     },
     {
         "publisher": "NBC News",
-        "title": "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
-        "description": "A New Jersey grandfather was indicted Thursday in the deaths of two of his grandchildren in a July boat crash.",
-        "link": "https://www.nbcnews.com/news/us-news/nj-grandfather-indicted-deaths-two-grandchildren-deadly-boat-crash-rcna615472",
-        "published": "Sat, 19 Dec 2026 16:19:57 GMT"
-    },
-    {
-        "publisher": "NBC News",
         "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
         "description": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted on four other charges.",
         "link": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
         "published": "Fri, 18 Dec 2026 22:43:27 GMT"
-    },
-    {
-        "publisher": "NBC News",
-        "title": "‘New Age Moses’ charged with defrauding his followers out of millions",
-        "description": "A beachfront home in the California resort city of Laguna Beach.",
-        "link": "https://www.nbcnews.com/news/us-news/new-age-moses-charged-defrauding-followers-millions-rcna615363",
-        "published": "Fri, 18 Dec 2026 21:57:14 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2175,13 +2182,6 @@
         "description": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
         "link": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
         "published": "Fri, 18 Dec 2026 16:23:01 GMT"
-    },
-    {
-        "publisher": "NBC News",
-        "title": "Surviving the Vikings’ pressure has been the NFL’s toughest job. Can the Lions do it twice?",
-        "description": "The Minnesota Vikings have rarely met an opposing offense they can’t overwhelm. The Detroit Lions have rarely faced a defense they can’t outscore. It makes for a fascinating matchup Sunday night.",
-        "link": "https://www.nbcnews.com/sports/nfl/surviving-vikings-pressure-nfls-toughest-job-can-lions-twice-rcna614451",
-        "published": "Fri, 18 Dec 2026 11:03:00 GMT"
     },
     {
         "publisher": "PBS NewsHour",
@@ -2332,7 +2332,7 @@
     },
     {
         "publisher": "Politico",
-        "title": "AOC exit sets up trifecta of democratic socialist endorsements in ‘28",
+        "title": "AOC exit sets up trifecta of democratic socialist endorsements in '28",
         "description": "Rep. Alexandria Ocasio-Cortez could become the most coveted endorsement in 2028, along with her two most prominent democratic socialist allies, Zohran Mamdani and Bernie Sanders.",
         "link": "https://www.politico.com/news/2026/12/19/aoc-mamdani-sanders-endorsement-jockeying-2028-01221504",
         "published": "Sat, 19 Dec 2026 10:00:00 EST"
@@ -2409,16 +2409,16 @@
     },
     {
         "publisher": "Politico",
-        "title": "Josh Hawley is praying about America. And maybe his political future.",
-        "description": "The Missouri senator will host a fasting and prayer service in Washington as he weighs a White House bid.",
-        "link": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892",
+        "title": "Poll: Americans want a 2028 nominee they agree with — rather than someone they think can win",
+        "description": "That raises fresh questions about just how much the “electability” debate will shape the presidential race.",
+        "link": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221",
         "published": "Tue, 15 Dec 2026 05:00:00 EST"
     },
     {
         "publisher": "Politico",
-        "title": "Poll: Americans want a 2028 nominee they agree with — rather than someone they think can win",
-        "description": "That raises fresh questions about just how much the “electability” debate will shape the presidential race.",
-        "link": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221",
+        "title": "Josh Hawley is praying about America. And maybe his political future.",
+        "description": "The Missouri senator will host a fasting and prayer service in Washington as he weighs a White House bid.",
+        "link": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892",
         "published": "Tue, 15 Dec 2026 05:00:00 EST"
     },
     {
@@ -2535,6 +2535,34 @@
     },
     {
         "publisher": "The Hill",
+        "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+        "description": "U.S. officials reportedly suspect Russian operatives are to blame for the series of deadly blasts at a Serbian explosives factory last week, which killed at least 16 people and injured over 1,700 others. The government believes the explosions may have been the work of Russia’s intelligence service, the GRU, The New York Times reported Saturday…",
+        "link": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+        "published": "Sun, 20 Dec 2026 02:56:06 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "What to know about the automatic draft",
+        "description": "Effective Friday, millions of young men are set to be automatically registered into the military draft pool, the database from which individuals could be called up to fight should conscription take place — something that hasn’t happened since 1973. But the automatic draft registration, signed into law last year as part of the annual defense…",
+        "link": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
+        "published": "Sun, 20 Dec 2026 00:56:21 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+        "description": "First Lady Melania Trump hit back at Rep. Thomas Massie (R-Ky.) and demanded an apology Saturday after he suggested in a podcast interview there was “embarrassing” information about her in the Department of Justice’s (DOJ) files on convicted sex offender Jeffrey Epstein. “I think there’s something really embarrassing to Melania in there and [President] Trump…",
+        "link": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+        "published": "Sun, 20 Dec 2026 00:34:13 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
+        "description": "Congress is not ready to head home for the holidays just yet as lawmakers rush to take care of unfinished business, including approving executive branch nominations and moving key legislation, before Democrats take over in January. GOP leadership kept the Senate in session through the weekend in hopes of getting the party’s priority legislation passed.…",
+        "link": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
+        "published": "Sun, 20 Dec 2026 00:12:45 +0000"
+    },
+    {
+        "publisher": "The Hill",
         "title": "Carlson says Trump, Miller ‘betrayed’ voters",
         "description": "Conservative commentator Tucker Carlson accused both President Trump and White House chief of staff Stephen Miller of betraying voters, saying they “only cared about Israel.” “I feel like I did a lot more for them than they did for me and both of them betrayed their voters,” Carslon said in a Friday episode of his…",
         "link": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/",
@@ -2619,16 +2647,16 @@
     },
     {
         "publisher": "The Hill",
-        "title": "Did Gina Hinojosa’s victory in Texas scare AOC out of the presidential race?",
-        "description": "Republicans have a huge problem on their hands.",
-        "link": "https://thehill.com/opinion/campaign/6282443-ocasio-cortez-senate-run/",
+        "title": "Democrats pitch competing ideas for combating political prosecutions under Trump",
+        "description": "Democrats have introduced a series of competing bills that seek to stop the Trump Justice Department from bringing political prosecutions, teeing up an internal battle for the new majorities to sort the best approach. Across the House and Senate, Democrats have introduced three bills seeking to blunt such prosecutions — including from two lawmakers who…",
+        "link": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/",
         "published": "Sat, 19 Dec 2026 17:00:00 +0000"
     },
     {
         "publisher": "The Hill",
-        "title": "Democrats pitch competing ideas for combating political prosecutions under Trump",
-        "description": "Democrats have introduced a series of competing bills that seek to stop the Trump Justice Department from bringing political prosecutions, teeing up an internal battle for the new majorities to sort the best approach. Across the House and Senate, Democrats have introduced three bills seeking to blunt such prosecutions — including from two lawmakers who…",
-        "link": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/",
+        "title": "Did Gina Hinojosa’s victory in Texas scare AOC out of the presidential race?",
+        "description": "Republicans have a huge problem on their hands.",
+        "link": "https://thehill.com/opinion/campaign/6282443-ocasio-cortez-senate-run/",
         "published": "Sat, 19 Dec 2026 17:00:00 +0000"
     },
     {
@@ -3206,32 +3234,11 @@
         "published": "Fri, 18 Dec 2026 00:35:11 +0000"
     },
     {
-        "publisher": "The Hill",
-        "title": "Texas Republican calls for firing of Pentagon’s No. 3 official",
-        "description": "{beacon} Defense &National Security Defense &National Security The Big Story Texas Republican calls for firing of Pentagon’s No. 3 official Texas GOP Rep. Jake Ellzey called for the Pentagon’s No. 3 official, Elbridge Colby, to be fired, arguing the department’s policy chief has inflicted more harm on the prospect of world peace than anyone…",
-        "link": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/",
-        "published": "Fri, 18 Dec 2026 00:30:42 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "State Department takes systems offline over potential data breach: Report",
-        "description": "The State Department took some of its systems offline to investigate a potential security breach — the latest in a wave of cyberattacks targeting federal agencies. An internal memo reviewed by Reuters on Thursday said the department’s Cyber Incident Response Team was investigating a “potential security incident” and that the affected systems would remain offline…",
-        "link": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
-        "published": "Fri, 18 Dec 2026 00:01:21 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible",
-        "description": "Commerce Secretary Howard Lutnick emerged from a Senate Banking Committee hearing Thursday facing criticism from senators that he was deflecting responsibility for his department’s role in the Nvidia chip smuggling scandal, often placing blame on several others for why the advanced chips may have ended up in China. At the center of the scandal is…",
-        "link": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
-        "published": "Thu, 17 Dec 2026 23:57:23 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "USS George HW Bush deployment extended for third time",
-        "description": "Despite the USS George H.W. Bush aircraft carrier already hitting nine months at sea, the Navy has extended its deployment for a third time, keeping thousands of sailors in the Middle East through the holidays, according to a letter sent to families. “We have received official notice that our time on station has been extended…",
-        "link": "https://thehill.com/policy/defense/6289634-navy-carrier-middle-east-extension/",
-        "published": "Thu, 17 Dec 2026 23:50:06 +0000"
+        "publisher": "NPR Business",
+        "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+        "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+        "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+        "published": "Sat, 19 Dec 2026 19:38:41 -0500"
     },
     {
         "publisher": "NPR Business",
@@ -3295,13 +3302,6 @@
         "description": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
         "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
         "published": "Wed, 16 Dec 2026 13:37:36 -0500"
-    },
-    {
-        "publisher": "NPR Business",
-        "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-        "description": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-        "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-        "published": "Wed, 16 Dec 2026 06:00:00 -0500"
     },
     {
         "publisher": "CBC Business",
@@ -3445,6 +3445,13 @@
     },
     {
         "publisher": "BBC Technology",
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 20 Dec 2026 00:40:33 GMT"
+    },
+    {
+        "publisher": "BBC Technology",
         "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
         "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
         "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
@@ -3526,13 +3533,6 @@
         "description": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
         "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
         "published": "Thu, 17 Dec 2026 03:28:01 GMT"
-    },
-    {
-        "publisher": "BBC Technology",
-        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "description": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-        "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 17 Dec 2026 02:23:09 GMT"
     },
     {
         "publisher": "BBC Technology",
@@ -4362,6 +4362,20 @@
     },
     {
         "publisher": "ESPNcricinfo",
+        "title": "Conway builds New Zealand's lead as Australia suffer injury concerns",
+        "description": "Conway went to lunch 49 not out with New Zealand leading by 144 with eight wickets in hand after Carey and Starc left the field with injury worries",
+        "link": "https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS",
+        "published": "Sun, 20 Dec 2026 03:07:19 GMT"
+    },
+    {
+        "publisher": "ESPNcricinfo",
+        "title": "Carey heads for scan on injured finger after blow while keeping",
+        "description": "Inglis stepped into keep after Carey copped a blow on the ring finger while keeping up to the stumps to Boland, before Starc limped off before lunch after pulling up sore in his follow through",
+        "link": "https://www.cricinfo.com/ci/content/story/1567751.html?ex_cid=OTC-RSS",
+        "published": "Sun, 20 Dec 2026 02:31:05 GMT"
+    },
+    {
+        "publisher": "ESPNcricinfo",
         "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
         "description": "The ACA also reviewed his IPL contract and concluded he was free to pursue an opportunity elsewhere",
         "link": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
@@ -5045,19 +5059,5 @@
         "description": "\"It has always been our effort that those who play in the IPL are paid better than anywhere else,\" he said",
         "link": "https://www.cricinfo.com/ci/content/story/1566963.html?ex_cid=OTC-RSS",
         "published": "Mon, 14 Dec 2026 12:30:48 GMT"
-    },
-    {
-        "publisher": "ESPNcricinfo",
-        "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
-        "description": "He will continue playing in the PSL for Lahore Qalandars, the franchise he has represented in the last four seasons",
-        "link": "https://www.cricinfo.com/ci/content/story/1566961.html?ex_cid=OTC-RSS",
-        "published": "Mon, 14 Dec 2026 11:51:17 GMT"
-    },
-    {
-        "publisher": "ESPNcricinfo",
-        "title": "DC appoint KL Rahul as captain for IPL 2027",
-        "description": "KL Rahul will work with new head coach Sourav Ganguly and assistant coach Yuvraj Singh at Delhi Capitals",
-        "link": "https://www.cricinfo.com/ci/content/story/1566958.html?ex_cid=OTC-RSS",
-        "published": "Mon, 14 Dec 2026 10:34:37 GMT"
     }
 ]
