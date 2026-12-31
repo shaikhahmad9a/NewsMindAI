@@ -1,6 +1,13 @@
 [
     {
         "publisher": "BBC World",
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 30 Dec 2026 21:03:27 GMT"
+    },
+    {
+        "publisher": "BBC World",
         "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
         "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
         "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
@@ -12,13 +19,6 @@
         "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
         "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
         "published": "Wed, 30 Dec 2026 18:49:24 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 30 Dec 2026 17:46:28 GMT"
     },
     {
         "publisher": "BBC World",
@@ -39,7 +39,7 @@
         "title": "Bishop says more than 30 Christians beheaded in Mozambique",
         "description": "The latest attacks have drawn condemnation from countries around the world.",
         "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 30 Dec 2026 15:35:16 GMT"
+        "published": "Thu, 31 Dec 2026 01:16:09 GMT"
     },
     {
         "publisher": "BBC World",
@@ -50,10 +50,10 @@
     },
     {
         "publisher": "BBC World",
-        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-        "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "description": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
         "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 30 Dec 2026 18:09:22 GMT"
+        "published": "Thu, 31 Dec 2026 01:09:09 GMT"
     },
     {
         "publisher": "BBC World",
@@ -127,10 +127,10 @@
     },
     {
         "publisher": "BBC World",
-        "title": "Ukrainians hope for respite ahead of new year ceasefire",
-        "description": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-        "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 30 Dec 2026 18:33:47 GMT"
+        "title": "Watch: On the ground in Cuba after US strikes",
+        "description": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+        "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 30 Dec 2026 19:59:03 GMT"
     },
     {
         "publisher": "BBC World",
@@ -155,17 +155,10 @@
     },
     {
         "publisher": "BBC World",
-        "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-        "description": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-        "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 29 Dec 2026 17:48:33 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-        "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-        "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 29 Dec 2026 16:44:33 GMT"
+        "title": "The 'quiet' Indian films that made a mark in 2026",
+        "description": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+        "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+        "published": "Wed, 30 Dec 2026 23:17:53 GMT"
     },
     {
         "publisher": "BBC World",
@@ -194,13 +187,6 @@
         "description": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
         "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
         "published": "Wed, 30 Dec 2026 03:31:51 GMT"
-    },
-    {
-        "publisher": "BBC World",
-        "title": "US strike on Havana in maps and images",
-        "description": "Satellite images showed at least one building had been almost entirely destroyed.",
-        "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 29 Dec 2026 13:34:52 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -239,15 +225,15 @@
     },
     {
         "publisher": "The Guardian",
-        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-        "description": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+        "description": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland with the skills he has acquired. Continue reading...",
         "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-        "published": "Wed, 30 Dec 2026 20:52:23 GMT"
+        "published": "Wed, 30 Dec 2026 22:27:55 GMT"
     },
     {
         "publisher": "The Guardian",
-        "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
-        "description": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "description": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or there will be more attacks.” The deal would be Cuba opening up economically to the US and a rearranging of the positions at the top of the Cuban government. Continue reading...",
         "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
         "published": "Wed, 30 Dec 2026 19:58:33 GMT"
     },
@@ -261,7 +247,7 @@
     {
         "publisher": "The Guardian",
         "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-        "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+        "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
         "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
         "published": "Wed, 30 Dec 2026 19:22:49 GMT"
     },
@@ -344,8 +330,15 @@
     },
     {
         "publisher": "The Guardian",
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "description": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading...",
+        "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published": "Wed, 30 Dec 2026 23:18:16 GMT"
+    },
+    {
+        "publisher": "The Guardian",
         "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-        "description": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de Meo, a long-serving car industry leader, was selected to run Kering, the listed company which owns Gucci and a stable of other luxury brands, for his reputation as a turnaround expert after his five years at the helm of Renault and previous stints leading SEAT and Fiat. Continue reading...",
+        "description": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de Meo, a long-serving car industry leader, was selected to run Kering, the listed company which owns Gucci and a stable of other luxury brands, for his reputation as a turnaround expert after his five years at the helm of Renault and previous stints leading Seat and Fiat. Continue reading...",
         "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
         "published": "Wed, 30 Dec 2026 18:02:05 GMT"
     },
@@ -355,13 +348,6 @@
         "description": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”. In a leaked video filmed at a recent employee meeting, Luca de Meo, the chief executive of Gucci’s owner, Kering, also said the company’s most valuable clients, who spend tens of thousands of euros a year on luxury goods, “must have some kind of illness”. Continue reading...",
         "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "published": "Wed, 30 Dec 2026 17:57:32 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-        "description": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to start later on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading...",
-        "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-        "published": "Wed, 30 Dec 2026 16:02:46 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -376,6 +362,13 @@
         "description": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy price cuts to draw in budget-conscious shoppers ate into the supermarket’s revenue. The UK arm of the German discount chain – the first supermarket to report festive figures – said sales of £1.65bn were similar to last year in the four weeks to Christmas Eve despite making a record 65m transactions, with 23 December its busiest day in stores. Continue reading...",
         "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
         "published": "Wed, 30 Dec 2026 12:53:11 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+        "description": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by an unidentified projectile at a refinery on the ⁠Red Sea coast. The Houthis said they had also attacked Abha airport and a power station in ​the Saudi capital, Riyadh. There was no immediate Saudi confirmation ‌of the group’s claims. Continue reading...",
+        "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+        "published": "Wed, 30 Dec 2026 22:30:00 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -404,13 +397,6 @@
         "description": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written a letter to the Iranian leadership, delivered through what the US described as multiple channels, seeking talks within days, but there had been no positive response from Iran. Continue reading...",
         "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
         "published": "Mon, 28 Dec 2026 17:16:46 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-        "description": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain detained without charges or trial in harsh conditions. The arrest last month of Tounsi, on suspicion of a connection to a terrorist act, triggered protests from civil society groups who said his detention was part of a nationwide anti-Arab crackdown. Continue reading...",
-        "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-        "published": "Mon, 28 Dec 2026 13:02:52 GMT"
     },
     {
         "publisher": "The Guardian",
@@ -449,6 +435,27 @@
     },
     {
         "publisher": "The Guardian",
+        "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+        "description": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers will have the right to claim unfair dismissal after six months instead of needing to wait two years. Continue reading...",
+        "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+        "published": "Thu, 31 Dec 2026 00:01:34 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+        "description": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic minority backgrounds still face substantially lower success rates. Continue reading...",
+        "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+        "published": "Wed, 30 Dec 2026 23:44:12 GMT"
+    },
+    {
+        "publisher": "The Guardian",
+        "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+        "description": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician Goldie The Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning animator Nick Park have been recognised in the new year honours, which champion changemakers and campaigners among the 1,171 recipients. Park, the creator of Wallace and Gromit, said his knighthood was “totally unexpected” and a bonus to “having that amazing privilege in life to make films and fulfil your creative vision”. Continue reading...",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+        "published": "Wed, 30 Dec 2026 22:30:32 GMT"
+    },
+    {
+        "publisher": "The Guardian",
         "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
         "description": "Snowfall in England and Wales is predicted to be ‘patchy’, but flurries have already begun to land in Edinburgh It may not have been a white Christmas, with high temperatures making it one of the balmiest on record , but the arrival of nippier weather means Hogmanay revellers in Scotland could see snow on New Year’s Eve. The Met Office has issued a yellow weather warning for snow and ice on 31 December across much of Scotland, including Edinburgh and Glasgow, as well as in some parts of Wales and England. Continue reading...",
         "link": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
@@ -457,65 +464,44 @@
     {
         "publisher": "The Guardian",
         "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-        "description": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders yet to voice any view on the US president’s latest military action. Andy Burnham, the prime minister, broke his silence on the strikes on military sites in Havana on Tuesday, saying the UK could not support it and had seen no evidence to justify it, while stopping short of saying it breached international law. Continue reading...",
+        "description": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty Full report: Cuban president vows never to surrender Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders yet to voice any view on the US president’s latest military action. Andy Burnham, the prime minister, broke his silence on the strikes on military sites in Havana on Tuesday, saying the UK could not support it and had seen no evidence to justify it, while stopping short of saying it breached international law. Continue reading...",
         "link": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
         "published": "Wed, 30 Dec 2026 18:30:32 GMT"
     },
     {
         "publisher": "The Guardian",
-        "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
-        "description": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian investigation has found. Private operators are being sent to hundreds of thousands of emergency calls a year, and in some areas of England non-NHS paramedics attend one in 10 of all such callouts. Private ambulance crews attended 2,183,250 emergency calls to the 999 service in the five years between April 2020 and the end of March 2025. The number of 999 calls to which private providers responded leapt by 35% from 389,730 in 2021-22 to 525,025 in 2024-25. In some parts of England private firms attend as many as 10% of all incidents in which the NHS responds by sending an ambulance. Continue reading...",
-        "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-        "published": "Wed, 30 Dec 2026 18:08:23 GMT"
+        "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+        "description": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly year-long study by state lawmakers released on Wednesday. The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report that delivered a scathing attack on law enforcement for not following up on reports of trafficking and sexual abuse at Zorro Ranch. Continue reading...",
+        "link": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+        "published": "Thu, 31 Dec 2026 01:09:30 GMT"
     },
     {
         "publisher": "The Guardian",
-        "title": "Son charged with murder of mother after body found in south London home",
-        "description": "Joseph Carew is accused of killing tennis club chair Melanie Carew at her home in Dulwich Village A man has appeared in court charged with the murder of his mother after she was found dead in south London. Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose body was found at her home in Dulwich Village, south London, on Monday. Continue reading...",
-        "link": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
-        "published": "Wed, 30 Dec 2026 18:01:00 GMT"
+        "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+        "description": "Ruling paves way for prohibitions on ‘psychologically exploitative features’ to take effect on 1 January A federal judge has rejected a bid by Google, ⁠Meta and ​TikTok to block California from enforcing ⁠a new state law that aims to rein in excessive social media use by children and teens – paving the way for new limitations on the companies to take effect on 1 January. In a 61-page order on Wednesday, US district judge Edward Davila denied the social media companies’ motions for a preliminary injunction that would block portions of the California law. He said the companies were unlikely to succeed ‌on their claims that the law violated free ⁠speech protections and other federal laws. Continue reading...",
+        "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "published": "Thu, 31 Dec 2026 00:57:15 GMT"
     },
     {
         "publisher": "The Guardian",
-        "title": "Why does the NHS use private ambulances and how much does it pay for them?",
-        "description": "Six of England’s 11 ambulance services used independent providers in 2025-26 NHS using private ambulance firms for 999 calls Continue reading...",
-        "link": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
-        "published": "Wed, 30 Dec 2026 17:43:03 GMT"
+        "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+        "description": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California. Continue reading...",
+        "link": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+        "published": "Thu, 31 Dec 2026 00:11:28 GMT"
     },
     {
         "publisher": "The Guardian",
-        "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-        "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a private event last summer, called humans “stupid” and “retards”. “I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” Wang posted on X . “I also understand people might see these statements as confirming all of their worst opinions of me and AI.” Continue reading...",
-        "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-        "published": "Wed, 30 Dec 2026 19:53:28 GMT"
+        "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+        "description": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route Federal legislation aimed at recognizing and preserving Route 66 – one of America’s most enduring roadways – has finally crossed the finish line. Donald Trump on Wednesday signed a bill designating “the Mother Road” as a national historic trail, just as the route marks its centennial. Continue reading...",
+        "link": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+        "published": "Wed, 30 Dec 2026 22:11:39 GMT"
     },
     {
         "publisher": "The Guardian",
-        "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
-        "description": "Flooding hits Santa Cruz and Monterey counties as up to 12in forecast for Yosemite national park forecast A huge winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across California with several more days of soaking rains, powerful winds and blizzard conditions in mountain areas. Yosemite national park, about four hours east of San Francisco , announced it would be closed to visitors from Wednesday until Friday morning because of the storm. The park said in a statement that there could be 8-12in (about 20-30cm) of rain over the next two and a half days, along with strong winds and snow. Continue reading...",
-        "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
-        "published": "Wed, 30 Dec 2026 18:51:58 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Trump designates site of Tulsa race massacre as a national monument",
-        "description": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the most horrific outbreaks of racial violence in the US under National Park Service protection. The Republican president earlier this week signed into law the Historic Greenwood District-Black Wall Street National Monument Establishment Act, which authorizes the park service to preserve and protect the Tulsa, Oklahoma, district for generations to come. Continue reading...",
-        "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
-        "published": "Wed, 30 Dec 2026 18:24:29 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
-        "description": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”. Temperatures in the St Johns River plunged to 60.3F (15.7C) on Monday, causing hordes of the marine mammals to move into the warmer environs of Blue Spring state park in Florida’s Volusia county, about 35 miles (56km) north of Orlando. Continue reading...",
-        "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
-        "published": "Wed, 30 Dec 2026 17:59:14 GMT"
-    },
-    {
-        "publisher": "The Guardian",
-        "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
-        "description": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year A judge on Wednesday refused a prosecution request to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 2023, and ruled she will not have to undergo another psychiatric examination. Prosecutors had asked a court to sequester the jury, bar live courtroom video streaming and prohibit Clancy’s supporters from wearing pink to the courtroom. Continue reading...",
-        "link": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
-        "published": "Wed, 30 Dec 2026 17:15:06 GMT"
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "description": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months. Continue reading...",
+        "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published": "Wed, 30 Dec 2026 21:20:02 GMT"
     },
     {
         "publisher": "NPR World",
@@ -586,6 +572,90 @@
         "description": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
         "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
         "published": "Tue, 29 Dec 2026 12:36:55 -0500"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+        "description": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+        "published": "Thu, 31 Dec 2026 00:45:45 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+        "description": "This is a breaking news story.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+        "published": "Thu, 31 Dec 2026 00:40:46 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Why does Gadarif matter in Sudan’s war?",
+        "description": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+        "published": "Thu, 31 Dec 2026 00:06:23 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Hong Kong lights up skies with its largest-ever drone show",
+        "description": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+        "published": "Thu, 31 Dec 2026 00:00:45 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+        "description": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+        "published": "Thu, 31 Dec 2026 00:00:00 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+        "description": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 23:29:19 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+        "description": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+        "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 22:46:57 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "How are Cubans reacting to the US attack on Havana?",
+        "description": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+        "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 22:42:02 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+        "description": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 21:48:32 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+        "description": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 21:02:50 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+        "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 21:00:10 +0000"
+    },
+    {
+        "publisher": "Al Jazeera",
+        "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+        "description": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+        "published": "Wed, 30 Dec 2026 20:55:39 +0000"
     },
     {
         "publisher": "Al Jazeera",
@@ -666,8 +736,8 @@
     },
     {
         "publisher": "Al Jazeera",
-        "title": "Aston Villa vs Liverpool LIVE: Premier League",
-        "description": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+        "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
+        "description": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
         "link": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
         "published": "Wed, 30 Dec 2026 17:15:00 +0000"
     },
@@ -679,88 +749,11 @@
         "published": "Wed, 30 Dec 2026 17:00:00 +0000"
     },
     {
-        "publisher": "Al Jazeera",
-        "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-        "description": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 16:57:55 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-        "description": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 16:51:37 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-        "description": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 16:23:27 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-        "description": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 15:56:32 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-        "description": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 15:31:35 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-        "description": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 15:25:56 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-        "description": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 15:08:04 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Germany questions legality of US strikes on Cuba",
-        "description": "Germany has said the US strikes on Cuba have no basis in international law.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 15:02:12 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-        "description": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-        "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 15:00:00 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-        "description": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-        "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 14:26:40 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Tourist bypasses security and parachutes from Tower of Pisa",
-        "description": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 14:05:55 +0000"
-    },
-    {
-        "publisher": "Al Jazeera",
-        "title": "Which countries support US aggression towards Cuba, and why?",
-        "description": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-        "published": "Wed, 30 Dec 2026 14:02:56 +0000"
+        "publisher": "France 24",
+        "title": "South Africans voice solidarity after US strikes on Cuba",
+        "description": "First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain Pretoria's relationship with Washington, but the people of Cuba come first. Then, Wednesday marks the eve of the deadline for the Mahamid nomads being forced out of Niger. Many have headed to Nigeria, where opposition to allowing the Arab community to stay has been growing. And, in Madagascar, children with autism or attention deficit disorder are rarely diagnosed, and little support is available for them or their families. There is little public awareness about neurodiversity, and those affected face profound stigma.",
+        "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+        "published": "Wed, 30 Dec 2026 21:57:56 GMT"
     },
     {
         "publisher": "France 24",
@@ -924,13 +917,6 @@
         "published": "Wed, 30 Dec 2026 11:35:36 GMT"
     },
     {
-        "publisher": "France 24",
-        "title": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-        "description": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked widespread international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the comments at his Mar-a-Lago estate, where he hosted a group of Latin American leaders who voiced broad support for his Cuba policies. France 24’s Wassim Cornet reports from Florida.",
-        "link": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
-        "published": "Wed, 30 Dec 2026 11:34:03 GMT"
-    },
-    {
         "publisher": "New York Times World",
         "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
         "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
@@ -949,7 +935,7 @@
         "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
         "description": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
         "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-        "published": "Wed, 30 Dec 2026 16:27:15 +0000"
+        "published": "Wed, 30 Dec 2026 21:07:09 +0000"
     },
     {
         "publisher": "New York Times World",
@@ -963,7 +949,7 @@
         "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
         "description": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
         "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-        "published": "Wed, 30 Dec 2026 20:31:44 +0000"
+        "published": "Wed, 30 Dec 2026 22:31:23 +0000"
     },
     {
         "publisher": "New York Times World",
@@ -984,7 +970,7 @@
         "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
         "description": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
         "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-        "published": "Wed, 30 Dec 2026 03:59:06 +0000"
+        "published": "Wed, 30 Dec 2026 21:25:28 +0000"
     },
     {
         "publisher": "New York Times World",
@@ -1020,6 +1006,13 @@
         "description": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
         "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
         "published": "Tue, 29 Dec 2026 15:51:46 +0000"
+    },
+    {
+        "publisher": "New York Times World",
+        "title": "Trump Blocks Somalis From Sending Money Home?",
+        "description": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
+        "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+        "published": "Wed, 30 Dec 2026 23:24:58 +0000"
     },
     {
         "publisher": "New York Times World",
@@ -1309,18 +1302,39 @@
         "published": "Mon, 28 Dec 2026 19:21:51 +0000"
     },
     {
-        "publisher": "New York Times World",
-        "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
-        "description": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
-        "published": "Mon, 28 Dec 2026 18:11:06 +0000"
-    },
-    {
         "publisher": "CBC World",
         "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
         "description": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are leading the two countries any closer to lasting peace.",
         "link": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss",
         "published": "Wed, 30 Dec 2026 15:00:58 EST"
+    },
+    {
+        "publisher": "CBC World",
+        "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+        "description": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be possible without co-operation from Washington.",
+        "link": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss",
+        "published": "Wed, 30 Dec 2026 16:30:25 EST"
+    },
+    {
+        "publisher": "CBC World",
+        "title": "A defining moment: How hosting 2032 Olympics, Paralympics will forever change Brisbane",
+        "description": "Long-time sports journalist says the Summer Games could redefine the Australian city, which once felt more like a small town.",
+        "link": "https://www.cbc.ca/sports/olympics/brisbane-2032-olympics-how-brisbane-is-preparing-9.7467849?cmp=rss",
+        "published": "Wed, 30 Dec 2026 12:08:16 EST"
+    },
+    {
+        "publisher": "CBC World",
+        "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
+        "description": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appeared underage or in trouble. However, the findings outlined in a final report were clear that Epstein sexually abused and trafficked women and girls at Zorro Ranch.",
+        "link": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss",
+        "published": "Wed, 30 Dec 2026 18:22:13 EST"
+    },
+    {
+        "publisher": "CBC World",
+        "title": "Massive winter storm brings flood, blizzard conditions to California",
+        "description": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas.",
+        "link": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss",
+        "published": "Wed, 30 Dec 2026 16:22:52 EST"
     },
     {
         "publisher": "CBC World",
@@ -1414,32 +1428,53 @@
         "published": "Tue, 29 Dec 2026 13:10:00 EST"
     },
     {
-        "publisher": "CBC World",
-        "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
-        "description": "Sherritt International shares jumped as much as 90 per cent Tuesday after U.S. airstrikes in Havana, even with its Cuban mines shut down and the company fighting to stay in business.",
-        "link": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306?cmp=rss",
-        "published": "Tue, 29 Dec 2026 10:53:39 EST"
+        "publisher": "The Japan Times",
+        "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+        "description": "The ceasefire began at 2101 GMT Wednesday and will last until the same time on Friday.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+        "published": "Thu, 31 Dec 2026 10:26:00 +0900"
     },
     {
-        "publisher": "CBC World",
-        "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
-        "description": "The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Pope Leo as a gift and is being cared for by members of the papal household.",
-        "link": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
-        "published": "Tue, 29 Dec 2026 08:57:47 EST"
+        "publisher": "The Japan Times",
+        "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+        "description": "Washington has pressed for an end to the communist government in the wake of an airstrike on Havana.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
+        "published": "Thu, 31 Dec 2026 10:21:00 +0900"
     },
     {
-        "publisher": "CBC World",
-        "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
-        "description": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge U.S. President Donald Trump's rationale and American allies call for restraint.",
-        "link": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss",
-        "published": "Tue, 29 Dec 2026 04:35:37 EST"
+        "publisher": "The Japan Times",
+        "title": "Xi has reasons to wait on Taiwan despite Trump invasion warning",
+        "description": "Though U.S. President Donald Trump has reportedly called a Chinese invasion of Taiwan \"inevitable,\" there are good reasons to wait.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/",
+        "published": "Thu, 31 Dec 2026 10:08:00 +0900"
     },
     {
-        "publisher": "CBC World",
-        "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-        "description": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
-        "link": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
-        "published": "Mon, 28 Dec 2026 14:13:58 EST"
+        "publisher": "The Japan Times",
+        "title": "U.S. strike hit Cuban army ‘enterprise facility,’ envoy says",
+        "description": "One of Cuba's top diplomats insisted the communist government there has no ability to strike back in response.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/",
+        "published": "Thu, 31 Dec 2026 10:00:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "China set to start with measured retaliation over U.S. chip curbs",
+        "description": "Measures restricting China's access to advanced artificial intelligence semiconductors and chipmaking equipment are set to become law on Jan. 2.",
+        "link": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+        "published": "Thu, 31 Dec 2026 09:34:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "Arsenal rallies past Fulham to move six points clear atop Premier League",
+        "description": "Arsenal has 41 points from 18 games, while second-placed Manchester City has 35.",
+        "link": "https://www.japantimes.co.jp/sports/2026/12/31/soccer/arsenal-fulham-premier-league-lead/",
+        "published": "Thu, 31 Dec 2026 09:28:00 +0900"
+    },
+    {
+        "publisher": "The Japan Times",
+        "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+        "description": "Neither Jeffrey Epstein nor any of his accused co-conspirators has ever been prosecuted for alleged sexual abuse in New Mexico.",
+        "link": "https://www.japantimes.co.jp/news/2026/12/31/world/crime-legal/new-mexico-epstein-report-abuse/",
+        "published": "Thu, 31 Dec 2026 07:16:00 +0900"
     },
     {
         "publisher": "The Japan Times",
@@ -1603,53 +1638,32 @@
         "published": "Wed, 30 Dec 2026 12:11:00 +0900"
     },
     {
-        "publisher": "The Japan Times",
-        "title": "Fifth body found at scene of Sunday’s fire in Hokkaido town",
-        "description": "Police are working to identify the five bodies recovered from the scene in Iwanai.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/hokkaido-fire-five-dead/",
-        "published": "Wed, 30 Dec 2026 11:39:00 +0900"
+        "publisher": "ABC News",
+        "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+        "description": "A federal judge is allowing the meeting of a key federal panel to go forward",
+        "link": "https://abcnews.com/US/wireStory/judge-allows-planning-commission-meeting-move-forward-approve-139270803",
+        "published": "Wed, 30 Dec 2026 18:24:32 -0500"
     },
     {
-        "publisher": "The Japan Times",
-        "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
-        "description": "Washington says its attack was justified and that Cuba posed a military threat to the U.S. — a claim rejected by Havana and questioned by analysts.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
-        "published": "Wed, 30 Dec 2026 11:31:00 +0900"
+        "publisher": "ABC News",
+        "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+        "description": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and ...",
+        "link": "https://abcnews.com/US/wireStory/trump-formally-notified-congress-cuba-strikes-calls-attack-139270358",
+        "published": "Wed, 30 Dec 2026 18:24:35 -0500"
     },
     {
-        "publisher": "The Japan Times",
-        "title": "Japan aims to help revitalize regions via new hometown resident program",
-        "description": "The new program will offer two registration categories — \"basic\" and \"premium\" — as part of efforts to have people support local communities.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/hometown-resident-program-revitalization/",
-        "published": "Wed, 30 Dec 2026 11:09:00 +0900"
+        "publisher": "ABC News",
+        "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+        "description": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch",
+        "link": "https://abcnews.com/US/wireStory/staff-epsteins-new-mexico-ranch-young-women-red-139269726",
+        "published": "Wed, 30 Dec 2026 18:24:42 -0500"
     },
     {
-        "publisher": "The Japan Times",
-        "title": "Even as policy challenges mount, the Fed is retreating from transparency",
-        "description": "New chair Kevin Warsh seems reluctant to provide clear messaging on how the Federal Reserve is assessing the outlook and shaping its policy response.",
-        "link": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
-        "published": "Wed, 30 Dec 2026 10:49:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-        "description": "Tokyo has emphasized its respect for international law, but has not addressed the legality of the attack ordered by U.S. President Donald Trump.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/",
-        "published": "Wed, 30 Dec 2026 10:41:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Sam Altman is adding prepper amenities to his house. Should we be worried?",
-        "description": "Renovations to Sam Altman's property include electric security gates, a $1.4 million solar power micro grid and roughly $550,000 in backup generators.",
-        "link": "https://www.japantimes.co.jp/business/2026/12/30/tech/sam-altman-prepper-house/",
-        "published": "Wed, 30 Dec 2026 10:40:00 +0900"
-    },
-    {
-        "publisher": "The Japan Times",
-        "title": "Bangladesh lashes out at India over ex-leader’s return bid",
-        "description": "Bangladesh wants the ousted prime minister Sheikh Hasina, who has lived in India since fleeing Dhaka in 2024, formally extradited to face justice.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
-        "published": "Wed, 30 Dec 2026 10:38:00 +0900"
+        "publisher": "ABC News",
+        "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
+        "description": "Route 66, which has inspired songs and road trips, now has notched another milepost: It has been designated a national historic trail",
+        "link": "https://abcnews.com/US/wireStory/fabled-route-66-inspired-songs-road-trips-now-139269021",
+        "published": "Wed, 30 Dec 2026 18:24:51 -0500"
     },
     {
         "publisher": "ABC News",
@@ -1799,39 +1813,102 @@
         "published": "Tue, 29 Dec 2026 02:38:18 -0500"
     },
     {
-        "publisher": "ABC News",
-        "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
-        "description": "President Donald Trump has signed a law boosting compensation for about 58,000 veterans who are medically retired due to combat-related injuries",
-        "link": "https://abcnews.com/US/wireStory/trump-signs-law-upping-compensation-medically-retired-veterans-139215462",
-        "published": "Mon, 28 Dec 2026 19:10:24 -0500"
+        "publisher": "CBS News",
+        "title": "New Mexico report finds state authorities failed to investigate Epstein",
+        "description": "Workers at Jeffrey Epstein's sprawling ranch in New Mexico saw young women coming and going, but in depositions, they said they did not see anyone who appeared underage or in trouble.",
+        "link": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/",
+        "published": "Wed, 30 Dec 2026 19:44:46 -0500"
     },
     {
-        "publisher": "ABC News",
-        "title": "Several dead as powerful storm hits East Coast with rain and snow",
-        "description": "A powerful storm has hit the East Coast, bringing heavy snow, rain and strong winds",
-        "link": "https://abcnews.com/US/wireStory/dead-powerful-storm-hits-east-coast-rain-snow-139211008",
-        "published": "Wed, 30 Dec 2026 01:42:21 -0500"
+        "publisher": "CBS News",
+        "title": "Moments from 2026 that brought us closer to the sun, moon and stars",
+        "description": "Mark Strassmann takes a look back at a groundbreaking year in space news.",
+        "link": "https://www.cbsnews.com/video/moments-2026-brought-us-closer-sun-moon-stars/",
+        "published": "Wed, 30 Dec 2026 19:43:30 -0500"
     },
     {
-        "publisher": "ABC News",
-        "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-        "description": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades",
-        "link": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
-        "published": "Mon, 28 Dec 2026 21:50:13 -0500"
+        "publisher": "CBS News",
+        "title": "Portable charger causes fire on United Airlines flight, police say",
+        "description": "A fire on a United Airlines flight on Tuesday night stopped the plane before takeoff. Police said a passenger's portable charger caused the incident. Lana Zak reports on the risk battery packs pose on board and new safety rules that could be coming next year.",
+        "link": "https://www.cbsnews.com/video/portable-charger-causes-fire-united-airlines-flight-police-say/",
+        "published": "Wed, 30 Dec 2026 19:40:00 -0500"
     },
     {
-        "publisher": "ABC News",
-        "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
-        "description": "Stocks are down in afternoon trading on Wall Street after the U.S. announced strikes on Cuba’s drone and missile program",
-        "link": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695",
-        "published": "Mon, 28 Dec 2026 13:26:15 -0500"
+        "publisher": "CBS News",
+        "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+        "description": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
+        "link": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+        "published": "Wed, 30 Dec 2026 19:36:15 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "NYC officials on high alert before New Year's Eve in Times Square",
+        "description": "One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square. Matt Gutman has the details on subway safety efforts.",
+        "link": "https://www.cbsnews.com/video/nyc-officials-high-alert-before-new-years-eve-times-square/",
+        "published": "Wed, 30 Dec 2026 19:33:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Lindsay Clancy lawyers score several key victories in court ahead of her retrial",
+        "description": "Lindsay Clancy was back in court on Wednesday, ahead of her retrial over the killings of her three children. Her lawyers achieved several key victories at the hearing. Meg Oliver has more details.",
+        "link": "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/",
+        "published": "Wed, 30 Dec 2026 19:31:24 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+        "description": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.",
+        "link": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
+        "published": "Wed, 30 Dec 2026 19:23:53 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Pope calls for talks between Cuba and U.S.",
+        "description": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said.",
+        "link": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+        "published": "Wed, 30 Dec 2026 19:01:35 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
+        "description": "President Trump told lawmakers U.S. airstrikes on Cuba targeted the country's \"primary facility for the development and storage\" of drones, in a letter obtained by CBS News.",
+        "link": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/",
+        "published": "Wed, 30 Dec 2026 18:57:10 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "New details emerge after woman killed by Oregon police officer",
+        "description": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
+        "link": "https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+        "published": "Wed, 30 Dec 2026 18:33:42 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
+        "description": "Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.",
+        "link": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
+        "published": "Wed, 30 Dec 2026 18:25:00 -0500"
     },
     {
         "publisher": "CBS News",
         "title": "Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says",
         "description": "Super Micro Computer, a California server maker and major Nvidia customer, has been accused in the lawsuit of misleading investors and violating securities laws.",
         "link": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
-        "published": "Wed, 30 Dec 2026 14:42:39 -0500"
+        "published": "Wed, 30 Dec 2026 16:50:35 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Bill barring advanced AI chip sales to China set to become law",
+        "description": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
+        "link": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+        "published": "Wed, 30 Dec 2026 16:40:00 -0500"
+    },
+    {
+        "publisher": "CBS News",
+        "title": "Macon's Ocmulgee Mounds becomes Georgia's 1st national park",
+        "description": "After a decades-long effort by local and state officials, the Ocmulgee Mounds in Macon are now Georgia's first national park.",
+        "link": "https://www.cbsnews.com/news/macons-ocmulgee-mounds-becomes-georgias-1st-national-park-after-trump-signs-bill/",
+        "published": "Wed, 30 Dec 2026 16:15:00 -0500"
     },
     {
         "publisher": "CBS News",
@@ -1905,38 +1982,10 @@
     },
     {
         "publisher": "CBS News",
-        "title": "New details emerge after woman killed by Oregon police officer",
-        "description": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-        "link": "https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/",
-        "published": "Tue, 29 Dec 2026 19:46:00 -0500"
-    },
-    {
-        "publisher": "CBS News",
         "title": "It's the Golden Age of streaming for animal lovers",
         "description": "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
         "link": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/",
         "published": "Tue, 29 Dec 2026 19:41:33 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
-        "description": "Bystander video appears to show the moments following the fatal police shooting of 26-year-old Katherine Timmerman in Eastern Oregon. Tom Hanson reports.",
-        "link": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/",
-        "published": "Tue, 29 Dec 2026 19:36:00 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
-        "description": "2026 is roaring to a close with hard-hitting weather on both coasts. Monday's nor'easter killed at least several people, mostly from falling trees. In the West, a cascade of storms is coming, threatening to unleash floods and snow. Rob Marciano covers it all.",
-        "link": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/",
-        "published": "Tue, 29 Dec 2026 19:29:00 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "U.S. flu cases on the rise amid holiday gatherings",
-        "description": "Heading into New Year's weekend, health officials are warning that the flu is spreading. Dr. Jon LaPook has more.",
-        "link": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
-        "published": "Tue, 29 Dec 2026 19:23:21 -0500"
     },
     {
         "publisher": "CBS News",
@@ -1947,38 +1996,10 @@
     },
     {
         "publisher": "CBS News",
-        "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-        "description": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuban regime.",
-        "link": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-        "published": "Tue, 29 Dec 2026 19:17:50 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
-        "description": "The United Nations held an emergency meeting on Tuesday at the request of Cuba, Russia and China. It was in response to the U.S. bombing of military targets in the Port of Havana. Ed O'Keefe has more details.",
-        "link": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
-        "published": "Tue, 29 Dec 2026 19:14:24 -0500"
-    },
-    {
-        "publisher": "CBS News",
         "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
         "description": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
         "link": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
         "published": "Tue, 29 Dec 2026 18:43:04 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "12/29: CBS Evening News",
-        "description": "U.S. and Cuban diplomats clash at a U.N. emergency meeting; the daughter of late Cuban leader Fidel Castro celebrates U.S. airstrikes.",
-        "link": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
-        "published": "Tue, 29 Dec 2026 18:30:00 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "Billy Evans says judge \"is taking this seriously\" as Elizabeth Holmes fights conviction",
-        "description": "Billy Evans, Elizabeth Holmes' partner, told CBS News that he's optimistic after her new legal team appeared in federal court Tuesday in a bid to overturn her fraud conviction. He said the judge \"is taking this seriously,\" while her lawyers argue files show the Theranos technology worked.",
-        "link": "https://www.cbsnews.com/video/billy-evans-judge-elizabeth-holmes-seeks-overturn-conviction/",
-        "published": "Tue, 29 Dec 2026 17:01:45 -0500"
     },
     {
         "publisher": "CBS News",
@@ -1996,59 +2017,31 @@
     },
     {
         "publisher": "CBS News",
-        "title": "Inside a new defense startup as U.S. engages in its own arms race",
-        "description": "At Mach Industries, employees are working nights and weekends to develop weapons that could fundamentally change how the U.S. wages war.",
-        "link": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
-        "published": "Tue, 29 Dec 2026 14:41:23 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "How high could the Federal Reserve push interest rates in 2027?",
-        "description": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
-        "link": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-        "published": "Tue, 29 Dec 2026 14:29:14 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
-        "description": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba.",
-        "link": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
-        "published": "Tue, 29 Dec 2026 14:11:23 -0500"
-    },
-    {
-        "publisher": "CBS News",
         "title": "Hacker stole code from 2 of Google's Gemini AI models",
         "description": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet.",
         "link": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
         "published": "Tue, 29 Dec 2026 11:15:00 -0500"
     },
     {
-        "publisher": "CBS News",
-        "title": "Nissan recalls 197,000 vehicles over rearview camera problem",
-        "description": "A software glitch affecting some 2026 Nissan Kicks and Sentras could increase the risk of a crash, safety regulators said.",
-        "link": "https://www.cbsnews.com/news/nissan-recall-kicks-sentra-rearview-camera-glitch/",
-        "published": "Tue, 29 Dec 2026 09:27:49 -0500"
-    },
-    {
-        "publisher": "CBS News",
-        "title": "U.S. lawmakers warn Trump against military action in Cuba",
-        "description": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-        "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-        "published": "Sun, 27 Dec 2026 19:11:00 -0500"
+        "publisher": "NBC News",
+        "title": "Massive storm brings heavy rain and snow to California",
+        "description": "Southern California’s famous Rose Parade is one of several holiday events being postponed or cancelled as a severe storm brings heavy rain and snow to much of the state. NBC News’ Steve Patterson reports.",
+        "link": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834",
+        "published": "Thu, 31 Dec 2026 01:15:55 GMT"
     },
     {
         "publisher": "NBC News",
-        "title": "Millions Across U.S. Brace for Historic Winter Storms",
-        "description": "Severe weather is impacting millions across the country with the West Coast bracing for a major washout as punishing rain, heavy snow and dangerous flooding threaten communities. While areas in the East Coast are facing a winter storm of their own. NBC’s Steve Patterson reports and TODAY’s Dylan Dreyer tracks the latest forecast.",
-        "link": "https://www.today.com/video/millions-across-u-s-brace-for-historic-winter-storms-276096069547",
-        "published": "Wed, 30 Dec 2026 17:34:50 GMT"
+        "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
+        "description": "Some Americans in Cuba are still unsure when they’ll be able to get home as a State Department official says several commercial flights have resumed to and from that country. And we’re learning more tonight about why President Trump decided to go through with the strikes in Havana. NBC News’ Monica Alba reports.",
+        "link": "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559",
+        "published": "Wed, 30 Dec 2026 23:57:36 GMT"
     },
     {
         "publisher": "NBC News",
-        "title": "Meta's AI chief apologizes for using slur to describe humans",
-        "description": "Meta's AI chief Alexandr Wang has apologized after a New York Times report revealed that he used a slur to describe humans when speaking about the future of artificial intelligence and the human race at a private event last summer.",
-        "link": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788",
-        "published": "Wed, 30 Dec 2026 18:39:47 GMT"
+        "title": "Meta’s A.I. chief apologizes after alarming remarks",
+        "description": "Alexandr Wang, a top Meta artificial intelligence executive is apologizing after using a slur to describe humans at a private retreat this summer according to the New York Times. Wang said that the comments were taken out of context and added that he takes the risks of A.I. seriously. NBC News’ Brian Cheung has the story.",
+        "link": "https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938",
+        "published": "Wed, 30 Dec 2026 23:50:21 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2066,10 +2059,10 @@
     },
     {
         "publisher": "NBC News",
-        "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
-        "description": "A judge heard motions from prosecutors and defense attorneys for Lindsay Clancy ahead of her retrial. NBC News' Steven Romo and legal analyst Misty Marris have details on the judge's decisions about jurors and spectators and what comes next in the judicial process.",
-        "link": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650",
-        "published": "Wed, 30 Dec 2026 16:36:23 GMT"
+        "title": "Heated hearing ahead of Lindsay Clancy retrial",
+        "description": "Lindsay Clancy was back in court today as a judge ruled the jury in her retrial would not be sequestered. NBC News’ Steven Romo reports.",
+        "link": "https://www.nbcnews.com/nightly-news/video/heated-hearing-ahead-of-lindsay-clancy-retrial-276119109577",
+        "published": "Thu, 31 Dec 2026 00:00:57 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2087,6 +2080,13 @@
     },
     {
         "publisher": "NBC News",
+        "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
+        "description": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
+        "link": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
+        "published": "Tue, 29 Dec 2026 18:29:08 GMT"
+    },
+    {
+        "publisher": "NBC News",
         "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
         "description": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island.",
         "link": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
@@ -2098,6 +2098,34 @@
         "description": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get you fined. NBC’s Ryan Chandler reports for TODAY.",
         "link": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991",
         "published": "Wed, 16 Dec 2026 12:55:35 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+        "description": "The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries.",
+        "link": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
+        "published": "Thu, 31 Dec 2026 01:30:28 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Rose Parade is postponed as giant storm drenches California",
+        "description": "Southern California’s storied Rose Parade was postponed as a monster storm swamped the state, organizers said Wednesday.",
+        "link": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
+        "published": "Wed, 30 Dec 2026 23:47:21 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
+        "description": "8 big storylines that will shape the new year in Washington and beyond.",
+        "link": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
+        "published": "Wed, 30 Dec 2026 22:00:40 GMT"
+    },
+    {
+        "publisher": "NBC News",
+        "title": "New York lawmaker presses NYPD to revisit deaths of four men found outside nightclubs",
+        "description": "A New York City lawmaker is calling on police to revisit their investigations into four men found dead in Newtown Creek, a waterway near two sprawling nightclubs in Brooklyn.",
+        "link": "https://www.nbcnews.com/news/us-news/new-york-lawmaker-presses-nypd-revisit-club-deaths-rcna617123",
+        "published": "Wed, 30 Dec 2026 21:30:17 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2150,31 +2178,17 @@
     },
     {
         "publisher": "NBC News",
-        "title": "The College Football Playoff is back. Who will advance to the final four?",
-        "description": "The CFP quarterfinals begin Wednesday, as only eight teams remain in a quest to be crowned college football’s national champion.",
-        "link": "https://www.nbcnews.com/sports/college-football/college-football-playoff-results-texas-georgia-wake-forest-notre-dame-rcna616838",
-        "published": "Wed, 30 Dec 2026 11:01:41 GMT"
+        "title": "Here’s how a Pilates ring levels up mat and reformer classes — and other workouts you can use it for",
+        "description": "The Pilates ring, also called the Magic Circle, adds resistance to exercises during mat and reformer Pilates, and is great for HIIT, barre and stretching. These are the best ones to buy.",
+        "link": "https://www.nbcnews.com/select/shopping/best-pilates-rings-rcna617094",
+        "published": "Thu, 31 Dec 2026 01:20:37 GMT"
     },
     {
         "publisher": "NBC News",
-        "title": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
-        "description": "The release of “Dune: Part Three” appears to be going ahead in China after preview screenings were canceled following comments by the film’s costume designer about the Dalai Lama.",
-        "link": "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008",
-        "published": "Wed, 30 Dec 2026 10:28:41 GMT"
-    },
-    {
-        "publisher": "NBC News",
-        "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-        "description": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
-        "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
-        "published": "Wed, 30 Dec 2026 10:19:31 GMT"
-    },
-    {
-        "publisher": "NBC News",
-        "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
-        "description": "From Operation Metro Surge in Minnesota to record-high arrests, the administration amped up on its pledge to arrest and detain immigrants, though actual deportations dipped.",
-        "link": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654",
-        "published": "Wed, 30 Dec 2026 10:15:00 GMT"
+        "title": "Get 50% off The Farmer’s Dog",
+        "description": "Save 50% on your first box of fresh dog food from The Farmer’s Dog. Here’s how to redeem the offer and shop personalized meal plans, treats and more.",
+        "link": "https://www.nbcnews.com/select/shopping/farmers-dog-new-year-deal-rcna617102",
+        "published": "Thu, 31 Dec 2026 01:20:06 GMT"
     },
     {
         "publisher": "NBC News",
@@ -2184,32 +2198,102 @@
         "published": "Wed, 30 Dec 2026 19:40:47 GMT"
     },
     {
-        "publisher": "NBC News",
-        "title": "How to stop freezer burn from ruining your food",
-        "description": "Food experts explain what freezer burn is, and the tools that can keep frozen food tasting fresh.",
-        "link": "https://www.nbcnews.com/select/shopping/how-to-prevent-freezer-burn-rcna617107",
-        "published": "Wed, 30 Dec 2026 19:40:05 GMT"
+        "publisher": "PBS NewsHour",
+        "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+        "description": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security.\"",
+        "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+        "published": "Wed, 30 Dec 2026 19:47:30 -0500"
     },
     {
-        "publisher": "NBC News",
-        "title": "Accident-prone Six Flags roller coaster shuttered and slated for demolition",
-        "description": "Six Flags Magic Mountain will demolish a notorious roller coaster just outside of Los Angeles, months after it was shut down in the wake of escalating safety concerns, county building records showed.",
-        "link": "https://www.nbcnews.com/news/us-news/accident-prone-california-roller-coaster-shuttered-slated-demolition-rcna617056",
-        "published": "Wed, 30 Dec 2026 16:51:28 GMT"
+        "publisher": "PBS NewsHour",
+        "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+        "description": "The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date.",
+        "link": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+        "published": "Wed, 30 Dec 2026 19:31:26 -0500"
     },
     {
-        "publisher": "NBC News",
-        "title": "Black actors from ‘The Wire’ had police called on them during Harlem photo shoot",
-        "description": "The cops were called on four Black actors from HBO’s “The Wire” during a recent photo shoot in New York City commemorating the 20th anniversary of the show’s fourth season, two of the actors said.",
-        "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/black-actors-wire-police-called-harlem-photo-shoot-rcna617062",
-        "published": "Wed, 30 Dec 2026 17:26:27 GMT"
+        "publisher": "PBS NewsHour",
+        "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+        "description": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday.",
+        "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+        "published": "Wed, 30 Dec 2026 19:13:01 -0500"
     },
     {
-        "publisher": "NBC News",
-        "title": "Two F-16 Fighter Jets Collide on Tarmac at Arizona Airport",
-        "description": "Two F-16 fighter jets collided on the tarmac at Tucson International Airport in Arizona. The crash occurred when an air traffic controller instructed the lead F-16 to stop and the trailing jet crashed into its tail, according to the FAA, which is investigating. Both pilots safely evacuated the jets. NBC’s Courtney Kube reports for TODAY.",
-        "link": "https://www.today.com/video/f-16-fighter-jets-collide-on-tarmac-at-tucson-international-airport-276081733667",
-        "published": "Wed, 30 Dec 2026 12:41:25 GMT"
+        "publisher": "PBS NewsHour",
+        "title": "What makes this week's storms in California so powerful and dangerous",
+        "description": "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see 16 inches of rain by Saturday. William Brangham spoke with Matthew Cappucci, senior meteorologist at MyRadar.",
+        "link": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
+        "published": "Wed, 30 Dec 2026 18:55:54 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+        "description": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from the island nation. Special correspondent John Yang reports.",
+        "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+        "published": "Wed, 30 Dec 2026 18:50:45 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+        "description": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean.",
+        "link": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+        "published": "Wed, 30 Dec 2026 18:45:54 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+        "description": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day.",
+        "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+        "published": "Wed, 30 Dec 2026 18:40:09 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Ant&oacute;nio Guterres reflects on decade leading UN and global challenges that remain",
+        "description": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham.",
+        "link": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+        "published": "Wed, 30 Dec 2026 18:35:57 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Parents help create a new kind of home for adults with profound autism",
+        "description": "About one-third of people with autism are considered profoundly autistic and require the highest levels of support. Parents of these adults are working to create real homes for when their families are no longer there to care for them. Special correspondent John Donvan visited a Texas community that is designed to give profoundly autistic people more than just four walls and a roof.",
+        "link": "https://www.pbs.org/newshour/show/parents-help-create-a-new-kind-of-home-for-adults-with-profound-autism",
+        "published": "Wed, 30 Dec 2026 18:30:17 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Why the Constitution is so difficult to amend and how that shapes America",
+        "description": "This year, as the nation marked 250 years since the Declaration of Independence, Judy Woodruff explored the many ways our founding history continues to shape the country today. She turns now to another founding document, the Constitution, to ask whether it's fulfilling its promise.",
+        "link": "https://www.pbs.org/newshour/show/why-the-constitution-is-so-difficult-to-amend-and-how-that-shapes-america",
+        "published": "Wed, 30 Dec 2026 18:25:11 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Squinting into 2027 through the frames of those New Year's Eve glasses",
+        "description": "A little over 200 years after Benjamin Franklin invented bifocals, America leveled up its optical contributions to the world. In the hub of technological innovation that is Seattle, two friends dreamed up something game-changing: New Year's Eve glasses.",
+        "link": "https://www.pbs.org/newshour/nation/squinting-into-2027-through-the-frames-of-those-new-years-eve-glasses",
+        "published": "Wed, 30 Dec 2026 18:01:11 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+        "description": "Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children, becoming the latest social media company this year to face financial consequences over the safety of young users.",
+        "link": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers",
+        "published": "Wed, 30 Dec 2026 17:31:49 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
+        "description": "The massive winter storm slamming California brought flash flooding to the state's northern coast on Wednesday, while mountain areas were hit by blinding snow and the threat of avalanches.",
+        "link": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain",
+        "published": "Wed, 30 Dec 2026 17:09:06 -0500"
+    },
+    {
+        "publisher": "PBS NewsHour",
+        "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+        "description": "Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations and artificial intelligence giants keep spending more.",
+        "link": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas",
+        "published": "Wed, 30 Dec 2026 16:33:50 -0500"
     },
     {
         "publisher": "PBS NewsHour",
@@ -2254,102 +2338,11 @@
         "published": "Wed, 30 Dec 2026 12:32:52 -0500"
     },
     {
-        "publisher": "PBS NewsHour",
-        "title": "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
-        "description": "Gucci and its French parent company, Kering, have been facing a backlash after leaked video showed de Meo describing high-end luxury consumers who spend as much as 100,000 euros a year as \"crazy people.\"",
-        "link": "https://www.pbs.org/newshour/arts/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows",
-        "published": "Wed, 30 Dec 2026 11:53:16 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Meta AI chief apologizes for using a slur at private event",
-        "description": "Meta Chief AI Officer Alexandr Wang made the remarks during a 45-minute discussion with startup founders about possible scenarios for the future of AI, according to a recording of the discussion obtained by The New York Times.",
-        "link": "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event",
-        "published": "Wed, 30 Dec 2026 11:33:00 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
-        "description": "The Republican president earlier this week signed into law the Historic Greenwood District-Black Wall Street National Monument Establishment Act, which authorizes the park service to preserve and protect the Tulsa, Oklahoma, district for generations to come.",
-        "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
-        "published": "Wed, 30 Dec 2026 11:22:17 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "WATCH: Los Angeles officials give update on New Year's Eve weather as powerful storm rolls in",
-        "description": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days of soaking rains, powerful winds and blizzard conditions in mountain areas.",
-        "link": "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in",
-        "published": "Wed, 30 Dec 2026 11:03:50 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
-        "description": "Worshippers gathered at the most revered sanctuary for Cuban Americans in Miami with mixed emotions, supporting U.S. airstrikes on a naval shipyard in Cuba's capital while bearing new worries for their relatives on the communist-run island.",
-        "link": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba",
-        "published": "Wed, 30 Dec 2026 10:19:11 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
-        "description": "Federal prosecutors say Theranos founder Elizabeth Holmes' attempt to vacate her fraud conviction is untimely and should not move forward.",
-        "link": "https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says",
-        "published": "Wed, 30 Dec 2026 10:00:56 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "WATCH: Lindsay Clancy returns to court as judge considers livestream ban for March retrial",
-        "description": "Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year — at least for now, a Massachusetts judge ruled Wednesday.",
-        "link": "https://www.pbs.org/newshour/nation/watch-live-lindsay-clancy-returns-to-court-as-judge-considers-livestream-ban-for-march-retrial",
-        "published": "Wed, 30 Dec 2026 09:47:07 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-        "description": "An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025.",
-        "link": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
-        "published": "Wed, 30 Dec 2026 09:45:41 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
-        "description": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire.",
-        "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-        "published": "Wed, 30 Dec 2026 09:15:59 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
-        "description": "In a blog post on Tuesday, the heads of Google's information security said an attacker used a vulnerability involving an employee credential to take copies of code from the AI models while they were being tested.",
-        "link": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
-        "published": "Wed, 30 Dec 2026 09:00:35 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-        "description": "Pope Leo XIV demands that the good of the Cuban people be central to any negotiations and that the island's national sovereignty be respected.",
-        "link": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty",
-        "published": "Wed, 30 Dec 2026 08:40:28 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-        "description": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike. Meanwhile, Cuba's president says he spoke with one of his nation's chief allies, Russian President Vladimir Putin. Special correspondent John Yang reports.",
-        "link": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
-        "published": "Tue, 29 Dec 2026 18:55:49 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
-        "description": "For more perspective on the U.S. strikes in Cuba and the reaction at the United Nations, William Brangham spoke with Frank Mora and Michael Bustamante. Mora served as deputy assistant secretary of defense for the Western Hemisphere during the Obama administration. Bustamante is an associate professor of history and chair in Cuban and Cuban-American Studies at the University of Miami.",
-        "link": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
-        "published": "Tue, 29 Dec 2026 18:50:48 -0500"
-    },
-    {
-        "publisher": "PBS NewsHour",
-        "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
-        "description": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and \"permanently cement\" the country as a nuclear weapons state.",
-        "link": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
-        "published": "Tue, 29 Dec 2026 18:50:08 -0500"
+        "publisher": "Politico",
+        "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+        "description": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
+        "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+        "published": "Thu, 31 Dec 2026 09:00:09 EST"
     },
     {
         "publisher": "Politico",
@@ -2555,11 +2548,137 @@
         "published": "Tue, 15 Dec 2026 05:00:00 EST"
     },
     {
-        "publisher": "Politico",
-        "title": "Trump takes the G20 stage",
-        "description": "",
-        "link": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
-        "published": "Mon, 14 Dec 2026 05:45:00 EST"
+        "publisher": "The Hill",
+        "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+        "description": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of…",
+        "link": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+        "published": "Thu, 31 Dec 2026 01:07:16 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+        "description": "SpaceX and Tesla CEO Elon Musk slammed a report claiming his AI researchers used Anthropic’s models to train SpaceX’s Grok chatbot, saying he resolved the dispute and that the two companies maintain a “very positive” relationship. The New York Times reported Wednesday that SpaceX researchers had covertly used Anthropic, the owner of the Claude AI…",
+        "link": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
+        "published": "Thu, 31 Dec 2026 00:05:56 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
+        "description": "Outgoing Florida Gov. Ron DeSantis (R) said the Republican brand is facing challenges at present but predicted that the Democrats could grow unpopular in the next two years before the 2028 presidential elections. “Pick your favorite Republican; pick the worst Democrat. … If the presidential election were today, with sentiment that’s out there, the Democrats…",
+        "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+        "published": "Wed, 30 Dec 2026 23:40:13 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump reinstates Minnesota mining leases canceled by Biden",
+        "description": "The Trump administration reinstated two leases Wednesday to mine in Superior National Forest in Minnesota that were canceled by the Biden administration. The leases, which the first Trump administration renewed for the company Twin Metals Minnesota in 2019, are contentious, as environmental advocates and Democrats have raised concerns about the proximity of potential mining to…",
+        "link": "https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/",
+        "published": "Wed, 30 Dec 2026 23:07:42 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Khanna calls out lack of ‘anti-war voices’ in Senate committee assignments",
+        "description": "Rep. Ro Khanna (D-Calif.) took to the social platform X early Wednesday to call for increased representation of “real anti-war voices” on Senate committees that have oversight of military and intelligence matters. “None of the incoming Senators who called out the genocide in Gaza (@AbdulElSayed, @peggyflanagan, or @TroyJackson207) were appointed to the Foreign Affairs [Foreign…",
+        "link": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/",
+        "published": "Wed, 30 Dec 2026 23:01:22 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Vance notably silent as Rubio takes center stage on Cuba strikes",
+        "description": "Vice President Vance has stayed notably silent about the U.S. military’s strikes on Cuba earlier this week, a sign he is seeking to underscore his anti-interventionist credentials amid President Trump’s expanding aggression overseas. Vance wasn’t in the room when Trump held a press conference from his Mar-a-Lago residence in Florida to explain the operation. Trump…",
+        "link": "https://thehill.com/homenews/6308992-vance-silent-cuba-strikes/",
+        "published": "Wed, 30 Dec 2026 23:00:44 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
+        "description": "President Trump signed legislation Wednesday that, in part, restricts him and his family from profiting off transactions made by the Export-Import Bank of the United States (EXIM). The legislation, among 103 bills Trump signed Wednesday, reauthorized the EXIM for an additional five years. The bank is the country’s official export credit agency and received $154…",
+        "link": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
+        "published": "Wed, 30 Dec 2026 22:57:15 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Federal Reserve meeting minutes point to more rate hikes",
+        "description": "{beacon} Business & Economy Business & Economy The Big Story Federal Reserve meeting minutes point to more rate hikes Federal Open Market Committee (FOMC) officials are broadly supportive of additional interest rate hikes to contain inflation, their latest meeting minutes show. © Mark Schiefelbein, Associated Press During an early December meeting, almost all participants “judged that…",
+        "link": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
+        "published": "Wed, 30 Dec 2026 22:53:38 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "‘This veto is a betrayal’: Boebert slams Trump on Colorado water pipeline",
+        "description": "Former Rep. Lauren Boebert (R-Colo.) on Wednesday slammed President Trump’s veto of a bill seeking to help complete a pipeline that would bring water to southeastern Colorado, saying it was an example of the type of action that lost Republicans key midterm races in heartland states. “You want to know why we lost states like…",
+        "link": "https://thehill.com/policy/energy-environment/6308978-boebert-trump-veto-colorado-water-pipeline/",
+        "published": "Wed, 30 Dec 2026 22:50:39 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Snap settles with states over social media addiction claims",
+        "description": "{beacon} Technology Technology The Big Story Snap settles with states over social media addiction claims Snapchat’s parent company reached a $350 million settlement with more than three dozen states to resolve claims it designed its platform to be addictive for young users and misled the public about it. © Kirill Kudryavtsev, AFP via Getty…",
+        "link": "https://thehill.com/newsletters/technology/6308952-snap-settles-social-media-addiction-claims/",
+        "published": "Wed, 30 Dec 2026 22:44:37 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump’s drug czar: Military action against Mexican cartels ‘can come at any time’",
+        "description": "President Trump’s drug czar vowed to take action against drug cartels in Mexico with or without the assistance of the Mexican government, foreshadowing possible additional action for the administration against drug trafficking in nearby countries. Sara Carter, head of the White House Office of National Drug Control Policy (ONDCP), told The Hill’s broadcast partner NewsNation…",
+        "link": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes/",
+        "published": "Wed, 30 Dec 2026 22:43:15 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Federal judge declines to block meeting with votes on Trump’s DC projects",
+        "description": "A federal judge Wednesday refused to block an upcoming meeting of the National Capital Planning Commission (NCPC), during which several of President Trump’s construction projects in the nation’s capital will come up for a vote. U.S. District Judge Ana Reyes ruled that D.C. Attorney General Brian Schwalb (D) and D.C. Council Chair Phil Mendelson (D) had no…",
+        "link": "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
+        "published": "Wed, 30 Dec 2026 22:22:49 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Schumer calls for AI guardrails after Google data breach",
+        "description": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) called on Congress to pass legislation that would strengthen guardrails on artificial intelligence following a Google data breach. On Tuesday, Google said copies of code from two of its Gemini 4 AI models were stolen after a hacker used an employee credential and gained access to a testing…",
+        "link": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+        "published": "Wed, 30 Dec 2026 22:21:41 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Brooke Butler named DCCC executive director",
+        "description": "The Democratic Congressional Campaign Committee (DCCC) has appointed its first Black executive director, Brooke Butler, ahead of the 2028 election cycle. Rep. Greg Stanton (D-Ariz.), who chairs the committee, announced Bulter’s new position in a Wednesday press release. She most recently served as the national political director of the DCCC — the official campaign arm…",
+        "link": "https://thehill.com/homenews/house/6308842-brooke-butler-dccc-campaign-executive-director/",
+        "published": "Wed, 30 Dec 2026 22:12:56 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
+        "description": "Rep. Brian Mast (R-Fla.), outgoing House Foreign Affairs Committee chair, said he didn’t think President Trump needed an approved declaration of war to strike Cuba if the president believed the island nation posed a threat to national security. Democrats “will bring forward war powers resolutions. But that’s not something that the president actually needs in…",
+        "link": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+        "published": "Wed, 30 Dec 2026 21:47:15 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Democrats criticize DSA statement praising Cuban government",
+        "description": "A recent statement from the Democratic Socialists of America (DSA) that praised the Cuban government and condemned the U.S. military strikes on the country drew swift pushback Wednesday from some Democrats. In a Tuesday statement, the DSA decried the U.S. attacks on a Cuban naval base and praised the country’s government as an “example of…",
+        "link": "https://thehill.com/homenews/house/6308747-democrats-reject-dsa-cuba-praise/",
+        "published": "Wed, 30 Dec 2026 21:33:08 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as ‘alternative’ to US imperialism as Dems prepare to take majorities",
+        "description": "President Trump vetoed three pieces of legislation Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project. Trump said in a veto message the changes to permitting reform “weaken a core achievement” of the bill. Meanwhile, Democrats are dealing with a new headache Wednesday…",
+        "link": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+        "published": "Wed, 30 Dec 2026 21:12:07 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Tillis: Trump’s ‘wars of choice’ a ‘recipe for another disaster’ in 2028 election",
+        "description": "Outgoing Sen. Thom Tillis (R-N.C.) called President Trump’s recent military campaigns “wars of choice,” warning that they could create a “recipe for another disaster” for Republicans in the 2028 presidential election. “President Trump has done a 180 back to 19th century thinking, where the strong can attack the weak with impunity. These cavalier wars of…",
+        "link": "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
+        "published": "Wed, 30 Dec 2026 20:57:48 +0000"
+    },
+    {
+        "publisher": "The Hill",
+        "title": "Trump vetoes Boebert water bill, permitting reform tweaks",
+        "description": "President Trump vetoed three bills Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project championed by former Rep. Lauren Boebert (R-Colo.). The bill backed by Boebert was a bipartisan bid to complete a pipeline, known as the Arkansas Valley Conduit, that would deliver…",
+        "link": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
+        "published": "Wed, 30 Dec 2026 20:54:55 +0000"
     },
     {
         "publisher": "The Hill",
@@ -2591,7 +2710,7 @@
     },
     {
         "publisher": "The Hill",
-        "title": "Watch live: Guterres delivers farewell address after decade leading UN",
+        "title": "Watch: Guterres delivers farewell address after decade leading UN",
         "description": "United Nations Secretary-General António Guterres will deliver farewell remarks Wednesday as he prepares to leave the post after a decade leading the international organization. Guterres, who took office in 2017, is leaving after a decade marked by global conflicts, the COVID-19 pandemic and strained relations with the Trump administration. He will lay a wreath honoring…",
         "link": "https://thehill.com/policy/international/6308580-watch-live-antonio-guterres-united-nations-farewell/",
         "published": "Wed, 30 Dec 2026 20:00:02 +0000"
@@ -2700,13 +2819,6 @@
         "description": "The new Harry Potter series on HBO Max broke records in its two-episode premiere last week despite boycott efforts from opponents to the original book series’s author, J.K. Rowling, over her stance on transgender rights. The Harry Potter TV series brought in 46.8 million viewers for the debut, parent company Warner Bros. Discovery said in…",
         "link": "https://thehill.com/media/6308237-harry-potter-hbo-boycott-records/",
         "published": "Wed, 30 Dec 2026 17:10:19 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Live updates: DSA hails Cuba as ‘alternative’ to US imperialism as Democrats prepare to take majorities",
-        "description": "Democrats are dealing with a new headache Wednesday after the Democratic Socialists of America (DSA) hailed Cuba as an alternative to U.S. capitalism and imperialism, just days before Democrats take over the House and Senate. DSA members make up a small part of the Democratic caucus in the House, and it’s unclear if DSA members…",
-        "link": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
-        "published": "Wed, 30 Dec 2026 16:55:00 +0000"
     },
     {
         "publisher": "The Hill",
@@ -3136,132 +3248,6 @@
         "published": "Tue, 29 Dec 2026 18:54:12 +0000"
     },
     {
-        "publisher": "The Hill",
-        "title": "Waltz defends ‘damn right’ Cuba strikes to skeptical UN",
-        "description": "Mike Waltz, the U.S. ambassador to the United Nations, told members of the U.N. Security Council on Tuesday that President Trump was “damn right” to order military strikes on Cuba, defending the attack even as some of the U.S.’s closest allies questioned it. “President Trump did his duty. He did his duty as commander in…",
-        "link": "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/",
-        "published": "Tue, 29 Dec 2026 18:32:47 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
-        "description": "Rep. María Elvira Salazar (R-Fla.) praised President Trump as a “hero” after he ordered limited strikes on Cuban weapons facilities Monday, saying he has an obligation to protect the U.S. from Cuba. “The president right now is a hero in Miami for the Cubans and for the Venezuelans, and it’s something that we need to…",
-        "link": "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/",
-        "published": "Tue, 29 Dec 2026 18:16:50 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Ensure, other Abbott products recalled over possible spoilage",
-        "description": "Abbott warned the affected products could cause gastrointestinal symptoms or clog feeding tubes.",
-        "link": "https://thehill.com/business/6305171-abbott-products-ensure-recalled-spoilage/",
-        "published": "Tue, 29 Dec 2026 18:11:01 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Harris urges Democrats to hold Trump accountable for Cuba strikes",
-        "description": "Former Vice President Kamala Harris on Monday criticized the U.S. strikes on Cuba, calling on the 120th Congress to “prevent further escalation” when they convene in January. “I wholeheartedly condemn Donald Trump’s reckless and illegal military strikes in Havana,” Harris wrote in a post on the social platform X. “There is no credible evidence that…",
-        "link": "https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/",
-        "published": "Tue, 29 Dec 2026 18:06:54 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Hochul proposes raising New York minimum wage in March after delay",
-        "description": "While New York will not increase its minimum wage at the start of 2027, New York Gov. Kathy Hochul (D) is proposing a March hike to help workers combat persistent inflation. New York’s minimum wage is $17 per hour in New York City, Long Island and Westchester County and $16 per hour in the rest…",
-        "link": "https://thehill.com/homenews/state-watch/6306205-hochul-new-york-minimum-wage-hike/",
-        "published": "Tue, 29 Dec 2026 18:04:10 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
-        "description": "Outgoing Rep. Nancy Mace (R-S.C.) said Tuesday that she believed Secretary of State Marco Rubio had secured the 2028 Republican presidential nomination with his handling of Monday’s drone strikes on Cuba. While speaking to CNN’s Wolf Blitzer, Mace claimed that both donors and the MAGA base are leaning toward Rubio for the nomination over Vice…",
-        "link": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
-        "published": "Tue, 29 Dec 2026 17:53:36 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Democrats demand halt to any future military action in Cuba",
-        "description": "More than a dozen Senate Democrats sent a letter Tuesday to President Trump demanding a halt on any further military action in Cuba, following the U.S. strike on the island nation Monday. “We write to demand you halt any further illegal military action against Cuba and provide an urgent update regarding the justification for your…",
-        "link": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
-        "published": "Tue, 29 Dec 2026 17:07:14 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
-        "description": "Most Americans oppose U.S. airstrikes on Cuban weapons facilities, a new poll found, showing voters largely do not have an appetite for a new foreign conflict after months of dissatisfaction with the state of the Iran war. A Washington Post poll fielded by text message after the strikes on Havana early Monday found 58 percent…",
-        "link": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
-        "published": "Tue, 29 Dec 2026 17:03:26 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed",
-        "description": "Treasury Secretary Scott Bessent said Monday that parents have claimed an additional 4 million Trump Accounts, the Trump administration’s new investment accounts for children. Bessent also praised tech mogul Elon Musk for pledging to deposit two shares of his SpaceX company to each claimed account. The Treasury secretary wrote on the social platform X that…",
-        "link": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
-        "published": "Tue, 29 Dec 2026 17:02:35 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Trump blames Democratic attacks for failure to reach Iran deal",
-        "description": "President Trump on Tuesday blamed Democrats for the continuation of the Iran war and said they are not united with Republicans in efforts to bring an end to the conflict. “Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on…",
-        "link": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
-        "published": "Tue, 29 Dec 2026 16:22:36 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Trump announces ‘final’ prisoner exchange between Ukraine, Russia",
-        "description": "President Trump on Tuesday declared the “final” in a series of prisoner exchanges between Ukraine and Russia will happen before the year’s end, with 1,400 prisoners of war swapped between the warring countries as part of an agreement overseen by American envoys. Some 700 people from each side “will be exchanged and released in Belarus…",
-        "link": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
-        "published": "Tue, 29 Dec 2026 16:14:35 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Gallego says Cuba strikes give China justification to attack Taiwan",
-        "description": "Sen. Ruben Gallego (D-Ariz.) warned Monday that U.S. strikes on Cuba could give China justification to attack Taiwan and undermine Washington’s ability to rally allies against Beijing. “If we are using this excuse that there’s potentially offensive weapons in a country, even though we had no intel that they were ever going to use it,…",
-        "link": "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
-        "published": "Tue, 29 Dec 2026 16:10:24 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Altman, Musk, Zuckerberg to appear before House panel",
-        "description": "A group of leading AI CEOs will testify before the House Energy and Commerce Committee in the new year, the panel announced Tuesday. Anthropic’s Dario Amodei, OpenAI’s Sam Altman, Meta’s Mark Zuckerberg, SpaceX’s Elon Musk and Google’s Sundar Pichai are set to appear for a Feb. 9 hearing. “The American people want Congress to establish…",
-        "link": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
-        "published": "Tue, 29 Dec 2026 16:05:53 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Max Miller suggests Trump Epstein cover-up: ‘Maybe he really is in there’",
-        "description": "Outgoing Rep. Max Miller (R-Ohio) suggested Monday that President Trump’s efforts to stop the passing of the Epstein Files Transparency Act II earlier this month “maybe” indicate that he has something to cover up. “If I was Trump, and I had nothing to hide, I would just call for an open investigation on myself,” Miller…",
-        "link": "https://thehill.com/homenews/administration/6305858-miller-suggests-trump-hiding-something/",
-        "published": "Tue, 29 Dec 2026 16:05:32 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Justice for Jacky Liang doesn’t mean adult prison for children",
-        "description": "Understanding trauma is not about excusing criminal conduct. It is about informing our response to it.",
-        "link": "https://thehill.com/opinion/criminal-justice/6304547-prosecuting-minors-as-adults/",
-        "published": "Tue, 29 Dec 2026 16:00:00 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Fidel Castro’s exiled daughter tells Cuba’s leaders: ‘Realize you have lost’",
-        "description": "The exiled daughter of former Cuban leader Fidel Castro said she hopes the U.S. strikes in Havana on Monday will bring about lasting change for the country but cautioned that the limited military action may not bring about an end to the communist regime. Alina Fernández spoke with CNN’s Kaitlan Collins after U.S. forces struck…",
-        "link": "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/",
-        "published": "Tue, 29 Dec 2026 15:58:08 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "Behind the mirage of a red Florida — and why the tides may be turning for Democrats",
-        "description": "Overall, the Florida electorate shifted left by 12 points in the statewide House vote compared to the 2024. Republicans lost their supermajority in the state legislature, and shrunk back to their smallest share of seats there since 1996,",
-        "link": "https://thehill.com/opinion/campaign/6304829-florida-red-myth-debunked/",
-        "published": "Tue, 29 Dec 2026 15:30:00 +0000"
-    },
-    {
-        "publisher": "The Hill",
-        "title": "More than 100 international law experts say US military strikes on Cuba ‘manifestly unlawful’",
-        "description": "More than 100 international law experts have signed a letter condemning U.S. strikes against Cuba on Monday, calling it an act of aggression in clear violation of the United Nations charter. The experts assert there is no legal basis for the U.S. attack on a military facility and a naval shipyard in Havana, Cuba, or…",
-        "link": "https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/",
-        "published": "Tue, 29 Dec 2026 15:28:43 +0000"
-    },
-    {
         "publisher": "NPR Business",
         "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
         "description": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
@@ -3330,6 +3316,13 @@
         "description": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
         "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
         "published": "Wed, 23 Dec 2026 04:40:59 -0500"
+    },
+    {
+        "publisher": "CBC Business",
+        "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+        "description": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be possible without co-operation from Washington.",
+        "link": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss",
+        "published": "Wed, 30 Dec 2026 16:30:25 EST"
     },
     {
         "publisher": "CBC Business",
@@ -3463,13 +3456,6 @@
         "description": "As an investor in the failed pipeline, the Alberta government had launched a trade complaint against the U.S. government to recover more than a billion dollars. The province has lost and must now pay legal fees.",
         "link": "https://www.cbc.ca/news/canada/calgary/bakx-kxl-alberta-icsid-keystone-xl-nafta-9.7469859?cmp=rss",
         "published": "Mon, 21 Dec 2026 04:00:00 EST"
-    },
-    {
-        "publisher": "CBC Business",
-        "title": "Clicking 'no tip' more often? You're not alone, survey finds",
-        "description": "A recent poll found that fewer Canadians are almost always leaving a tip, especially for food delivery drivers and at the coffee shop. The results indicate consumers are genuinely changing their tipping habits — and that could have a cascading effect for workers and businesses.",
-        "link": "https://www.cbc.ca/news/business/canadians-tipping-less-no-tipping-model-9.7467008?cmp=rss",
-        "published": "Sun, 20 Dec 2026 04:00:00 EST"
     },
     {
         "publisher": "BBC Technology",
@@ -4390,6 +4376,13 @@
     },
     {
         "publisher": "ESPNcricinfo",
+        "title": "Lyon 'in the plans' for India tour as Australia juggle spin options",
+        "description": "Head coach Andrew McDonald also said Todd Murphy's impressive showing at the MCG has added another dimension to Australia's spin selection debate",
+        "link": "https://www.cricinfo.com/ci/content/story/1568876.html?ex_cid=OTC-RSS",
+        "published": "Thu, 31 Dec 2026 01:07:55 GMT"
+    },
+    {
+        "publisher": "ESPNcricinfo",
         "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
         "description": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
         "link": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
@@ -5080,12 +5073,5 @@
         "description": "Many regular players are set to attend a BCCI camp in Bengaluru, which will take place at the same time as the ODI series, ahead of the Border-Gavaskar Trophy series",
         "link": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
         "published": "Tue, 22 Dec 2026 12:07:00 GMT"
-    },
-    {
-        "publisher": "ESPNcricinfo",
-        "title": "Start of Afghanistan Premier League pushed back by 11 days",
-        "description": "The league will now run from January 7 to 23 and clash with the SA20, which is scheduled from January 17 to February 21",
-        "link": "https://www.cricinfo.com/ci/content/story/1567987.html?ex_cid=OTC-RSS",
-        "published": "Tue, 22 Dec 2026 10:14:34 GMT"
     }
 ]
